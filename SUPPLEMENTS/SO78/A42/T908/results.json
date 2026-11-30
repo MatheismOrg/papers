@@ -1,0 +1,20 @@
+[
+  {
+    "density": 10,
+    "valid": 24,
+    "edge_mae_median": 0.05289329481927707,
+    "volume_relative_error_median": 0.06287981439839346
+  },
+  {
+    "density": 30,
+    "valid": 24,
+    "edge_mae_median": 0.029449029527691906,
+    "volume_relative_error_median": 0.0314320809401093
+  },
+  {
+    "density": 90,
+    "valid": 24,
+    "edge_mae_median": 0.018309800033482926,
+    "volume_relative_error_median": 0.014421343067247516
+  }
+]
