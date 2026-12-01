@@ -13,6 +13,9 @@ with contextlib.redirect_stdout(io.StringIO()): import compare46 as C
 IMF = C.IMF
 best = {'MOND': {'disk': RAW, 'dwarfs': RAW, 'ETG': IMF, 'MaNGA': IMF, 'CLASH_centre': RAW, 'CLASH_outer': RAW},
         'LCDM': {'disk': RAW, 'dwarfs': RAW, 'ETG': IMF, 'MaNGA': IMF, 'CLASH_centre': IMF, 'CLASH_outer': IMF}}
+with contextlib.redirect_stdout(io.StringIO()): import compare48 as C48
+# standard halos as in Table 8: with the clusters' hot gas counted on the two CLASH rows (compare48.g_lcdm_gas). Corrected 1 December 2026
+# after an outside audit: the first version used compare46.g_lcdm there, without the gas (0.2546 dex, 184 systems).
 gf = {'MOND': C.g_mond, 'LCDM': C.g_lcdm}
 recs = json.load(open('res61_MOGF0IESBC_primary.json'))['records']
 P = ['disk', 'dwarfs', 'ETG', 'MaNGA', 'CLASH_centre', 'CLASH_outer']; per = {}
@@ -23,7 +26,10 @@ for p in P:
     for h in sorted(pooled):
         e = {'formula': float(np.mean(pooled[h]))}
         for m in ('MOND', 'LCDM'):
-            a = best[m][p][p]; er = np.log10(a['go'] / gf[m](a)); e[m] = float(np.mean(er[a['name'] == h] ** 2))
+            a = best[m][p][p]; gas = m == 'LCDM' and p.startswith('CLASH')
+            if gas: a = {k: v[C48.a['kind'] == p] for k, v in C48.a.items()}
+            er = np.log10(a['go'] / (C48.g_lcdm_gas(a) if gas else gf[m](a))); e[m] = float(np.mean(er[a['name'] == h] ** 2))
+            if gas and h == sorted(pooled)[0]: print('check: standard halos with gas,', p, round(float(np.sqrt(np.mean(er ** 2))), 4))
         per.setdefault(('CLASH' if p.startswith('CLASH') else p, h), []).append(e)
 keys = sorted(per); M = {m: np.array([np.mean([e[m] for e in per[k]]) for k in keys]) for m in ('formula', 'MOND', 'LCDM')}
 n = len(keys); rng = np.random.default_rng(20261201); idx = rng.integers(0, n, (4000, n)); out = {'systems': n}

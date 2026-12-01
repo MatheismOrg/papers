@@ -2,17 +2,17 @@
  "systems": 310,
  "formula": 0.2214,
  "MOND": 0.3626,
- "LCDM": 0.2546,
+ "LCDM": 0.254,
  "formula_minus_MOND": -0.1412,
  "ci95_MOND": [
   -0.182,
   -0.0967
  ],
  "systems_formula_lower_than_MOND": 185,
- "formula_minus_LCDM": -0.0332,
+ "formula_minus_LCDM": -0.0326,
  "ci95_LCDM": [
-  -0.0537,
-  -0.0132
+  -0.053,
+  -0.0126
  ],
- "systems_formula_lower_than_LCDM": 184
+ "systems_formula_lower_than_LCDM": 183
 }
