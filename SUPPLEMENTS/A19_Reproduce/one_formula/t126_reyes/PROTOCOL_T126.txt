@@ -1,0 +1,14 @@
+PROTOCOL T126 (session SA73, 2 December 2026, 06:20 PST, written after reading the table's rows, before any prediction).
+Follow-up, not in the paper. Question: does the frozen formula overpredict the halos of massive disks (the paper's open
+point and forecast 4), checked on stacked lensing of disks?
+Data: Reyes et al. (2012, MNRAS 425, 2610; arXiv:1110.4107, ar5iv page SHA-256 begins 3358f85bfd8f22fb8636), Tables 3
+and 4, full lens sample: three bins of disk galaxies with lensing-weighted mean stellar mass (Kroupa IMF, h = 0.7),
+mean redshift, and log10(M200c/M*) with its error (1.61 +- 0.13, 1.36 +- 0.09, 1.42 +- 0.13).
+Inputs, set now: M* as published, converted to h = 0.671 (x (0.7/0.671)^2; M200c x 0.7/0.671); taken as the formula's
+disk M* (Kroupa about 0.05 dex above Chabrier; reported as a sensitivity, not applied). R_e from a power law of R_e on
+M* fitted to the 149 benchmark disks; M_p from a power law of M_p/M* on M* fitted to the same disks (gas). Chosen by
+light (no selection). Prediction at the lensing-weighted mean M* of each bin. The formula's core factor included.
+Also scored: standard halos (expected Moster halo, no selection).
+Marks: (1) formula chi2 over the three bins at most 7.81 (95 percent, 3 bins); (2) formula within 1 sigma of the top
+bin (log M* 10.81); (3) formula chi2 no more than 1.0 above standard halos'. All reported, met or not.
+Limits: a prediction at the mean M* is not the mean of predictions; the stack mixes centrals and some satellites.
