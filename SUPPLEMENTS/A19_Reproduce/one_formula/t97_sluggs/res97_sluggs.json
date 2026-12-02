@@ -1,0 +1,110 @@
+{
+ "galaxies": [
+  "NGC821",
+  "NGC1023",
+  "NGC2768",
+  "NGC3377",
+  "NGC3607",
+  "NGC3608",
+  "NGC4365",
+  "NGC4459",
+  "NGC4473",
+  "NGC4486",
+  "NGC4494",
+  "NGC4526",
+  "NGC4564",
+  "NGC4649",
+  "NGC5846",
+  "NGC5866",
+  "NGC7457"
+ ],
+ "N": 17,
+ "left_out": {
+  "NGC720": [
+   "row seen before scoring",
+   "no sigma_e"
+  ],
+  "NGC1400": [
+   "no sigma_e"
+  ],
+  "NGC1407": [
+   "no sigma_e"
+  ],
+  "NGC2974": [
+   "in an A19 sample"
+  ],
+  "NGC3115": [
+   "no sigma_e"
+  ],
+  "NGC4278": [
+   "in an A19 sample"
+  ],
+  "NGC4374": [
+   "no mass at 5 R_e within the tracers"
+  ],
+  "NGC4474": [
+   "row seen before scoring"
+  ],
+  "NGC4697": [
+   "no mass at 5 R_e within the tracers"
+  ],
+  "NGC1316": [
+   "no sigma_e"
+  ],
+  "NGC1399": [
+   "no sigma_e"
+  ],
+  "NGC4472": [
+   "no mass at 5 R_e within the tracers"
+  ],
+  "NGC4594": [
+   "morphology",
+   "no sigma_e"
+  ],
+  "NGC4636": [
+   "no mass at 5 R_e within the tracers"
+  ],
+  "NGC5128": [
+   "no sigma_e"
+  ]
+ },
+ "rms": {
+  "formula": 0.185,
+  "standard_halos": 0.2081,
+  "MOND": 0.2184,
+  "stars_alone": 0.5094
+ },
+ "mean": {
+  "formula": -0.0025,
+  "standard_halos": 0.0147,
+  "MOND": -0.0914,
+  "stars_alone": -0.4343
+ },
+ "formula_minus": {
+  "standard_halos": {
+   "difference": -0.0231,
+   "ci95": [
+    -0.0461,
+    0.0053
+   ],
+   "galaxies_formula_closer": 10
+  },
+  "MOND": {
+   "difference": -0.0334,
+   "ci95": [
+    -0.0948,
+    0.0221
+   ],
+   "galaxies_formula_closer": 10
+  }
+ },
+ "median_target_error_dex": 0.077,
+ "logMstar_Kroupa_range": [
+  10.13,
+  11.62
+ ],
+ "radius_kpc_range": [
+  5.7,
+  52.7
+ ]
+}
