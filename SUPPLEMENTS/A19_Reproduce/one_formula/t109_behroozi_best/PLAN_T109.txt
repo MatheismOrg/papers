@@ -1,0 +1,9 @@
+PLAN T109 (SA73, 1 December 2026, 20:37 PST, written before the run; follow-up, not part of the published paper).
+Search list item (a): the Behroozi, Wechsler and Conroy (2013) relation at its best case, treated exactly as Table 8 treats
+the Moster relation: expected halo M_E = sum M w / sum w on the same grid, w = Tinker (2008) mass function x Gaussian in
+log10 M* about Behroozi's M*(M, z) x the sample's selection (CLASH above 5e14, MaNGA above 1e14, else none). Width: their
+published intrinsic scatter 0.218 dex with 0.10 dex for stellar-mass errors (0.240 dex); the paper's 0.18 dex is also
+reported. M200c is turned into the virial mass with dc14.m200_to_mvir. Below M* = 10^9.5 the mean inversion (behroozi.halo).
+Nothing fitted. Scoring as T106 (base106.py): six dynamical scales, clusters with the baryon term M_p/f_b (hot gas counted).
+Reading set now: the formula's Table 8 errors (0.153, 0.370, 0.185, 0.116, 0.102, 0.100) are no more than 0.004 dex above
+this baseline's on every scale; any scale where the baseline is lower by more is reported as a loss.

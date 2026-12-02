@@ -1,0 +1,98 @@
+{
+ "disk": {
+  "sigma_0.240": {
+   "score": [
+    0.1609,
+    -0.0202
+   ],
+   "median_log_halo": 12.15
+  },
+  "sigma_0.18": {
+   "score": [
+    0.164,
+    -0.0218
+   ],
+   "median_log_halo": 12.106
+  }
+ },
+ "dwarfs": {
+  "sigma_0.240": {
+   "score": [
+    0.3966,
+    -0.1422
+   ],
+   "median_log_halo": 8.951
+  },
+  "sigma_0.18": {
+   "score": [
+    0.3966,
+    -0.1422
+   ],
+   "median_log_halo": 8.951
+  }
+ },
+ "ETG": {
+  "sigma_0.240": {
+   "score": [
+    0.1814,
+    0.0035
+   ],
+   "median_log_halo": 12.337
+  },
+  "sigma_0.18": {
+   "score": [
+    0.1818,
+    0.0061
+   ],
+   "median_log_halo": 12.299
+  }
+ },
+ "MaNGA": {
+  "sigma_0.240": {
+   "score": [
+    0.1167,
+    0.0325
+   ],
+   "median_log_halo": 14.383
+  },
+  "sigma_0.18": {
+   "score": [
+    0.1145,
+    0.029
+   ],
+   "median_log_halo": 14.435
+  }
+ },
+ "CLASH_centre": {
+  "sigma_0.240": {
+   "score": [
+    0.1038,
+    0.0118
+   ],
+   "median_log_halo": 14.875
+  },
+  "sigma_0.18": {
+   "score": [
+    0.1029,
+    0.0093
+   ],
+   "median_log_halo": 14.901
+  }
+ },
+ "CLASH_outer": {
+  "sigma_0.240": {
+   "score": [
+    0.1077,
+    0.074
+   ],
+   "median_log_halo": 14.878
+  },
+  "sigma_0.18": {
+   "score": [
+    0.1028,
+    0.0689
+   ],
+   "median_log_halo": 14.902
+  }
+ }
+}
