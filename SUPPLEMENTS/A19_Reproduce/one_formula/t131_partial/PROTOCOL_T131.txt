@@ -1,0 +1,12 @@
+PROTOCOL T131 (session SA73, 2 December 2026, about 07:58 PST, before any run). Follow-up, not in the paper.
+After T130 (no halo response: C = 0.01; full adiabatic contraction: C = -2.6; fitted C = -0.712).
+Question: with ONE number for how strongly the halo responds to the disk, set from the size exponent alone, does the
+analytic disk model also give the other two fitted values?
+Model: exactly T130's (mmw130.py), except the halo response: a dark shell starting at r_i ends at r_f = r_i Gamma^nu,
+Gamma the full Blumenthal ratio for that shell (Dutton et al. 2007 form); nu = 0 none, nu = 1 full.
+Sample: T130's draws with the same seed, 8,000 draws before the stellar-mass cut (for speed), r_fit = 4 R_d.
+Step 1: find nu in [0, 1] at which the fitted C equals -0.712 (bisection, to 0.01 in nu).
+Step 2, marks at that nu: (1) B within 0.20 of 0.818; (2) A within 0.3 dex of 11.748; (3) scatter about the plane at
+most 0.45 dex (T130 gave 0.40 with no response and 0.51 with full). Passing all three: three fitted numbers follow from one
+physical setting. Reported, not marks: nu itself; the same at r_fit = 2.2 and 6 R_d (nu re-found for each).
+No literature range for nu is used as a mark. All results reported, met or not.
