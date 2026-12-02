@@ -1,0 +1,353 @@
+{
+ "summary": {
+  "n": 41,
+  "median_e": 0.0733,
+  "mean_e": 0.0811,
+  "rms_about_zero": 0.1326,
+  "rms_about_median": 0.1052,
+  "constant_loo_rms": 0.1817,
+  "lensing_error_rms": 0.0862,
+  "spearman_e_z": -0.397,
+  "h0671": {
+   "median": 0.0458,
+   "rms": 0.1178
+  },
+  "median_gas_fraction": 0.1304,
+  "marks": {
+   "1_median_within_0.10": true,
+   "2_rms_zero_le_0.20": true,
+   "3_rms_median_le_0.15": true,
+   "4_beats_constant": true
+  }
+ },
+ "clusters": [
+  {
+   "name": "Abell2697",
+   "z": 0.232,
+   "MWL": 6.61,
+   "MWL_lo": 1.21,
+   "MWL_hi": 1.2,
+   "Mgas": 0.9
+  },
+  {
+   "name": "Abell0068",
+   "z": 0.2546,
+   "MWL": 6.82,
+   "MWL_lo": 1.01,
+   "MWL_hi": 1.11,
+   "Mgas": 0.8
+  },
+  {
+   "name": "Abell0115",
+   "z": 0.1971,
+   "MWL": 5.39,
+   "MWL_lo": 1.49,
+   "MWL_hi": 1.62,
+   "Mgas": 0.87
+  },
+  {
+   "name": "Abell0141",
+   "z": 0.23,
+   "MWL": 4.56,
+   "MWL_lo": 0.86,
+   "MWL_hi": 0.92,
+   "Mgas": 0.6
+  },
+  {
+   "name": "Abell0209",
+   "z": 0.206,
+   "MWL": 12.34,
+   "MWL_lo": 1.5,
+   "MWL_hi": 1.64,
+   "Mgas": 1.44
+  },
+  {
+   "name": "Abell0267",
+   "z": 0.23,
+   "MWL": 5.6,
+   "MWL_lo": 0.85,
+   "MWL_hi": 0.91,
+   "Mgas": 0.7
+  },
+  {
+   "name": "Abell0291",
+   "z": 0.196,
+   "MWL": 4.46,
+   "MWL_lo": 0.95,
+   "MWL_hi": 1.02,
+   "Mgas": 0.47
+  },
+  {
+   "name": "Abell0521",
+   "z": 0.2475,
+   "MWL": 5.39,
+   "MWL_lo": 0.93,
+   "MWL_hi": 0.99,
+   "Mgas": 1.08
+  },
+  {
+   "name": "Abell0586",
+   "z": 0.171,
+   "MWL": 7.21,
+   "MWL_lo": 1.4,
+   "MWL_hi": 1.6,
+   "Mgas": 0.73
+  },
+  {
+   "name": "Abell0611",
+   "z": 0.288,
+   "MWL": 9.11,
+   "MWL_lo": 1.56,
+   "MWL_hi": 1.67,
+   "Mgas": 0.69
+  },
+  {
+   "name": "Abell0697",
+   "z": 0.282,
+   "MWL": 7.71,
+   "MWL_lo": 1.43,
+   "MWL_hi": 1.54,
+   "Mgas": 1.22
+  },
+  {
+   "name": "ZwCl0857.9+2107",
+   "z": 0.2347,
+   "MWL": 2.07,
+   "MWL_lo": 1.08,
+   "MWL_hi": 0.99,
+   "Mgas": 0.34
+  },
+  {
+   "name": "Abell0750",
+   "z": 0.163,
+   "MWL": 6.15,
+   "MWL_lo": 1.35,
+   "MWL_hi": 1.71,
+   "Mgas": 0.55
+  },
+  {
+   "name": "Abell0773",
+   "z": 0.217,
+   "MWL": 10.07,
+   "MWL_lo": 1.0,
+   "MWL_hi": 1.07,
+   "Mgas": 1.1
+  },
+  {
+   "name": "Abell0781",
+   "z": 0.2984,
+   "MWL": 4.75,
+   "MWL_lo": 1.89,
+   "MWL_hi": 1.72,
+   "Mgas": 0.74
+  },
+  {
+   "name": "ZwCl0949.6+5207",
+   "z": 0.214,
+   "MWL": 4.97,
+   "MWL_lo": 1.04,
+   "MWL_hi": 1.13,
+   "Mgas": 0.4
+  },
+  {
+   "name": "Abell0907",
+   "z": 0.1669,
+   "MWL": 11.52,
+   "MWL_lo": 1.67,
+   "MWL_hi": 1.95,
+   "Mgas": 0.93
+  },
+  {
+   "name": "Abell0963",
+   "z": 0.205,
+   "MWL": 6.96,
+   "MWL_lo": 1.03,
+   "MWL_hi": 1.11,
+   "Mgas": 0.8
+  },
+  {
+   "name": "ZwCl1021.0+0426",
+   "z": 0.2906,
+   "MWL": 5.32,
+   "MWL_lo": 0.82,
+   "MWL_hi": 0.87,
+   "Mgas": 0.95
+  },
+  {
+   "name": "Abell1423",
+   "z": 0.213,
+   "MWL": 4.44,
+   "MWL_lo": 0.81,
+   "MWL_hi": 0.89,
+   "Mgas": 0.62
+  },
+  {
+   "name": "Abell1451",
+   "z": 0.1992,
+   "MWL": 8.17,
+   "MWL_lo": 0.96,
+   "MWL_hi": 1.04,
+   "Mgas": 1.02
+  },
+  {
+   "name": "ZwCl1231.4+1007",
+   "z": 0.229,
+   "MWL": 4.61,
+   "MWL_lo": 1.47,
+   "MWL_hi": 1.44,
+   "Mgas": 0.69
+  },
+  {
+   "name": "Abell1682",
+   "z": 0.226,
+   "MWL": 8.52,
+   "MWL_lo": 0.99,
+   "MWL_hi": 1.06,
+   "Mgas": 0.84
+  },
+  {
+   "name": "Abell1689",
+   "z": 0.1832,
+   "MWL": 12.57,
+   "MWL_lo": 1.4,
+   "MWL_hi": 1.53,
+   "Mgas": 1.31
+  },
+  {
+   "name": "Abell1763",
+   "z": 0.2279,
+   "MWL": 15.8,
+   "MWL_lo": 1.94,
+   "MWL_hi": 2.16,
+   "Mgas": 1.61
+  },
+  {
+   "name": "Abell1835",
+   "z": 0.2528,
+   "MWL": 10.97,
+   "MWL_lo": 1.44,
+   "MWL_hi": 1.56,
+   "Mgas": 1.43
+  },
+  {
+   "name": "Abell1914",
+   "z": 0.1712,
+   "MWL": 7.83,
+   "MWL_lo": 1.24,
+   "MWL_hi": 1.35,
+   "Mgas": 1.11
+  },
+  {
+   "name": "ZwCl1454.8+2233",
+   "z": 0.2578,
+   "MWL": 3.74,
+   "MWL_lo": 1.44,
+   "MWL_hi": 1.46,
+   "Mgas": 0.54
+  },
+  {
+   "name": "Abell2009",
+   "z": 0.153,
+   "MWL": 6.39,
+   "MWL_lo": 1.25,
+   "MWL_hi": 1.45,
+   "Mgas": 0.69
+  },
+  {
+   "name": "RXCJ1504.1-0248",
+   "z": 0.2153,
+   "MWL": 6.54,
+   "MWL_lo": 1.32,
+   "MWL_hi": 1.48,
+   "Mgas": 1.06
+  },
+  {
+   "name": "Abell2111",
+   "z": 0.229,
+   "MWL": 5.09,
+   "MWL_lo": 1.21,
+   "MWL_hi": 1.39,
+   "Mgas": 0.68
+  },
+  {
+   "name": "Abell2204",
+   "z": 0.1524,
+   "MWL": 9.92,
+   "MWL_lo": 1.59,
+   "MWL_hi": 1.82,
+   "Mgas": 1.23
+  },
+  {
+   "name": "Abell2219",
+   "z": 0.2281,
+   "MWL": 8.65,
+   "MWL_lo": 1.29,
+   "MWL_hi": 1.34,
+   "Mgas": 1.68
+  },
+  {
+   "name": "RXJ1720.1+2638",
+   "z": 0.164,
+   "MWL": 4.94,
+   "MWL_lo": 1.17,
+   "MWL_hi": 1.38,
+   "Mgas": 0.71
+  },
+  {
+   "name": "Abell2261",
+   "z": 0.224,
+   "MWL": 10.75,
+   "MWL_lo": 1.2,
+   "MWL_hi": 1.3,
+   "Mgas": 1.23
+  },
+  {
+   "name": "RXCJ2102.1-2431",
+   "z": 0.188,
+   "MWL": 3.71,
+   "MWL_lo": 0.79,
+   "MWL_hi": 0.87,
+   "Mgas": 0.46
+  },
+  {
+   "name": "RXJ2129.6+0005",
+   "z": 0.235,
+   "MWL": 3.46,
+   "MWL_lo": 1.22,
+   "MWL_hi": 1.14,
+   "Mgas": 0.67
+  },
+  {
+   "name": "Abell2390",
+   "z": 0.2329,
+   "MWL": 10.53,
+   "MWL_lo": 1.41,
+   "MWL_hi": 1.52,
+   "Mgas": 1.66
+  },
+  {
+   "name": "Abell2537",
+   "z": 0.2966,
+   "MWL": 8.57,
+   "MWL_lo": 1.82,
+   "MWL_hi": 2.03,
+   "Mgas": 0.83
+  },
+  {
+   "name": "Abell2552",
+   "z": 0.2998,
+   "MWL": 7.16,
+   "MWL_lo": 1.69,
+   "MWL_hi": 1.88,
+   "Mgas": 1.0
+  },
+  {
+   "name": "Abell2631",
+   "z": 0.2779,
+   "MWL": 5.61,
+   "MWL_lo": 1.78,
+   "MWL_hi": 1.58,
+   "Mgas": 0.97
+  }
+ ]
+}

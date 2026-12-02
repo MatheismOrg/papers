@@ -1,0 +1,17 @@
+PROTOCOL T113 (session SA73, 2 December 2026, about 04:50 PST, written after reading the first rows of the tables and
+before any statistic). Follow-up to the paper, not part of it. Search item (c): can the hot gas carry a cluster's halo,
+tested this time against INDEPENDENT weak-lensing masses (T105 used X-ray masses).
+Data: Mulroy et al. (2019, MNRAS 484, 60; arXiv:1901.11276, read from ar5iv, page SHA-256 begins 98114ed14106ab58871f),
+LoCuSS: Table 1 (redshift, weak-lensing M500 "MWL" with errors) and Table 2 (gas mass Mgas inside r500 from the
+weak-lensing mass). Every cluster with both values is used; none removed. Cosmology as published (h = 0.7).
+Rule under test, nothing fitted: M500 = Mgas / f_b, f_b = 0.0490 / 0.3175 = 0.1543. Error e = log10(MWL) - log10(Mgas / f_b).
+Marks, set now:
+ (1) median of e within +-0.10 dex;
+ (2) rms of e about zero at most 0.20 dex;
+ (3) rms of e about its median at most 0.15 dex;
+ (4) the rule's rms about zero is lower than that of a constant (the median of the other clusters' log MWL, leave one out).
+Also reported, not marks: the spread expected from the published lensing errors alone; e against redshift (Spearman);
+the effect of converting to h = 0.671 (gas mass scales as h^-2.5, lensing mass as h^-1).
+Limit stated now: the gas mass is measured inside the radius set by the lensing mass, so the two are not fully
+independent (a lensing mass too high raises the aperture and the gas mass with it, which damps the scatter).
+All marks are reported, met or not.
