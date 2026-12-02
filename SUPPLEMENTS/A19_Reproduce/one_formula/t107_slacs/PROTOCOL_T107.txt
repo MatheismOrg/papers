@@ -1,0 +1,29 @@
+PROTOCOL T107 (session SA73, 1 December 2026, written about 20:45 PST before any prediction or score; three rows of the
+table had been seen while reading its columns). A follow-up to the published paper, not part of it.
+Question: does the frozen formula (STASH) carry to a population it has never met, strong-lens early-type galaxies?
+
+Data: Auger et al. (2009, ApJ 705, 1099), the SLACS lenses, VizieR J/ApJ/705/1099 "lenses" (file SHA-256 begins
+24d8d4bcfa55afd88ff6). Every lens with a mass inside the Einstein radius (Mass), an Einstein radius in kpc (RE), both
+stellar masses (logMc Chabrier, logMs Salpeter), a velocity dispersion and an effective radius (V band; else I; else B).
+Target: log10 of the projected mass inside the Einstein radius, as published (their cosmology, h = 0.7, Omega_m = 0.3,
+which also turns the effective radius into kpc). No lens is removed. Reported also for type E alone.
+
+Predictions, everything frozen, nothing fitted here:
+ Stars: a Hernquist sphere with scale R_e / 1.8153 and mass M_pull = 10^logMs x 10^(0.38 log10(sigma/200) - 0.06), the
+   paper's IMF trend for spheroids (Posacki et al. 2015), for all three accounts.
+ Formula: final formula's halo, M_ref = mass(M_t = 10^11.339; A, B, C = 11.7481, 0.8178, -0.7119) with M_star = 10^logMc,
+   M_p = M_star (no cold gas), R_e, z, chosen by light (no halo selection); NFW cut at r_200, Dutton and Maccio c(M, z),
+   dark mass (1 - f_b) M_ref. No core (no gas).
+ Standard halos: the same with M_ref = M_E(M_star, z), the Moster expected halo for a sample chosen by light.
+ MOND: sphere mass M_b(r) nu(g_N / a0), a0 = 1.2e-10, simple-exponential nu as in compare46.py.
+ Stars alone, for reference.
+ Projected mass inside R: M(R) + integral from R outward of dM/dr [1 - sqrt(1 - R^2/r^2)] dr, to 30,000 kpc.
+Error: e = Mass - log10(prediction). Score: rms of e over lenses; mean of e; paired bootstrap over lenses (4,000 draws).
+
+Marks, set now:
+ (1) the formula's rms is no more than 0.004 dex above the lower of MOND's and the standard halos' ("matches or beats");
+ (2) the formula's mean error is within +-0.10 dex;
+ (3) the formula's rms is at most 0.15 dex.
+Known limits, stated now: lenses are picked for high mass at fixed light, which favors under-prediction by any account;
+the published stellar masses and sizes use h = 0.7 while the formula's constants use h = 0.671 (a few hundredths of a dex).
+All marks are reported, met or not.
