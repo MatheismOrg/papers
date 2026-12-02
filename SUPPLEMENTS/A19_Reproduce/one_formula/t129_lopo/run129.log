@@ -1,0 +1,8 @@
+baseline {'disk': 0.1495, 'dwarfs': 0.3639, 'ETG': 0.1851, 'MaNGA': 0.116, 'CLASH_centre': 0.102, 'CLASH_outer': 0.1002} 11.339
+left out disk 0.2276 baseline 0.1495 abc [10.3315, 0.8684, -2.1032] 55 s
+left out dwarfs 0.3746 baseline 0.3639 abc [11.6801, 0.7149, -0.2675] 106 s
+left out ETG 0.1931 baseline 0.1851 abc [11.7284, 0.9733, -1.1776] 151 s
+left out MaNGA 0.1161 baseline 0.116 abc [11.55, 0.8998, -1.0199] 204 s
+left out CLASH_centre 0.102 baseline 0.102 abc [11.5501, 0.8996, -1.0189] 232 s
+left out CLASH_outer 0.1004 baseline 0.1002 abc [11.5483, 0.8995, -1.021] 270 s
+DONE {'gains': 0, 'ties': 4, 'losses': 2, 'supported': False} 286 s

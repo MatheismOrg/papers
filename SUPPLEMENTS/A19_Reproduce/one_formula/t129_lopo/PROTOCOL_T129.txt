@@ -1,0 +1,17 @@
+PROTOCOL T129 (session SA73, 2 December 2026, about 06:55 PST, before any fit or score). Follow-up, not in the paper.
+Question: does fitting the formula's three backbone numbers (A, B, C) on more kinds of system than disks predict a kind
+left out better than the published fit on disks alone?
+Populations (the paper's benchmark rows, spheroids with the IMF trend, as compare46.py builds them): disks (149),
+dwarfs, early types, MaNGA brightest galaxies, CLASH centers, CLASH 100 to 600 kpc.
+Fixed, as published: t = 0.1501, kappa = 0.6229 (core), selection thresholds, floor, f_b. M_t is re-set from A, B, C by
+the paper's own step (P.calibrate, Mandelbaum 2016 red centrals), as in every fit of the paper.
+Loss on a training set: the mean over its populations of each population's squared host-weighted rms error (each
+population counts once). Fit by Nelder-Mead from the published A, B, C, then a second start at (11.5, 0.7, -0.5); best kept.
+Rotations: six; each leaves one population out, trains on the other five, scores the one left out. Also reported: the
+fit on all six (in-sample, for reference) and the published A, B, C scored the same way (the baseline).
+Reading set now: a rotation counts as a gain if its held-out error is at least 0.01 dex below the baseline's on that
+population, as a loss if at least 0.01 above, else a tie. The broader fit is supported if gains outnumber losses and no
+loss exceeds 0.03 dex. Held-out disks are scored on all 149 benchmark disks (the baseline's disks are then in-sample for
+the published fit, which favors the baseline).
+Not done here: the lensing stacks (no refit of the lensing pipeline), and the design choices themselves.
+All results reported, met or not.
