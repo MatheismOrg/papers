@@ -1,0 +1,79 @@
+A19 protocol T96 (session SA73, written and hashed 2026-12-01 17:16 PST, US Pacific). Hashed before any row of any
+table below is read. Seen before hashing: the tables' column names, units and value ranges (VizieR metadata), the
+catalogs' ReadMe files, summaries of the papers' methods, and the row counts. The five tables were downloaded to disk and
+their SHA-256 recorded (xxl_T96_data.sha256) without any value being displayed.
+Gary's request (1 Dec 2026, 16:57): "Let's go XXL ... You might as well do it." The sample was proposed the same day by
+another session (SO73 T67), which reported no score on it.
+
+WHY: blind on the HeCS clusters (T40) the formula recovered a sample's typical mass, not each cluster's (rms 0.58 dex
+against 0.41 for a constant at the median). That test had only the brightest galaxy's stars. T48 then put each CLASH
+cluster's hot gas into M_p (all baryons inside 400 to 600 kpc) and fixed in advance that HeCS could not test it. The XXL
+clusters have a measured gas mass inside a fixed 500 kpc, not tied to any mass estimate, and have never entered an A19
+fit, look or test. This is the blind test of the final formula's cluster branch with the hot gas counted.
+
+DATA (CDS VizieR, mirror vizier.cfa.harvard.edu, tab-separated, 1 December 2026):
+ D1 IX/52/xxl365gc    Adami et al. 2018 (A&A 620, A5), 302 clusters: z, Mgas500kpc (gas mass inside 500 kpc, 1e11 suns).
+ D2 IX/52/xxlnbcg     Ricci et al. 2018 (A&A 620, A13), 142 XXL-N clusters: position of the brightest cluster galaxy.
+ D3 IX/52/xxlngal     Guglielmo et al. 2018 (A&A 620, A7), 24,336 galaxies with spectra: position, z, Mass (log10 suns;
+                      LePhare, Bruzual and Charlot models, Chabrier IMF).
+ D4 IX/49/xxl100bc    Lavoie et al. 2016 (MNRAS 462, 4141), 85 clusters: BGCMass (1e11 suns; Salpeter IMF).
+ D5 J/ApJ/890/148/table2  Umetsu et al. 2020 (ApJ 890, 148), 136 XXL-N clusters with HSC lensing: M200 and e_M200 (1e14
+                      suns, biweight center and scale of the posterior of a free NFW fit; 200 times the critical density),
+                      S/N, and M200MT (the mass from the X-ray temperature T300kpc through the temperature-mass relation
+                      that the same paper calibrates on these lensing masses, "bias-corrected, weak-lensing-calibrated").
+ Known in advance from the paper: the lensing masses are noisy one by one (median S/N 1.1; 31 of 136 negative).
+
+SAMPLE: every cluster of D5 that has (i) Mgas500kpc > 0 in D1 and (ii) a brightest galaxy in D2 that lies within 2.0
+arcsec of a D3 galaxy with a stellar mass and with |z_galaxy - z_cluster| <= 0.02 (the nearest one if several). Joined on
+the XLSSC number. Set T: those with M200MT. Set L: all of them (every D5 cluster has a lensing M200).
+
+PREDICTION (blind_xxl_T96.py; nothing fitted): M_halo of the final formula (final_T62; A, B, C = 11.7481, 0.8178,
+-0.7119; halo-selected branch, q = 1, as T43; no core term, as T61) with
+ M* = 10^Mass of the brightest galaxy (Chabrier, as given), M_p = M* + Mgas500kpc (stars and hot gas inside 500 kpc, as T48),
+ z = the cluster's z in D1, R_e from the least-squares line of log R_e on log M* over the 50 A19 MaNGA BCGs (as T40),
+ selection S = [M200c > M_lim(z)] with log10 M_lim = 13.5 + 0.8 (z - 0.1) / 0.9 in h^-1 suns, h = 0.7: "The limiting mass
+ ... rises as a function of redshift from 10^13.5 h^-1 Msun at z = 0.1 to ~10^14.3 h^-1 Msun at z = 1" (Pierre et al.
+ 2016, A&A 592, A1, Section 2.1, for the C1 and C2 selections; the mass definition is not stated and is taken as M200c;
+ the line is extended below z = 0.1).
+Published values as given (no conversion of h). M_halo is compared with M200MT and with the lensing M200.
+
+TEST. d = log10(M_halo / M200MT) on set T. The formula with the hot gas passes the blind single-cluster test if
+ (a) |mean d| <= 0.10 dex;                                                          [as T40]
+ (b) rms d <= 0.30 dex;                                                             [as T40]
+ (c) rms d is below the rms of a constant at the set's median log M200MT, with the 95 percent interval of the difference
+     below zero (paired bootstrap of clusters, 4,000 draws, seed 20261201; the median retaken in each draw);
+ (d) on set L, the Spearman rank correlation of M_halo with the lensing M200 is positive, with its 95 percent bootstrap
+     interval above zero (same draws). A rank test because the lensing masses are too noisy one by one for a log error.
+All numbers are reported whatever the outcome. If it passes, the paper's limit "blind, only a sample's typical cluster
+mass is recovered" is revised to say what was recovered and on which sample; if not, the limit stands and this is
+reported as tried.
+
+ALSO SCORED, for reference, with the same statistics (not part of the test):
+ the formula without the gas (M_p = M*; T40's form); the gas term alone, M_p / f_b; the Moster relation inverted at its
+ mean at the brightest galaxy's M* (the standard halo from the same galaxy); the formula with no selection; the selection
+ line moved by -0.2 and +0.2 dex; a fixed threshold M200c > 1e14 (the bright sample's stated lower mass, M500 = 7e13:
+ Pacaud et al. 2016, A&A 592, A2); a gas-only power law, log M200MT = a + b log Mgas500kpc, fitted on four fifths of set T
+ and scored on the fifth (five folds by rank of XLSSC number modulo 5): the specialist that the formula should be judged
+ against; a constant at the median (not a prediction); M* from D4 x 0.61 (Salpeter to Chabrier, Madau and Dickinson 2014)
+ on the clusters that D4 shares, beside the D3 masses on the same clusters; and h = 0.70 to 0.671 conversions (M* x
+ 1.088, gas x 1.112, masses x 1.043).
+ Reported for each: N, mean, median and rms of d, rms about its own median, share within 0.3 dex, correlation of d with
+ log M* and with log Mgas, Spearman correlation with M200MT (set T) and with the lensing M200 (set L, with interval);
+ paired-bootstrap intervals of the formula's rms minus that of the gas-only law and of the formula without gas; and,
+ as description only, the median of log10(M_halo / lensing M200) for S/N >= 2 and >= 3 (selecting on S/N biases the
+ lensing masses upward).
+
+CAVEATS FIXED IN ADVANCE: M200MT is a temperature mass calibrated on this sample's lensing, not a lensing mass of each
+cluster; temperature and gas mass come from the same X-ray observations (spectra and images). The selection is a line
+through two quoted points, with an unstated mass definition. The brightest galaxy's mass rests on catalog photometry
+(MAG_AUTO) and on the survey's own identification; clusters whose brightest galaxy has no spectrum in D3 drop out. The
+aperture, 500 kpc, lies inside T48's 400 to 600 kpc. Known to the writer before hashing: Lavoie et al. find the brightest
+galaxy's mass to rise with cluster mass in the bright sample (slope near 1 for relaxed clusters), which no choice here
+uses. MOND's relation has no M200 and is not scored.
+
+DATA FILES (SHA-256, in xxl_T96_data.sha256):
+3eae6363e48c2593bdbc3211a14cc587be0167037416e161a6a994e0846d6d46  umetsu2020_table2.tsv
+2eb8b897d3f874b949cc0917e25e84195dcc5a009a6e0cf3415548235a02a3f8  xxl100bc.tsv
+fb618a28f40f9d1ff502c408032ce14aa82ae6aadebd50bb17762f3395103e2f  xxl365gc.tsv
+d9cef8f401783e5e02ae20ced49a91c144b0123d3dd1d0388ab0edb43dd6e492  xxlnbcg.tsv
+e3e80c173f5c4d332e4d4c2b36b379bda240271407dfa14209236a88cc67902c  xxlngal.tsv
