@@ -7,3 +7,9 @@ a constant 0.182. Both marks NOT met. With threshold 1e14: 0.123, within 0.004 o
 (too light). The result rests on the selection threshold, which the formula takes from each survey's stated cut; the
 gas rule needs no such choice. Reading: on single clusters the gas carries the halo better than the starlight plus a
 selection threshold; the gas step is worth building into the next version.
+
+Caveat added 2 December 2026, 06:05 PST (SA73): the gas mass here is measured inside r500 computed from the lensing mass
+itself, so the test is partly circular, as Section 7 of the paper warns for benchmarks scored at R_500. Gas mass inside r
+grows about as r, and r500 as M^(1/3), so an error in the lensing mass carries one third of itself into the gas mass and
+only two thirds shows in the residual. If all the scatter were such noise the uncoupled spread would be about 0.16 dex,
+not 0.105; the truth lies between. The clean comparison is the fixed-aperture one on XXL (T96: gas alone 0.22, formula 0.33).
