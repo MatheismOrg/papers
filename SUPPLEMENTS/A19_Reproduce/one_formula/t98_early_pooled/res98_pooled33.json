@@ -1,0 +1,38 @@
+{
+ "galaxies": 33,
+ "benchmark": 16,
+ "outside": 17,
+ "rms_all": {
+  "formula": 0.1851,
+  "standard_halos": 0.1958,
+  "MOND": 0.2017
+ },
+ "rms_benchmark": {
+  "formula": 0.1851,
+  "standard_halos": 0.1818,
+  "MOND": 0.1823
+ },
+ "rms_outside": {
+  "formula": 0.185,
+  "standard_halos": 0.2081,
+  "MOND": 0.2185
+ },
+ "formula_minus_standard_halos": {
+  "difference": -0.0108,
+  "ci95": [
+   -0.027,
+   0.0054
+  ],
+  "galaxies_formula_lower": 16,
+  "share_of_draws_formula_lower": 0.892
+ },
+ "formula_minus_MOND": {
+  "difference": -0.0167,
+  "ci95": [
+   -0.0501,
+   0.0141
+  ],
+  "galaxies_formula_lower": 15,
+  "share_of_draws_formula_lower": 0.854
+ }
+}
