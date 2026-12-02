@@ -1,0 +1,16 @@
+PROTOCOL T130 (session SA73, 2 December 2026, about 07:55 PST, written before any prediction is computed).
+Follow-up, not in the paper. Question: does a standard analytic model of disk formation predict the formula's fitted
+exponents, B = 0.818 on stellar mass and C = -0.712 on size (M_ref ~ M*^B R_e^C)?
+Model (Mo, Mao and White 1998, MMW): NFW halo of mass M_h (200 times critical, z = 0, h = 0.671, Omega_m = 0.3175),
+concentration from Dutton and Maccio (2014) with 0.11 dex scatter; spin lambda lognormal, median 0.035, sigma_ln 0.5;
+disk baryons m_d = M_p / M_h with j_d = m_d, M* from the Moster et al. (2013) z = 0 relation with 0.15 dex scatter, and
+M_p / M* from the power law fitted to the 149 SPARC disks in T126 (log M_p/M* = -0.2027 log M* + 2.2607);
+exponential disk scale R_d = lambda r_200 f_c^(-1/2) f_R / sqrt(2) with MMW's fitting functions f_c and f_R (eq. 23, 32);
+R_e = 1.678 R_d. The halo responds by adiabatic contraction (Blumenthal et al. 1986; spherical, disk as a sphere of the
+same enclosed mass). An observer fits an uncontracted NFW with the Dutton and Maccio c(M), as the formula does: M_ref is
+the halo mass whose uncontracted dark mass (1 - f_b) M_ref inside r_fit equals the model's contracted dark mass there.
+Primary r_fit = 4 R_d; also 2.2 R_d and 6 R_d; also without contraction.
+Sample: log M_h uniform 10.3 to 12.8, 40,000 draws, kept where 8.5 <= log M* <= 11 (the SPARC range).
+Fit: least squares of log M_ref on log M* and log R_e (B, C, and A at M* = 1e10, R_e = 3 kpc).
+Marks: (1) predicted C negative; (2) predicted C within 0.25 of -0.712; (3) predicted B within 0.20 of 0.818;
+(4) predicted A within 0.3 dex of 11.748. All reported, met or not, for the primary and every variant.

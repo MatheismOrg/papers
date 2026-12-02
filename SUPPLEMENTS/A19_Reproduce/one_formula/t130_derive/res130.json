@@ -1,0 +1,71 @@
+{
+ "primary_4Rd_contracted": {
+  "n": 31245,
+  "no_solution": 51,
+  "A": 13.049,
+  "B": 1.596,
+  "C": -2.62,
+  "rms": 0.51,
+  "median_Re_kpc": 4.3,
+  "size_slope": 0.275,
+  "marks": {
+   "1_C_negative": true,
+   "2_C_within_0.25": false,
+   "3_B_within_0.20": false,
+   "4_A_within_0.3": false
+  }
+ },
+ "2.2Rd_contracted": {
+  "n": 31180,
+  "no_solution": 116,
+  "A": 13.742,
+  "B": 1.879,
+  "C": -3.518,
+  "rms": 0.497,
+  "median_Re_kpc": 4.32,
+  "size_slope": 0.277,
+  "marks": {
+   "1_C_negative": true,
+   "2_C_within_0.25": false,
+   "3_B_within_0.20": false,
+   "4_A_within_0.3": false
+  }
+ },
+ "6Rd_contracted": {
+  "n": 31278,
+  "no_solution": 18,
+  "A": 12.622,
+  "B": 1.37,
+  "C": -1.909,
+  "rms": 0.491,
+  "median_Re_kpc": 4.3,
+  "size_slope": 0.275,
+  "marks": {
+   "1_C_negative": true,
+   "2_C_within_0.25": false,
+   "3_B_within_0.20": false,
+   "4_A_within_0.3": false
+  }
+ },
+ "4Rd_no_contraction": {
+  "n": 31296,
+  "no_solution": 0,
+  "A": 11.866,
+  "B": 0.767,
+  "C": 0.006,
+  "rms": 0.397,
+  "median_Re_kpc": 4.3,
+  "size_slope": 0.274,
+  "marks": {
+   "1_C_negative": false,
+   "2_C_within_0.25": false,
+   "3_B_within_0.20": true,
+   "4_A_within_0.3": true
+  }
+ },
+ "fitted": {
+  "A": 11.748,
+  "B": 0.818,
+  "C": -0.712
+ }
+}
