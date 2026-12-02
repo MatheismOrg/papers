@@ -1,0 +1,12 @@
+PROTOCOL T124 (session SA73, 2 December 2026, about 05:50 PST, before any prediction or score). Follow-up, not in the paper.
+Question: on the 41 LoCuSS clusters of T113, does the published formula (STASH, final_T62 with the hot gas counted, as in
+blind_xxl_T96.py) predict each cluster's weak-lensing M500, and how does it compare with the gas rule M500 = M_gas/f_b?
+Data: Mulroy et al. (2019; ar5iv page SHA-256 98114ed14106ab58871f...): z, MWL (M500, h = 0.7), M_gas inside r500,WL,
+L_K of the brightest cluster galaxy (LK,BCG). Clusters with LK,BCG; none removed otherwise.
+Inputs, set now: M_star = 0.8 x LK,BCG (K-band mass-to-light 0.8 suns per sun; 0.6 and 1.0 also reported); R_e from the
+MaNGA brightest-galaxy size relation as in T96; M_p = M_star + M_gas; selection threshold M200c > 5e14 suns as for CLASH
+(1e14 and none also reported). Masses to h = 0.671 (MWL x 0.7/0.671; M_gas x (0.7/0.671)^2.5). Formula M200c turned into
+M500c with the NFW profile and the Dutton and Maccio concentration the formula uses.
+Scores: rms of log10(MWL / prediction) about zero, for STASH, the gas rule, and a leave-one-out constant.
+Marks: (1) STASH rms at most 0.20 dex; (2) STASH rms no more than 0.02 dex above the gas rule's. Paired bootstrap interval
+(4,000 draws) of the difference STASH minus gas rule. All reported, met or not.
