@@ -1,0 +1,48 @@
+{
+ "galaxies": 16,
+ "points": 32,
+ "formula_all_data": 0.1850759115578554,
+ "standard_halos": 0.18178780828941685,
+ "MOND": 0.182290686397653,
+ "inner": {
+  "median_r_over_re": 0.2770921131848284,
+  "formula_rms": 0.22049036514336368,
+  "standard_halos_rms": 0.22108775120902882,
+  "MOND_rms": 0.22196750080164157,
+  "formula_mean": 0.03263137331342388,
+  "standard_halos_mean": 0.033462079782056835,
+  "MOND_mean": 0.03891921711416098,
+  "corr_formula_standard": 0.9999924869041918
+ },
+ "outer": {
+  "median_r_over_re": 8.237366623986343,
+  "formula_rms": 0.14103256700807937,
+  "standard_halos_rms": 0.13120145102350853,
+  "MOND_rms": 0.13111146892064093,
+  "formula_mean": -0.06622623089592672,
+  "standard_halos_mean": -0.004648158822667445,
+  "MOND_mean": -0.028360932862847667,
+  "corr_formula_standard": 0.8892016330053933
+ },
+ "mix_equal": 0.18101410148838085,
+ "mix_best_weight_in_sample": 0.7000000000000001,
+ "mix_best_in_sample": 0.180598293453124,
+ "mix_weight_chosen_without_the_galaxy": 0.1824550036222397,
+ "boot_mix_minus_standard": [
+  -0.007634120902751104,
+  -0.0006837763178564049,
+  0.0047057159792923105
+ ],
+ "boot_mix_minus_formula": [
+  -0.009314580538867348,
+  -0.004070580946460053,
+  0.0013911366756694035
+ ],
+ "boot_formula_minus_standard": [
+  -0.00838548380961541,
+  0.0033250278241228615,
+  0.013413090894436184
+ ],
+ "galaxies_formula_below_standard": 6,
+ "galaxies_mix_below_both": 1
+}
