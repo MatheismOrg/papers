@@ -1,0 +1,140 @@
+{
+ "disk": {
+  "n_hosts": 149,
+  "Moster_ME": [
+   0.1655,
+   -0.0098
+  ],
+  "Moster_ME_plus_baryons": [
+   0.1659,
+   -0.0276
+  ],
+  "Behroozi": [
+   0.1771,
+   -0.0273
+  ],
+  "Behroozi_plus_baryons": [
+   0.1787,
+   -0.0431
+  ],
+  "median_log_halo": {
+   "Moster_ME": 12.046,
+   "Behroozi": 12.037
+  }
+ },
+ "dwarfs": {
+  "n_hosts": 75,
+  "Moster_ME": [
+   0.4675,
+   -0.2431
+  ],
+  "Moster_ME_plus_baryons": [
+   0.4676,
+   -0.2433
+  ],
+  "Behroozi": [
+   0.3966,
+   -0.1422
+  ],
+  "Behroozi_plus_baryons": [
+   0.3969,
+   -0.1427
+  ],
+  "median_log_halo": {
+   "Moster_ME": 9.44,
+   "Behroozi": 8.951
+  }
+ },
+ "ETG": {
+  "n_hosts": 16,
+  "Moster_ME": [
+   0.1818,
+   0.0144
+  ],
+  "Moster_ME_plus_baryons": [
+   0.1813,
+   0.0068
+  ],
+  "Behroozi": [
+   0.1825,
+   0.0111
+  ],
+  "Behroozi_plus_baryons": [
+   0.1822,
+   0.0039
+  ],
+  "median_log_halo": {
+   "Moster_ME": 12.234,
+   "Behroozi": 12.219
+  }
+ },
+ "MaNGA": {
+  "n_hosts": 50,
+  "Moster_ME": [
+   0.1163,
+   0.0331
+  ],
+  "Moster_ME_plus_baryons": [
+   0.1162,
+   0.0328
+  ],
+  "Behroozi": [
+   0.1336,
+   -0.0755
+  ],
+  "Behroozi_plus_baryons": [
+   0.1336,
+   -0.0755
+  ],
+  "median_log_halo": {
+   "Moster_ME": 14.365,
+   "Behroozi": 15.979
+  }
+ },
+ "CLASH_centre": {
+  "n_hosts": 20,
+  "Moster_ME": [
+   0.1058,
+   0.031
+  ],
+  "Moster_ME_plus_baryons": [
+   0.102,
+   0.0097
+  ],
+  "Behroozi": [
+   0.2439,
+   -0.2209
+  ],
+  "Behroozi_plus_baryons": [
+   0.2463,
+   -0.2247
+  ],
+  "median_log_halo": {
+   "Moster_ME": 14.88,
+   "Behroozi": 16.418
+  }
+ },
+ "CLASH_outer": {
+  "n_hosts": 20,
+  "Moster_ME": [
+   0.1337,
+   0.111
+  ],
+  "Moster_ME_plus_baryons": [
+   0.1006,
+   0.0696
+  ],
+  "Behroozi": [
+   0.3406,
+   -0.3095
+  ],
+  "Behroozi_plus_baryons": [
+   0.3416,
+   -0.3161
+  ],
+  "median_log_halo": {
+   "Moster_ME": 14.881,
+   "Behroozi": 16.415
+  }
+ }
+}

@@ -1,0 +1,9 @@
+PLAN T106 (SA73, 1 December 2026, about 20:30 PST, written before the run; follow-up, not part of the published paper).
+A second standard-halo baseline, nothing fitted: the Behroozi, Wechsler and Conroy (2013) relation (behroozi.py, mean
+inversion, no scatter, no selection), scored on the six dynamical scales exactly as compare46.py scores the Moster
+halos (same rows, IMF trend, concentration, floor). For clusters both variants are reported: halo alone, and halo plus
+M_p / f_b with the hot gas (the baryon term Table 8 gives standard halos). The Moster halos are rerun in the same script
+as a check that it reproduces Table 8 (0.166, 0.440, 0.182, 0.116, 0.102, 0.101).
+Reading set now: the formula "matches or beats standard halos" is supported more broadly if its Table 8 errors
+(0.153, 0.370, 0.185, 0.116, 0.102, 0.100) are no more than 0.004 dex above the Behroozi baseline's on every scale;
+any scale where Behroozi is lower by more is reported as a loss.
