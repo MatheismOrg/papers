@@ -1,0 +1,17 @@
+PROTOCOL T112 (session SA73, 1 December 2026, 22:20 PST, written after reading the table's rows but before any
+prediction or score). Follow-up to the paper, not part of it. Search item (f): the formula's switch-over mass on an
+ordinary (not lens-selected) sample of massive gas-poor galaxies.
+Data: Velander et al. (2014, MNRAS 437, 2111; arXiv:1304.4265, read from ar5iv, page SHA-256 begins f821f3f2dc8b1b8c21ba),
+Tables 3 and 4: red lenses of CFHTLenS in stellar-mass bins, mean stellar mass (Chabrier, 1e10 h70^-2 suns) and
+scatter-corrected mean halo mass M200 (200 times critical, 1e11 h70^-1 suns) with asymmetric errors. The paper under test
+never used this analysis (its Hudson et al. 2015 check used the same survey with another method; M_t was set on
+Mandelbaum et al. 2016). Bins used: red S3 to S7 (S1, S2 are mostly blue with red errors of a factor of several; S8 has 12
+lenses). Converted to h = 0.671.
+Prediction, all frozen: red centrals as in the M_t calibration (harness_T45.red_pred): M_p = M_star, R_e = half the SPARC
+size relation, the bin's mean redshift, chosen by light; M_ref from the final formula (M_t = 10^11.339) against the same
+with standard halos alone (M_E). chi2 with the published error on the side of the deviation, in log10.
+Marks, set now: (1) formula chi2 at most 11.07 (5 bins, 95 percent); (2) formula chi2 no more than 1.0 above the standard
+halos' chi2; (3) in the two bins around the switch-over (S5 at 10^11.1 and S6 at 10^11.35) the formula's mean deviation is
+within +-0.15 dex. Also reported, not a mark: chi2 as log M_t is moved (as in look111.py).
+Limits stated now: the published halo masses come from a halo-model fit with its own assumptions (satellite fraction,
+concentration); the size relation for red galaxies is assumed, as in the calibration.
