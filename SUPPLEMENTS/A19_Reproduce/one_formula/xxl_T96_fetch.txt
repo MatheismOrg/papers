@@ -1,0 +1,38 @@
+A19 protocol T96: the five public tables, fetched 1 December 2026 (17:15 PST) from the CDS VizieR service (mirror at the
+Center for Astrophysics). The tables are not copied here; each request below returns the same rows.
+VizieR stamps every download with its time, so the SHA-256 of a whole file changes from one download to the next; the
+second hash covers the header line and the data rows only and should repeat.
+
+xxl365gc.tsv
+  request: https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=IX/52/xxl365gc&-out.max=unlimited&-out.all
+  rows: 302
+  sha256 of the file as fetched (in PROTOCOL_T96.txt): fb618a28f40f9d1ff502c408032ce14aa82ae6aadebd50bb17762f3395103e2f
+  sha256 of header line and rows: 2c5839c8a4fa2719f1821a166a669d46500069f733d73b7c37145f427cb13aa9
+
+xxlnbcg.tsv
+  request: https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=IX/52/xxlnbcg&-out.max=unlimited&-out.all
+  rows: 142
+  sha256 of the file as fetched (in PROTOCOL_T96.txt): d9cef8f401783e5e02ae20ced49a91c144b0123d3dd1d0388ab0edb43dd6e492
+  sha256 of header line and rows: ae066d3377a842a791c0dbab4ac9e7bcd0a0a64a4b36abfdc695fd74b91ff98f
+
+xxlngal.tsv
+  request: https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=IX/52/xxlngal&-out.max=unlimited&-out=RAJ2000&-out=DEJ2000&-out=z&-out=bMass&-out=Mass&-out=BMass&-out=XLSSC3r200u&-out=DRr200u
+  rows: 24336
+  sha256 of the file as fetched (in PROTOCOL_T96.txt): e3e80c173f5c4d332e4d4c2b36b379bda240271407dfa14209236a88cc67902c
+  sha256 of header line and rows: d3a5c97649bb21c578682528fa0f9d750740a3251493927f11a1d6182738265d
+
+xxl100bc.tsv
+  request: https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=IX/49/xxl100bc&-out.max=unlimited&-out.all
+  rows: 85
+  sha256 of the file as fetched (in PROTOCOL_T96.txt): 2eb8b897d3f874b949cc0917e25e84195dcc5a009a6e0cf3415548235a02a3f8
+  sha256 of header line and rows: a9e48dca7d15db6a41c41af516ffd7bd6918ba44b9ba9a6922541d4abb51dc69
+
+umetsu2020_table2.tsv
+  request: https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J/ApJ/890/148/table2&-out.max=unlimited&-out.all
+  rows: 136
+  sha256 of the file as fetched (in PROTOCOL_T96.txt): 3eae6363e48c2593bdbc3211a14cc587be0167037416e161a6a994e0846d6d46
+  sha256 of header line and rows: 1d45e1073653ffa56be45c2461df1fa80252e93486b366f57afaa32176170a4b
+
+Sources: Adami et al. 2018, A&A 620, A5 (xxl365gc); Ricci et al. 2018, A&A 620, A13 (xxlnbcg); Guglielmo et al. 2018,
+A&A 620, A7 (xxlngal); Lavoie et al. 2016, MNRAS 462, 4141 (xxl100bc); Umetsu et al. 2020, ApJ 890, 148 (table2).
+This research has made use of the VizieR catalogue access tool, CDS, Strasbourg, France.

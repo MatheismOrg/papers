@@ -1,0 +1,361 @@
+{
+ "protocol_sha256": "2a35ba66f75d8feafef4c3679c547f7a1590bb29effaf3767e7d1b10a7052fda",
+ "data_sha256": {
+  "xxl365gc": "fb618a28f40f9d1ff502c408032ce14aa82ae6aadebd50bb17762f3395103e2f",
+  "xxlnbcg": "d9cef8f401783e5e02ae20ced49a91c144b0123d3dd1d0388ab0edb43dd6e492",
+  "xxlngal": "e3e80c173f5c4d332e4d4c2b36b379bda240271407dfa14209236a88cc67902c",
+  "xxl100bc": "2eb8b897d3f874b949cc0917e25e84195dcc5a009a6e0cf3415548235a02a3f8",
+  "umetsu2020_table2": "3eae6363e48c2593bdbc3211a14cc587be0167037416e161a6a994e0846d6d46"
+ },
+ "counts": {
+  "D5": 136,
+  "with_gas": 116,
+  "with_bcg_entry": 102,
+  "with_bcg_mass": 34
+ },
+ "N": 34,
+ "N_setT": 31,
+ "N_setL": 34,
+ "P_RE": [
+  0.435,
+  -3.9371
+ ],
+ "f_b": 0.15433070866141732,
+ "ranges": {
+  "z": [
+   0.054,
+   0.313,
+   0.534
+  ],
+  "logMstar": [
+   10.68,
+   11.43,
+   11.83
+  ],
+  "logMgas": [
+   11.03,
+   12.53,
+   13.15
+  ],
+  "logM200MT": [
+   13.78,
+   14.03,
+   14.83
+  ],
+  "lensing_SN": [
+   -0.6,
+   1.2,
+   5.7
+  ],
+  "bcg_flags": {
+   "s": 34
+  }
+ },
+ "predictors": {
+  "formula_gas": {
+   "N": 31,
+   "mean": 0.2135,
+   "median": 0.2283,
+   "rms": 0.3254,
+   "rms_about_median": 0.246,
+   "within_0p3": 0.548,
+   "corr_d_logMstar": 0.571,
+   "corr_d_logMgas": -0.311,
+   "spearman_M200MT": 0.29,
+   "spearman_lensing_M200": -0.159,
+   "spearman_lensing_M200_ci95": [
+    -0.4986,
+    -0.1579,
+    0.2042
+   ],
+   "median_log_ratio_to_lensing_SN_ge_2": [
+    9,
+    -0.077
+   ],
+   "median_log_ratio_to_lensing_SN_ge_3": [
+    5,
+    -0.262
+   ]
+  },
+  "formula_no_gas": {
+   "N": 31,
+   "mean": 0.153,
+   "median": 0.1986,
+   "rms": 0.3107,
+   "rms_about_median": 0.2743,
+   "within_0p3": 0.581,
+   "corr_d_logMstar": 0.598,
+   "corr_d_logMgas": -0.396,
+   "spearman_M200MT": 0.142,
+   "spearman_lensing_M200": -0.23,
+   "spearman_lensing_M200_ci95": [
+    -0.5659,
+    -0.2318,
+    0.1447
+   ],
+   "median_log_ratio_to_lensing_SN_ge_2": [
+    9,
+    -0.124
+   ],
+   "median_log_ratio_to_lensing_SN_ge_3": [
+    5,
+    -0.299
+   ]
+  },
+  "gas_term_only": {
+   "N": 31,
+   "mean": -0.7042,
+   "median": -0.7334,
+   "rms": 0.7414,
+   "rms_about_median": 0.2337,
+   "within_0p3": 0.032,
+   "corr_d_logMstar": 0.282,
+   "corr_d_logMgas": 0.461,
+   "spearman_M200MT": 0.566,
+   "spearman_lensing_M200": 0.166,
+   "spearman_lensing_M200_ci95": [
+    -0.2302,
+    0.168,
+    0.5253
+   ],
+   "median_log_ratio_to_lensing_SN_ge_2": [
+    9,
+    -0.976
+   ],
+   "median_log_ratio_to_lensing_SN_ge_3": [
+    5,
+    -1.032
+   ]
+  },
+  "moster_mean_inversion": {
+   "N": 31,
+   "mean": 0.3209,
+   "median": 0.4185,
+   "rms": 0.8497,
+   "rms_about_median": 0.7928,
+   "within_0p3": 0.258,
+   "corr_d_logMstar": 0.966,
+   "corr_d_logMgas": -0.101,
+   "spearman_M200MT": -0.015,
+   "spearman_lensing_M200": -0.283,
+   "spearman_lensing_M200_ci95": [
+    -0.6266,
+    -0.2853,
+    0.1065
+   ],
+   "median_log_ratio_to_lensing_SN_ge_2": [
+    9,
+    -0.259
+   ],
+   "median_log_ratio_to_lensing_SN_ge_3": [
+    5,
+    -0.457
+   ]
+  },
+  "formula_gas_no_selection": {
+   "N": 31,
+   "mean": -0.6391,
+   "median": -0.6413,
+   "rms": 0.6751,
+   "rms_about_median": 0.2176,
+   "within_0p3": 0.032,
+   "corr_d_logMstar": 0.322,
+   "corr_d_logMgas": 0.324,
+   "spearman_M200MT": 0.549,
+   "spearman_lensing_M200": 0.134,
+   "spearman_lensing_M200_ci95": [
+    -0.2609,
+    0.1356,
+    0.5026
+   ],
+   "median_log_ratio_to_lensing_SN_ge_2": [
+    9,
+    -0.921
+   ],
+   "median_log_ratio_to_lensing_SN_ge_3": [
+    5,
+    -1.015
+   ]
+  },
+  "formula_gas_line_minus_0p2": {
+   "N": 31,
+   "mean": 0.1198,
+   "median": 0.1197,
+   "rms": 0.2834,
+   "rms_about_median": 0.2568,
+   "within_0p3": 0.645,
+   "corr_d_logMstar": 0.632,
+   "corr_d_logMgas": -0.258,
+   "spearman_M200MT": 0.254,
+   "spearman_lensing_M200": -0.16,
+   "spearman_lensing_M200_ci95": [
+    -0.4976,
+    -0.1608,
+    0.2002
+   ],
+   "median_log_ratio_to_lensing_SN_ge_2": [
+    9,
+    -0.204
+   ],
+   "median_log_ratio_to_lensing_SN_ge_3": [
+    5,
+    -0.304
+   ]
+  },
+  "formula_gas_line_plus_0p2": {
+   "N": 31,
+   "mean": 0.3255,
+   "median": 0.3517,
+   "rms": 0.4031,
+   "rms_about_median": 0.2392,
+   "within_0p3": 0.323,
+   "corr_d_logMstar": 0.506,
+   "corr_d_logMgas": -0.361,
+   "spearman_M200MT": 0.355,
+   "spearman_lensing_M200": -0.103,
+   "spearman_lensing_M200_ci95": [
+    -0.4637,
+    -0.1001,
+    0.2545
+   ],
+   "median_log_ratio_to_lensing_SN_ge_2": [
+    9,
+    0.064
+   ],
+   "median_log_ratio_to_lensing_SN_ge_3": [
+    5,
+    -0.199
+   ]
+  },
+  "formula_gas_fixed_1e14": {
+   "N": 31,
+   "mean": 0.2841,
+   "median": 0.3181,
+   "rms": 0.3799,
+   "rms_about_median": 0.2545,
+   "within_0p3": 0.452,
+   "corr_d_logMstar": 0.469,
+   "corr_d_logMgas": -0.427,
+   "spearman_M200MT": 0.125,
+   "spearman_lensing_M200": -0.156,
+   "spearman_lensing_M200_ci95": [
+    -0.4971,
+    -0.1588,
+    0.2041
+   ],
+   "median_log_ratio_to_lensing_SN_ge_2": [
+    9,
+    0.039
+   ],
+   "median_log_ratio_to_lensing_SN_ge_3": [
+    5,
+    -0.252
+   ]
+  },
+  "gas_only_power_law_cv": {
+   "N": 31,
+   "mean": -0.0013,
+   "median": 0.0047,
+   "rms": 0.2166,
+   "rms_about_median": 0.2167,
+   "within_0p3": 0.806,
+   "corr_d_logMstar": 0.171,
+   "corr_d_logMgas": 0.08,
+   "spearman_M200MT": 0.538
+  }
+ },
+ "gas_only_coefficients_by_fold": [
+  [
+   0.6610192698184721,
+   5.812483376963525
+  ],
+  [
+   0.46298223497933405,
+   8.26450447337724
+  ],
+  [
+   0.5256683839507279,
+   7.514357556566921
+  ],
+  [
+   0.5269006960886714,
+   7.486714448357235
+  ],
+  [
+   0.5525213018549828,
+   7.150356965311856
+  ]
+ ],
+ "constant_median": {
+  "N": 31,
+  "rms": 0.2628
+ },
+ "mark_c_formula_minus_constant_ci95": [
+  -0.0159,
+  0.0652,
+  0.1623
+ ],
+ "formula_minus_gas_only_power_law_cv_rms_ci95": [
+  0.043,
+  0.1102,
+  0.1751
+ ],
+ "formula_minus_formula_no_gas_rms_ci95": [
+  -0.0235,
+  0.0164,
+  0.0428
+ ],
+ "formula_minus_gas_term_only_rms_ci95": [
+  -0.5246,
+  -0.4156,
+  -0.3069
+ ],
+ "formula_minus_moster_mean_inversion_rms_ci95": [
+  -0.7303,
+  -0.5166,
+  -0.3272
+ ],
+ "spearman_lensing_M200_of_Mgas": [
+  0.195,
+  [
+   -0.1977,
+   0.1978,
+   0.556
+  ]
+ ],
+ "spearman_lensing_M200_of_Mstar": [
+  -0.276,
+  [
+   -0.6258,
+   -0.282,
+   0.1126
+  ]
+ ],
+ "spearman_M200MT_of_Mgas_and_Mstar": [
+  0.602,
+  -0.082
+ ],
+ "lavoie_masses_shared_clusters": {
+  "N": 5,
+  "with_D4": {
+   "mean": 0.2151,
+   "rms": 0.2946
+  },
+  "with_D3": {
+   "mean": 0.1175,
+   "rms": 0.3407
+  },
+  "median_log_D4_over_D3": 0.062
+ },
+ "h_converted": {
+  "mean": 0.2299,
+  "rms": 0.3379
+ },
+ "marks": {
+  "a_abs_mean_le_0p10": false,
+  "b_rms_le_0p30": false,
+  "c_below_constant_interval_below_zero": false,
+  "d_rank_with_lensing_interval_above_zero": false
+ },
+ "passes": false
+}
