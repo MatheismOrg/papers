@@ -1,0 +1,26 @@
+[
+ {
+  "logMstar": 9.829,
+  "Re_SPARC": 3.42,
+  "R50_SDSS": 2.47,
+  "halo_shift_dex": 0.101,
+  "dev_before": 0.253,
+  "dev_after": 0.354
+ },
+ {
+  "logMstar": 10.465,
+  "Re_SPARC": 4.76,
+  "R50_SDSS": 3.35,
+  "halo_shift_dex": 0.109,
+  "dev_before": 0.283,
+  "dev_after": 0.392
+ },
+ {
+  "logMstar": 10.851,
+  "Re_SPARC": 5.81,
+  "R50_SDSS": 4.27,
+  "halo_shift_dex": 0.095,
+  "dev_before": 0.103,
+  "dev_after": 0.198
+ }
+]
