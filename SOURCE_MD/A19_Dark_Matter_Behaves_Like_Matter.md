@@ -1,4 +1,4 @@
-# Dark Matter in One Formula Beats or Matches MOND and Standard Halos at Every Scale from Dwarfs to Clusters, Fitted on Disk Galaxies
+# STASH: Dark Matter in One Formula Beats or Matches MOND and Standard Halos at Every Scale from Dwarfs to Clusters, Fitted on Disk Galaxies
 
 Gary Abraham Bernstein
 
