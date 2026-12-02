@@ -1,0 +1,30 @@
+{
+ "n": 106,
+ "f_b": 0.1543,
+ "median_fgas": 0.13,
+ "median_e": 0.0745,
+ "mean_e": 0.128,
+ "rms_about_zero": 0.2171,
+ "rms_about_median": 0.1833,
+ "spearman_e_z": 0.175,
+ "spearman_ci95": [
+  -0.02,
+  0.362
+ ],
+ "one_number_cv_rms": 0.1835,
+ "z_range": [
+  0.0473,
+  1.235
+ ],
+ "with_lensing_mass_in_table1": {
+  "n": 1,
+  "median_e": -0.0102,
+  "rms_about_zero": 0.0102
+ },
+ "marks": {
+  "1_median_within_0.10": true,
+  "2_rms_zero_le_0.20": false,
+  "3_rms_median_le_0.15": false,
+  "4_no_z_trend": true
+ }
+}

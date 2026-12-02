@@ -1,0 +1,56 @@
+{
+ "w_max": 1.4049748841488772,
+ "w_percentiles_50_90_99": [
+  0.399,
+  1.164,
+  1.399
+ ],
+ "tanh (paper)": {
+  "t": 0.1501,
+  "kappa": 0.6229,
+  "bound_hits": [],
+  "weighted_loss": 0.026996,
+  "kept": 0.1495,
+  "dropped": 0.3418,
+  "all": 0.1894,
+  "slow_dropped": 0.414,
+  "n_max": 0.704,
+  "n_median_where_gas": 0.244
+ },
+ "1 - exp (Gemini)": {
+  "t": 0.1457,
+  "kappa": 0.7643,
+  "bound_hits": [],
+  "weighted_loss": 0.026994,
+  "kept": 0.1497,
+  "dropped": 0.3416,
+  "all": 0.1892,
+  "slow_dropped": 0.4125,
+  "n_max": 0.658,
+  "n_median_where_gas": 0.263
+ },
+ "min(kappa w, 1)": {
+  "t": 0.1447,
+  "kappa": 0.5316,
+  "bound_hits": [],
+  "weighted_loss": 0.027087,
+  "kept": 0.1492,
+  "dropped": 0.3441,
+  "all": 0.1905,
+  "slow_dropped": 0.4209,
+  "n_max": 0.747,
+  "n_median_where_gas": 0.212
+ },
+ "kappa w, no cap": {
+  "t": 0.1447,
+  "kappa": 0.5316,
+  "bound_hits": [],
+  "weighted_loss": 0.027087,
+  "kept": 0.1492,
+  "dropped": 0.3441,
+  "all": 0.1905,
+  "slow_dropped": 0.4209,
+  "n_max": 0.747,
+  "n_median_where_gas": 0.212
+ }
+}

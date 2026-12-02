@@ -1,0 +1,21 @@
+PROTOCOL T105 (session SA73, 1 December 2026, written about 20:16 PST before any statistic of the sample was computed;
+four rows of the gas table had been seen while reading its header: fgas 0.128, 0.150, 0.189, 0.132).
+A follow-up to the published paper, not part of it. Question: for clusters, can the hot gas carry the halo with no new number?
+
+Rule under test (nothing fitted): the formula's first term read at r500, with gas as the baryons:
+    M500_predicted = M_gas(<r500) / f_b,   f_b = 0.0490 / 0.3175 = 0.1543.
+Its error for a cluster with measured gas fraction fgas = M_gas / M_total inside r500 is
+    e = log10(M_total / M_predicted) = log10(f_b / fgas).
+Sample: every cluster of Table 2 of Corasaniti, Sereno and Ettori (2021, ApJ 911, 82; VizieR J/ApJ/911/82/table2) with fgas > 0.
+File hashes as fetched: table1 df771e78fb6d80e63882..., table2 acb149a24e48a0dc5285... (first 20 hex of SHA-256).
+No cluster is removed. Known limit, stated now: the total masses behind these gas fractions come mostly from the same X-ray
+data as the gas, so this is not an independent lensing test; it tests the level and spread of the rule only.
+
+Marks, set now:
+ (1) median of e within +-0.10 dex;
+ (2) rms of e about zero at most 0.20 dex (the formula's error on single XXL clusters was 0.33, a constant's 0.26);
+ (3) rms of e about its own median at most 0.15 dex;
+ (4) no trend with redshift: 95 percent bootstrap interval of the Spearman rank correlation of e with z includes zero.
+Also reported, not marks: the one-number version (a constant shift fitted in 5-fold cross-validation), stars ignored,
+the number of clusters, and the result on the subsample that also has a lensing mass in Table 1.
+All marks are reported, met or not.
