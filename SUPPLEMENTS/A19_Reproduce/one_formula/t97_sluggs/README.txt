@@ -16,3 +16,5 @@ res97_sluggs.json   Its output. 17 galaxies pass the rules (E, S0 or E/S0; a mas
                     Error in log acceleration at 5 R_e: formula 0.185 dex (mean -0.003), standard halos 0.208 (+0.015),
                     MOND's relation 0.218 (-0.091), stars alone 0.509 (-0.434). Formula minus standard halos -0.023
                     (interval -0.046 to +0.005), minus MOND -0.033 (-0.095 to +0.022); closer on 10 of 17 against each.
+                    An equal mix of the formula's halo and the standard halo (Section 6.3) scores 0.195 dex here, above
+                    the formula's 0.185 (formula minus mix -0.010, interval -0.021 to +0.006).

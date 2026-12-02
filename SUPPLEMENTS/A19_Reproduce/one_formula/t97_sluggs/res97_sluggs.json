@@ -144,19 +144,40 @@
    -0.76071,
    -0.13969,
    -0.99878
+  ],
+  "equal_mix_of_formula_and_standard_halo": [
+   -0.13905,
+   0.05931,
+   -0.00682,
+   0.02311,
+   0.49029,
+   -0.08939,
+   0.06243,
+   0.03901,
+   -0.00495,
+   -0.16606,
+   0.28659,
+   0.05196,
+   -0.21755,
+   0.05046,
+   0.08907,
+   0.03226,
+   -0.4419
   ]
  },
  "rms": {
   "formula": 0.185,
   "standard_halos": 0.2081,
   "MOND": 0.2184,
-  "stars_alone": 0.5094
+  "stars_alone": 0.5094,
+  "equal_mix_of_formula_and_standard_halo": 0.1946
  },
  "mean": {
   "formula": -0.0025,
   "standard_halos": 0.0147,
   "MOND": -0.0914,
-  "stars_alone": -0.4343
+  "stars_alone": -0.4343,
+  "equal_mix_of_formula_and_standard_halo": 0.007
  },
  "formula_minus": {
   "standard_halos": {
@@ -172,6 +193,14 @@
    "ci95": [
     -0.0948,
     0.0221
+   ],
+   "galaxies_formula_closer": 10
+  },
+  "equal_mix_of_formula_and_standard_halo": {
+   "difference": -0.0096,
+   "ci95": [
+    -0.0211,
+    0.006
    ],
    "galaxies_formula_closer": 10
   }
