@@ -1,0 +1,82 @@
+{
+ "conversion_points": {
+  "red": [
+   [
+    9.893,
+    0.132
+   ],
+   [
+    10.372,
+    0.11
+   ],
+   [
+    10.8,
+    0.113
+   ],
+   [
+    11.142,
+    0.091
+   ],
+   [
+    11.428,
+    0.048
+   ],
+   [
+    11.666,
+    0.043
+   ]
+  ],
+  "blue": [
+   [
+    9.797,
+    0.039
+   ],
+   [
+    10.292,
+    0.014
+   ],
+   [
+    10.719,
+    0.014
+   ],
+   [
+    11.093,
+    -0.004
+   ],
+   [
+    11.39,
+    -0.065
+   ],
+   [
+    11.65,
+    -0.036
+   ]
+  ]
+ },
+ "halos_converted_baryons_published": {
+  "STASH": {
+   "chi2_f0": 69.3,
+   "best": 46.2,
+   "marginal": 50.67,
+   "marginal_minus_STASH": 0.0
+  },
+  "STASH-2": {
+   "chi2_f0": 87.44,
+   "best": 41.86,
+   "marginal": 47.78,
+   "marginal_minus_STASH": -2.89
+  },
+  "MOND": {
+   "chi2_f0": 88.99,
+   "best": 48.15,
+   "marginal": 54.64,
+   "marginal_minus_STASH": 3.97
+  },
+  "standard": {
+   "chi2_f0": 79.27,
+   "best": 61.98,
+   "marginal": 66.06,
+   "marginal_minus_STASH": 15.39
+  }
+ }
+}

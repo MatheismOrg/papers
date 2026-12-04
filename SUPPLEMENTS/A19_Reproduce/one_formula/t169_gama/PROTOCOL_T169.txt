@@ -1,0 +1,28 @@
+PROTOCOL T169 (session SA73, 4 December 2026, written at 15:02 PST, before any GAMA galaxy was matched to SDSS and before
+any score). A follow-up to the published paper, not part of it.
+
+Question: the paper's main lensing test uses the four KiDS-1000 stellar-mass stacks of Brouwer et al. (2021), whose lens
+masses were normalized to the GAMA stellar masses of Taylor et al. (2011) (SDSS and VIKING photometry, flux-scale
+corrected). The switch-over mass was set on the NYU-VAGC scale (Mandelbaum et al. 2016), and T168 found CFHTLenS masses
+off that scale by color- and mass-dependent amounts. Is the GAMA scale off too, and does it change the KiDS comparison?
+
+Data: GAMA DR4 StellarMassesv19 (Taylor et al. method; total mass = logmstar + log10 fluxscale; rest-frame uminusr) and
+TilingCatv46 (positions), both from the GAMA DR4 file server; galaxies with nQ above 2 and z 0.02 to 0.5. SDSS DR17
+SpecObj with galSpecExtra (MPA-JHU lgm_tot_p50 above 0), class GALAXY, zWarning = 0, z 0.02 to 0.5, in the three GAMA
+equatorial fields (G09: RA 129 to 141, G12: 174 to 186, G15: 211.5 to 223.5; Dec -3 to +3). Match within 1 arcsec and
+|z_GAMA - z_SDSS| below 0.01. Red: rest-frame u - r of at least 2.2; blue: below 2.2. MPA to VAGC as in T168 (Mandelbaum's
+bins of the same color). Offset Delta = log M_GAMA - log M_VAGC, median and bootstrap 68 percent interval in bins of the
+mean mass [9.5, 10.0), [10.0, 10.5), [10.5, 11.0), [11.0, 11.3), [11.3, 11.6), [11.6, 12.5], all z (used) and z 0.1
+to 0.4 (check).
+
+Rescore: the four KiDS stacks as in T164 (29 points, primary mask), with each population row's stellar mass converted,
+M_conv = M - Delta(M - Delta/2) (red offsets for early-type rows, blue for late-type rows; bins with at least 10 matches;
+flat outside), and the gas mass, size and baryonic signal recomputed from the converted mass, while the radii of the
+measured points stay as published (they are where the signal was measured). STASH, STASH-2 (frozen), MOND, standard
+halos: chi2 at f = 0 and T164's marginal over the same contamination grid, on published and converted masses.
+
+Marks, set now:
+ (1) every bin with at least 50 matches has |median Delta| at most 0.10 dex (the scales agree);
+ (2) after the conversion, MOND minus STASH in the marginal stays within +-2 (T164's tie is robust);
+ (3) after the conversion, standard halos stay at least 20 above STASH in the marginal.
+All marks are reported, met or not.
