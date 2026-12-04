@@ -74,3 +74,18 @@ the ranking is robust. Revision: candidate for the cluster branch, reported sepa
 - Asadi et al. (2026, arXiv:2611.15852, nuclear atomic dark matter) as a particle model whose halos STASH's could test:
   5/10.
 - Dwarfs' size trend (Table 11, forecast 2): still untestable; only five dwarfs qualify.
+
+## 7. Added later on 4 December (15:44 PST): lensing by galaxy type and the stray-lens allowance (T177 to T180)
+
+- KiDS lensing by type (Brouwer et al. 2021, Fig. 8; published masses, no allowance): disk-type lenses MOND 23.6, STASH-2
+  35.8, STASH 47.7, standard halos 126.0; early types standard halos 15.3, STASH 17.5, MOND 92.1. STASH leads only on the
+  pooled stacks. Revision: give every model's per-type scores next to the pooled ones. 8/10 (T177).
+- No NFW halo along the rotation-curve trade between mass and concentration fits disk lensing as well as MOND (best 35.8,
+  STASH-2's point; 41.8 on the rule's SPARC scale): the open point is the halo's outer profile (T178). 8/10.
+- The lensing ranking depends on the stray-lens allowance: none (paper): STASH ahead; flat up to 20 percent: STASH, STASH-2
+  and MOND level (T164, T179); calibrated on Brouwer et al.'s MICE test (27 of 168 settings): stellar-mass stacks STASH
+  56.7, STASH-2 59.8, MOND 60.6, standard 103.3; by type STASH-2 47.8, STASH 63.1, MOND 79.6, standard 144.9 (T180).
+  Revision: show all three and say the ranking depends on the allowance. 8/10.
+- Forecast 6 (MaNGA centrals from deeper single-Sersic fits) with the Siena Galaxy Atlas 2020 Tractor fits: undecided
+  (error 0.106, correlation 0.42 on 27 free fits); these fits keep only 66 to 77 percent of the light, so not a clean
+  test (T176). 6/10.
