@@ -1,0 +1,58 @@
+{
+ "stack_0": {
+  "STASH": {
+   "chi2": 28.61,
+   "model_over_data_inner": 0.769,
+   "model_over_data_outer": -0.254
+  },
+  "variant": {
+   "chi2": 33.69,
+   "model_over_data_inner": 0.639,
+   "model_over_data_outer": -0.292
+  },
+  "gas_rich_share": null,
+  "n_bins": 9
+ },
+ "stack_1": {
+  "STASH": {
+   "chi2": 16.82,
+   "model_over_data_inner": 0.928,
+   "model_over_data_outer": 1.223
+  },
+  "variant": {
+   "chi2": 18.66,
+   "model_over_data_inner": 0.831,
+   "model_over_data_outer": 1.151
+  },
+  "gas_rich_share": null,
+  "n_bins": 7
+ },
+ "stack_2": {
+  "STASH": {
+   "chi2": 7.39,
+   "model_over_data_inner": 0.912,
+   "model_over_data_outer": 1.119
+  },
+  "variant": {
+   "chi2": 8.84,
+   "model_over_data_inner": 0.837,
+   "model_over_data_outer": 1.065
+  },
+  "gas_rich_share": null,
+  "n_bins": 7
+ },
+ "stack_3": {
+  "STASH": {
+   "chi2": 10.21,
+   "model_over_data_inner": 0.871,
+   "model_over_data_outer": 1.072
+  },
+  "variant": {
+   "chi2": 13.9,
+   "model_over_data_inner": 0.814,
+   "model_over_data_outer": 1.03
+  },
+  "gas_rich_share": null,
+  "n_bins": 6
+ }
+}

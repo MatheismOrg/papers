@@ -1,0 +1,6 @@
+PROTOCOL T150 (SA73, 4 December 2026, written at 10:15 PST before any number). Diagnostic, not in the paper; no fit.
+Why do KiDS-1000 stellar-mass stacks (primary mask, all disks' coefficients) fit worse under T149's variant (gas-rich
+halos x 10^-0.1495, concentration x 1.15) while KiDS late-type profiles fit better? For each of the four stacks, STASH
+and the variant: chi2 (full covariance), the mean of model/data over the inner half and the outer half of the radial
+bins, and the stack's model share of gas-rich lenses (weight of members with M_p > 1.02 M*). Same for the late and
+early Fig. 8 profiles. Reported only.
