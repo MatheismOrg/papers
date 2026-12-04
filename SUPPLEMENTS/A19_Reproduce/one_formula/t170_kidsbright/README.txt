@@ -48,3 +48,7 @@ STASH on its calibration scale stays at 67.3 / 50.2, MOND 89.0 / 54.6. Corrected
 number swings by about 40 either way with the scale; with each recipe on its own scale STASH leads standard halos by
 about 60 (range 20 to 94), so the paper's order stands and its standard-halo number is if anything generous. The
 statements above that the lead shrinks (to about 20) are withdrawn.
+
+Addendum 2 (15:20 PST): T172 built the Moster scale galaxy by galaxy (VAGC plus the model-minus-Petrosian light, only
++0.03 dex for big red galaxies). On it standard halos score 104.2 at f = 0 and 102.5 in the marginal, the paper's own
+values within 1 to 2. The stand-ins above (128, 161) overstated the model-magnitude correction and are superseded.

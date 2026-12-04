@@ -1,0 +1,26 @@
+PROTOCOL T172 (session SA73, 4 December 2026, written at 15:19 PST, before any Petrosian or model magnitude was fetched
+and before any score). A follow-up to the published paper, not part of it.
+
+Question: on what stellar-mass scale should the standard halos (the Moster et al. 2013 relation) take the KiDS lens
+masses? Moster et al. used the Li and White (2009) stellar mass function with "the conversion to stellar mass based on
+the SDSS r-band model luminosities" (Guo et al. 2010); Li and White used NYU-VAGC masses, taken here to rest on
+Petrosian fluxes (Moster et al. would not otherwise have needed the model-luminosity conversion). T171 bracketed the
+answer with stand-ins (VAGC 87.5, red MPA with blue VAGC 128.1, all MPA 161.3 at f = 0). Here the model-luminosity
+scale is built galaxy by galaxy.
+
+Data: SDSS DR17 SpecObj joined to PhotoObj (bestObjID): petroMag_r and modelMag_r, with the MPA-JHU masses, in the three
+GAMA fields (same selection as T169); KiDS-bright galaxies, GAaP magnitudes and GAMA colors as T170 (same files).
+Moster-scale mass: log M_Moster = log M_VAGC + 0.4 (petroMag_r - modelMag_r), with M_VAGC from MPA-JHU as in T169 and
+T170. Offset Delta = log M_KiDS - log M_Moster by color and mean mass, bins and medians as T170.
+
+Rescore: standard halos only, KiDS lens masses converted with Delta (halo inputs only; baryons as published), as in
+T170's primary rescore; chi2 at f = 0 and T164's marginal. STASH stays at its T170 primary values (VAGC scale).
+
+Forecast, stated now: red Delta about 0.05 to 0.1 dex more negative than T170's VAGC offsets above 10^11 (model
+magnitudes add light to big red galaxies), blue nearly unchanged; standard halos between 100 and 160 at f = 0.
+
+Marks, set now:
+ (1) the median 0.4 (petroMag_r - modelMag_r) of red galaxies above 10^11 is between 0.03 and 0.15 dex;
+ (2) standard halos at f = 0 on the Moster scale lie above STASH's 67.3 by at least 20;
+ (3) standard halos at f = 0 on the Moster scale lie within 20 of T171's middle stand-in (128.1).
+All marks are reported, met or not.
