@@ -1,0 +1,39 @@
+PROTOCOL T136 (session SA73, 3 December 2026, written at 22:03 PST before any score of the variant is computed).
+Follow-up, not in the paper (the paper is with the editors at Physical Review D and is not changed).
+
+Question: if a disk's size tells how tightly its halo is packed rather than how heavy it is (T132, T133, T135), does a
+STASH variant built that way do as well as STASH at every scale, held out, and remove the conflict with lensing?
+
+Variant V1 (primary, three coefficients like the rule): the final formula (final_T62 / harness_T61, MOGF0IESBC) with
+  the size exponent C set to 0 in the stellar term, and the halo concentration multiplied by 10^(-k_s (1 - q) delta),
+  delta = log10 R_e - (p0 + p1 log10 M*), the size residual about the training disks' size-mass line (H.pop_coeff),
+  q = the formula's switch (q = 1 for halo-selected samples), so the factor acts only where the stellar term acts.
+  A, B and k_s are fitted on the training disks' benchmark points with the paper's disk loss and a plain halo (as the
+  rule's A, B, C are: model ORIG with the concentration factor); then t and kappa on all points of the same training
+  disks (T61's method, with the variant's halo); then log M_t on the Mandelbaum red centrals (T45's calibration, with
+  the variant's A, B, C = 0). Bounds: A 9 to 14.5, B -0.5 to 2, k_s -2 to 3; starts k_s = 0, 0.3, -0.3.
+Variant V2 (reported, not marked): the same with C free as well (four coefficients).
+Baseline: the final formula itself through the same code (T61.fit), which must reproduce Table 8's first row (0.153,
+  0.370, 0.185, 0.116, 0.102, 0.100 dex; lensing 64.5) within 0.002 dex and 0.5; if it does not, the paired differences
+  are still reported and the mismatch stated.
+Scheme: the paper's 15 disk partitions (three fold assignments x five folds, A19_Disk_Folds.csv) with its fold maps for
+  the other populations (T56_fold_maps.json); every held-out system scored with its partition's fit; scores pooled per
+  host as the paper's (root mean over hosts of each host's mean square); lensing: the four KiDS stacks (primary mask)
+  built from each partition's training disks, chi-square of each stack averaged over partitions, summed. Fits do not
+  use lensing, so the paper's four lensing groups give identical fits and are not repeated.
+
+Marks for V1, fixed now (differences V1 minus baseline under the same scheme):
+ (1) disks: V1 at most 1.01 times the baseline.
+ (2) dwarfs: at most 0.010 dex worse.
+ (3) early types, MaNGA, CLASH centers, CLASH 100 to 600 kpc: each at most 0.005 dex worse.
+ (4) lensing chi-square: at most 1.0 worse.
+ (5) the implied whole-halo size slope at Charlton et al.'s four blue stellar masses (9.308, 9.730, 10.230, 10.634):
+     chi-square at most 7.78 against their four values (0.13 +/- 0.30, 0.32 +/- 0.35, 0.53 +/- 0.40, 0.22 +/- 0.42).
+     Statistic as T132: 20,000 model disks per bin, log M* uniform within 0.2 dex, log R_e on the all-disk size-mass
+     line with the disks' scatter about it (0.209 dex), gas from the all-disk gas line, z = 0, each galaxy's halo
+     from the formula fitted on all 149 disks (V1's A, B, k_s; t, kappa, M_t refitted as above); three size classes;
+     stacked NFW excess surface density at 10 radii from 40 to 200 kpc; one NFW with concentration fixed by
+     Dutton and Maccio fitted per class; eta = slope of class mass on class median size.
+All five met: the variant is as good at every scale and removes the lensing conflict. Reported, not marks: V2; the
+baseline's own implied whole-halo slope by the same statistic; k_s in each partition; the KiDS early-late split
+(kids_split.py) for V1 and the baseline. All results reported, met or not.
