@@ -1,0 +1,38 @@
+{
+ "kids": {
+  "f0": {
+   "STASH": 63.04,
+   "STASH-2": 75.1,
+   "MOND": 88.99,
+   "standard": 103.55
+  },
+  "f0.05_host13.0": {
+   "STASH": 53.75,
+   "STASH-2": 58.27,
+   "MOND": 66.38,
+   "standard": 102.82
+  },
+  "f0.10_host13.0": {
+   "STASH": 51.79,
+   "STASH-2": 48.77,
+   "MOND": 51.11,
+   "standard": 109.42
+  },
+  "f0.05_host13.5": {
+   "STASH": 52.39,
+   "STASH-2": 55.23,
+   "MOND": 62.32,
+   "standard": 103.38
+  },
+  "f0.10_host13.5": {
+   "STASH": 53.0,
+   "STASH-2": 46.62,
+   "MOND": 46.9,
+   "standard": 114.47
+  }
+ },
+ "mark2": {
+  "f0.10_host13.0": true,
+  "f0.10_host13.5": true
+ }
+}

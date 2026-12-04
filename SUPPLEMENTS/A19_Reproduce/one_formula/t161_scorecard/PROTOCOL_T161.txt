@@ -1,0 +1,13 @@
+PROTOCOL T161 (SA73, 4 December 2026, written at 13:46 PST before any new number). Scorecard, POST HOC; not in the paper.
+Candidates: STASH (published); STASH-2 = STASH with gas-rich galaxies' halos x 10^-0.1495 and concentration x 1.15 (T149;
+gas-free and halo-selected systems unchanged); MOND (McGaugh et al. 2016 RAR); standard halos (Moster relation with the
+Tinker HMF, as in the paper; compare46.py). Rows:
+ (A) Table 8 populations held out: STASH and STASH-2 from T149 (T136 scheme); MOND and standard halos from res46 (nothing
+     fitted, so all data equals held out), spheroid-IMF versions as in the paper.
+ (B) KiDS-1000 stellar-mass stacks, all 149 disks' coefficients for the STASH versions, with a satellite share f = 0,
+     0.05, 0.10 (host 10^13.0 and 10^13.5, T159's offset term) added equally to every model as a property of the sample.
+ (C) SDSS disk lensing (Reyes 2012) and blue centrals (Mandelbaum 2016) for the two STASH versions (T149 values); KiDS
+     early-late split (T149 values).
+ (D) Single clusters: the gas step (T156/T158) is listed separately; it does not change rows (A) to (C).
+Marks, fixed now: (1) STASH-2 no worse than STASH in every row of (A) by more than 0.002 dex; (2) at f = 0.10, STASH-2's
+KiDS chi2 lowest of the four models for both hosts; (3) STASH-2 better than STASH in (C) on all three.

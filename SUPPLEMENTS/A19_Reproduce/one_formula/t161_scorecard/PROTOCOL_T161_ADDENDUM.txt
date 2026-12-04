@@ -1,0 +1,5 @@
+ADDENDUM (written at 13:46 PST, before any new number): res46 holds an older version of the MOND and standard-halo rows
+(standard halos dwarfs 0.468, CLASH 0.106 / 0.134); the paper's Table 8 (line 301 of the source) gives 0.166, 0.440,
+0.182, 0.116, 0.102, 0.101, lensing 103.6. Row (A) uses the paper's Table 8 values for MOND and standard halos. Row (B)
+recomputes all four models' KiDS chi2 with compare46's esd functions (the standard-halo lensing there is the paper's,
+103.55).
