@@ -1,0 +1,7 @@
+PROTOCOL T157 (SA73, 4 December 2026, written at 13:04 PST before any number). Diagnostic, not in the paper.
+KiDS-1000 stellar-mass stacks: STASH is low far out and high close in (T150 to T155). Screen scatter in the lenses'
+stellar masses: each lens's true M* = catalogue M* x 10^d, d normal with mean mu and width sigma (7-point Gauss-Hermite);
+M*, M_p and the baryon term scaled together; frozen STASH. Cases: sigma = 0, 0.1, 0.2, 0.3 with mu = 0 (pure blur);
+sigma = 0.2 with mu = -0.1 and +0.1 (a shift as well). Report total chi2 and far/close model/data per stack (far = the
+first half of the bins, the large radii). Reported only; it says whether mixing halo masses moves the profile shape the
+way the data need (more far out, less close in).
