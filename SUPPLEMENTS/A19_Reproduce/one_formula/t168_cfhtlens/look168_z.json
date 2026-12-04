@@ -1,0 +1,494 @@
+{
+ "conversion_points": {
+  "red": [
+   [
+    10.331,
+    0.585
+   ],
+   [
+    10.719,
+    0.223
+   ],
+   [
+    11.169,
+    -0.076
+   ],
+   [
+    11.454,
+    0.087
+   ],
+   [
+    11.65,
+    0.194
+   ]
+  ],
+  "blue": [
+   [
+    9.919,
+    -0.628
+   ],
+   [
+    10.248,
+    -0.491
+   ],
+   [
+    10.657,
+    -0.306
+   ]
+  ]
+ },
+ "red_native": {
+  "STASH": {
+   "chi2": 76.53,
+   "bins": [
+    {
+     "bin": "S3",
+     "logMs_cfht": 10.294,
+     "logMs_vagc": 10.294,
+     "shift": -0.0,
+     "obs": 11.783,
+     "pred": 12.156,
+     "dev": 0.374
+    },
+    {
+     "bin": "S4",
+     "logMs_cfht": 10.751,
+     "logMs_vagc": 10.751,
+     "shift": -0.0,
+     "obs": 12.438,
+     "pred": 12.478,
+     "dev": 0.039
+    },
+    {
+     "bin": "S5",
+     "logMs_cfht": 11.114,
+     "logMs_vagc": 11.114,
+     "shift": -0.0,
+     "obs": 12.928,
+     "pred": 12.887,
+     "dev": -0.041
+    },
+    {
+     "bin": "S6",
+     "logMs_cfht": 11.354,
+     "logMs_vagc": 11.354,
+     "shift": -0.0,
+     "obs": 13.222,
+     "pred": 13.59,
+     "dev": 0.367
+    },
+    {
+     "bin": "S7",
+     "logMs_cfht": 11.587,
+     "logMs_vagc": 11.587,
+     "shift": -0.0,
+     "obs": 13.607,
+     "pred": 14.16,
+     "dev": 0.553
+    }
+   ]
+  },
+  "standard": {
+   "chi2": 102.91,
+   "bins": [
+    {
+     "bin": "S3",
+     "logMs_cfht": 10.294,
+     "logMs_vagc": 10.294,
+     "shift": -0.0,
+     "obs": 11.783,
+     "pred": 11.907,
+     "dev": 0.125
+    },
+    {
+     "bin": "S4",
+     "logMs_cfht": 10.751,
+     "logMs_vagc": 10.751,
+     "shift": -0.0,
+     "obs": 12.438,
+     "pred": 12.509,
+     "dev": 0.07
+    },
+    {
+     "bin": "S5",
+     "logMs_cfht": 11.114,
+     "logMs_vagc": 11.114,
+     "shift": -0.0,
+     "obs": 12.928,
+     "pred": 13.188,
+     "dev": 0.26
+    },
+    {
+     "bin": "S6",
+     "logMs_cfht": 11.354,
+     "logMs_vagc": 11.354,
+     "shift": -0.0,
+     "obs": 13.222,
+     "pred": 13.699,
+     "dev": 0.476
+    },
+    {
+     "bin": "S7",
+     "logMs_cfht": 11.587,
+     "logMs_vagc": 11.587,
+     "shift": -0.0,
+     "obs": 13.607,
+     "pred": 14.153,
+     "dev": 0.546
+    }
+   ]
+  }
+ },
+ "red_vagc": {
+  "STASH": {
+   "chi2": 41.88,
+   "bins": [
+    {
+     "bin": "S3",
+     "logMs_cfht": 10.294,
+     "logMs_vagc": 9.709,
+     "shift": -0.585,
+     "obs": 11.783,
+     "pred": 11.756,
+     "dev": -0.027
+    },
+    {
+     "bin": "S4",
+     "logMs_cfht": 10.751,
+     "logMs_vagc": 10.464,
+     "shift": -0.287,
+     "obs": 12.438,
+     "pred": 12.274,
+     "dev": -0.164
+    },
+    {
+     "bin": "S5",
+     "logMs_cfht": 11.114,
+     "logMs_vagc": 11.166,
+     "shift": 0.053,
+     "obs": 12.928,
+     "pred": 13.013,
+     "dev": 0.085
+    },
+    {
+     "bin": "S6",
+     "logMs_cfht": 11.354,
+     "logMs_vagc": 11.333,
+     "shift": -0.021,
+     "obs": 13.222,
+     "pred": 13.524,
+     "dev": 0.302
+    },
+    {
+     "bin": "S7",
+     "logMs_cfht": 11.587,
+     "logMs_vagc": 11.471,
+     "shift": -0.116,
+     "obs": 13.607,
+     "pred": 13.91,
+     "dev": 0.302
+    }
+   ]
+  },
+  "standard": {
+   "chi2": 142.74,
+   "bins": [
+    {
+     "bin": "S3",
+     "logMs_cfht": 10.294,
+     "logMs_vagc": 9.709,
+     "shift": -0.585,
+     "obs": 11.783,
+     "pred": 11.503,
+     "dev": -0.28
+    },
+    {
+     "bin": "S4",
+     "logMs_cfht": 10.751,
+     "logMs_vagc": 10.464,
+     "shift": -0.287,
+     "obs": 12.438,
+     "pred": 12.093,
+     "dev": -0.345
+    },
+    {
+     "bin": "S5",
+     "logMs_cfht": 11.114,
+     "logMs_vagc": 11.166,
+     "shift": 0.053,
+     "obs": 12.928,
+     "pred": 13.298,
+     "dev": 0.37
+    },
+    {
+     "bin": "S6",
+     "logMs_cfht": 11.354,
+     "logMs_vagc": 11.333,
+     "shift": -0.021,
+     "obs": 13.222,
+     "pred": 13.654,
+     "dev": 0.432
+    },
+    {
+     "bin": "S7",
+     "logMs_cfht": 11.587,
+     "logMs_vagc": 11.471,
+     "shift": -0.116,
+     "obs": 13.607,
+     "pred": 13.937,
+     "dev": 0.33
+    }
+   ]
+  }
+ },
+ "blue_native": {
+  "STASH": {
+   "chi2": 9.91,
+   "bins": [
+    {
+     "bin": "S1",
+     "logMs_cfht": 9.255,
+     "logMs_vagc": 9.255,
+     "shift": -0.0,
+     "obs": 11.126,
+     "pred": 11.316,
+     "dev": 0.19
+    },
+    {
+     "bin": "S2",
+     "logMs_cfht": 9.732,
+     "logMs_vagc": 9.732,
+     "shift": -0.0,
+     "obs": 11.319,
+     "pred": 11.615,
+     "dev": 0.296
+    },
+    {
+     "bin": "S3",
+     "logMs_cfht": 10.201,
+     "logMs_vagc": 10.201,
+     "shift": -0.0,
+     "obs": 11.979,
+     "pred": 11.925,
+     "dev": -0.055
+    },
+    {
+     "bin": "S4",
+     "logMs_cfht": 10.63,
+     "logMs_vagc": 10.63,
+     "shift": -0.0,
+     "obs": 12.447,
+     "pred": 12.225,
+     "dev": -0.221
+    }
+   ]
+  },
+  "STASH-2": {
+   "chi2": 8.85,
+   "bins": [
+    {
+     "bin": "S1",
+     "logMs_cfht": 9.255,
+     "logMs_vagc": 9.255,
+     "shift": -0.0,
+     "obs": 11.126,
+     "pred": 11.166,
+     "dev": 0.041
+    },
+    {
+     "bin": "S2",
+     "logMs_cfht": 9.732,
+     "logMs_vagc": 9.732,
+     "shift": -0.0,
+     "obs": 11.319,
+     "pred": 11.466,
+     "dev": 0.146
+    },
+    {
+     "bin": "S3",
+     "logMs_cfht": 10.201,
+     "logMs_vagc": 10.201,
+     "shift": -0.0,
+     "obs": 11.979,
+     "pred": 11.775,
+     "dev": -0.204
+    },
+    {
+     "bin": "S4",
+     "logMs_cfht": 10.63,
+     "logMs_vagc": 10.63,
+     "shift": -0.0,
+     "obs": 12.447,
+     "pred": 12.076,
+     "dev": -0.371
+    }
+   ]
+  },
+  "standard": {
+   "chi2": 6.94,
+   "bins": [
+    {
+     "bin": "S1",
+     "logMs_cfht": 9.255,
+     "logMs_vagc": 9.255,
+     "shift": -0.0,
+     "obs": 11.126,
+     "pred": 11.275,
+     "dev": 0.15
+    },
+    {
+     "bin": "S2",
+     "logMs_cfht": 9.732,
+     "logMs_vagc": 9.732,
+     "shift": -0.0,
+     "obs": 11.319,
+     "pred": 11.516,
+     "dev": 0.196
+    },
+    {
+     "bin": "S3",
+     "logMs_cfht": 10.201,
+     "logMs_vagc": 10.201,
+     "shift": -0.0,
+     "obs": 11.979,
+     "pred": 11.825,
+     "dev": -0.155
+    },
+    {
+     "bin": "S4",
+     "logMs_cfht": 10.63,
+     "logMs_vagc": 10.63,
+     "shift": -0.0,
+     "obs": 12.447,
+     "pred": 12.32,
+     "dev": -0.127
+    }
+   ]
+  }
+ },
+ "blue_vagc": {
+  "STASH": {
+   "chi2": 60.21,
+   "bins": [
+    {
+     "bin": "S1",
+     "logMs_cfht": 9.255,
+     "logMs_vagc": 9.883,
+     "shift": 0.628,
+     "obs": 11.126,
+     "pred": 11.713,
+     "dev": 0.588
+    },
+    {
+     "bin": "S2",
+     "logMs_cfht": 9.732,
+     "logMs_vagc": 10.307,
+     "shift": 0.575,
+     "obs": 11.319,
+     "pred": 11.997,
+     "dev": 0.677
+    },
+    {
+     "bin": "S3",
+     "logMs_cfht": 10.201,
+     "logMs_vagc": 10.598,
+     "shift": 0.397,
+     "obs": 11.979,
+     "pred": 12.202,
+     "dev": 0.223
+    },
+    {
+     "bin": "S4",
+     "logMs_cfht": 10.63,
+     "logMs_vagc": 10.936,
+     "shift": 0.306,
+     "obs": 12.447,
+     "pred": 12.446,
+     "dev": -0.0
+    }
+   ]
+  },
+  "STASH-2": {
+   "chi2": 33.37,
+   "bins": [
+    {
+     "bin": "S1",
+     "logMs_cfht": 9.255,
+     "logMs_vagc": 9.883,
+     "shift": 0.628,
+     "obs": 11.126,
+     "pred": 11.564,
+     "dev": 0.438
+    },
+    {
+     "bin": "S2",
+     "logMs_cfht": 9.732,
+     "logMs_vagc": 10.307,
+     "shift": 0.575,
+     "obs": 11.319,
+     "pred": 11.847,
+     "dev": 0.528
+    },
+    {
+     "bin": "S3",
+     "logMs_cfht": 10.201,
+     "logMs_vagc": 10.598,
+     "shift": 0.397,
+     "obs": 11.979,
+     "pred": 12.053,
+     "dev": 0.073
+    },
+    {
+     "bin": "S4",
+     "logMs_cfht": 10.63,
+     "logMs_vagc": 10.936,
+     "shift": 0.306,
+     "obs": 12.447,
+     "pred": 12.297,
+     "dev": -0.15
+    }
+   ]
+  },
+  "standard": {
+   "chi2": 55.98,
+   "bins": [
+    {
+     "bin": "S1",
+     "logMs_cfht": 9.255,
+     "logMs_vagc": 9.883,
+     "shift": 0.628,
+     "obs": 11.126,
+     "pred": 11.606,
+     "dev": 0.481
+    },
+    {
+     "bin": "S2",
+     "logMs_cfht": 9.732,
+     "logMs_vagc": 10.307,
+     "shift": 0.575,
+     "obs": 11.319,
+     "pred": 11.92,
+     "dev": 0.6
+    },
+    {
+     "bin": "S3",
+     "logMs_cfht": 10.201,
+     "logMs_vagc": 10.598,
+     "shift": 0.397,
+     "obs": 11.979,
+     "pred": 12.272,
+     "dev": 0.293
+    },
+    {
+     "bin": "S4",
+     "logMs_cfht": 10.63,
+     "logMs_vagc": 10.936,
+     "shift": 0.306,
+     "obs": 12.447,
+     "pred": 12.834,
+     "dev": 0.388
+    }
+   ]
+  }
+ }
+}

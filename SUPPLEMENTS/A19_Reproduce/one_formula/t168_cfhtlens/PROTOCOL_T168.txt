@@ -1,0 +1,38 @@
+PROTOCOL T168 (session SA73, 4 December 2026, written at 14:52 PST, before any CFHTLenS galaxy was matched to SDSS and
+before any score). A follow-up to the published paper, not part of it.
+
+Question: put Velander et al.'s (2014) CFHTLenS stellar masses on the scale the switch-over mass M_t was set on (the
+NYU-VAGC scale of Mandelbaum et al. 2016) by a direct match of the same galaxies, then rescore T112 (red) and T163 (blue).
+
+Data:
+ CFHTLenS public catalog at CADC (YouCat table cfht.clens): ALPHA_J2000, DELTA_J2000, MAG_i, Z_B, T_B,
+ LP_log10_SM_MED, star_flag; galaxies with MAG_i 12 to 19.5, star_flag = 0, LP_log10_SM_MED above 0, in boxes around
+ the four Wide fields: W1 (RA 30 to 39.5, Dec -11.5 to -3.5), W2 (131.5 to 137.5, -6 to -0.5), W3 (208 to 221.5, 51 to
+ 58), W4 (329.5 to 336, -1.5 to 5). These are taken to be Velander's masses (LePhare, Bruzual and Charlot 2003, Chabrier
+ IMF, computed for that paper; to be checked against the paper's text and reported).
+ SDSS DR17 SpecObj with galSpecExtra (MPA-JHU lgm_tot_p50 above 0), class GALAXY, zWarning = 0, z 0.02 to 0.5, same boxes.
+ Match: nearest CFHTLenS galaxy within 1 arcsec. Red: T_B below 1.5; blue: T_B 2.0 to 4.0 (Velander's definitions).
+ MPA to VAGC: minus the MPA minus VAGC offset of Mandelbaum's bins of the same color, interpolated in log M_MPA, flat
+ outside (red: 0.11, 0.12, 0.11, 0.10, 0.09, 0.08, 0.07 at 10.39 to 11.75; blue: 0.05, 0.07, 0.09, 0.08, 0.07, 0.07,
+ 0.01 at 10.29, 10.63, 10.94, 11.18, 11.35, 11.54, 11.69).
+
+Offset: Delta = LP_log10_SM_MED minus log M_VAGC. Median Delta with a bootstrap 68 percent interval in bins of the mean
+of the two masses, [9.5, 10.0), [10.0, 10.5), [10.5, 11.0), [11.0, 11.3), [11.3, 11.6), [11.6, 12.5], for red and blue
+separately, for all redshifts (used for the conversion) and for z_spec 0.2 to 0.4 (reported as a check); also the
+median of |Z_B - z_spec|.
+
+Conversion of Velander's bin masses: M_conv = M_CFHT - Delta, with Delta interpolated (piecewise linear through the
+bin medians at their median mean-mass, flat outside) at the mean mass M_CFHT - Delta/2 (one iteration from Delta at
+M_CFHT). Bins with fewer than 10 matches are not used for the interpolation.
+
+Rescore, code otherwise as T112 and T163: red, STASH and standard halos (5 bins); blue, STASH, STASH-2 (frozen) and
+standard halos (4 bins, SPARC gas as in T163's main row). Report chi2 and deviations on both scales.
+
+Forecast, stated now: red offsets of +0.10 to +0.15 dex near 10^11 to 10^11.6 (from the T165 look), and after the
+conversion standard halos fit the red galaxies better than STASH.
+
+Marks, set now:
+ (1) the red median offset in the bins [11.0, 11.3) and [11.3, 11.6) lies between +0.05 and +0.20 dex;
+ (2) after the conversion STASH's chi2 on the red galaxies is lower than standard halos';
+ (3) after the conversion STASH-2's chi2 on the blue galaxies is lower than STASH's.
+All marks are reported, met or not.
