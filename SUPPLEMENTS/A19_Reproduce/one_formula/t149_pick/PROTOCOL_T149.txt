@@ -1,0 +1,11 @@
+PROTOCOL T149 (SA73, 4 December 2026, written at 09:55 PST before any score). Follow-up, not in the paper.
+POST HOC (after T143 to T148). Rotation curves allow a line of (mass shift, packing) pairs for disk halos. Step 1: map
+it: for f_c = 1.000 to 1.400 by 0.025, refit A, B, C of the plain rule on all 149 disks (as T143); the mass shift is
+DM(f_c) = A(f_c) - 11.748. Step 2: FIT f_c (one number) to the KiDS-1000 isolated late-type profiles only (Brouwer et
+al. 2021 Fig. 8: blue by colour plus disc by Sersic index, inner bins, their covariance; sum of the two chi2), using
+T148's variant (gas-rich galaxies only: mass x 10^DM, concentration x f_c; gas-free systems exactly STASH).
+Step 3, no refitting, tests: held-out rotation curves and the other scales (T148 scheme); the four KiDS stellar-mass
+stacks; Mandelbaum 2016 blue centrals; Reyes 2012 disks; KiDS early-late split.
+Marks: (1) disks at most 2 percent worse; (2) dwarfs at most 0.010 worse; (3) early types, MaNGA, CLASH at most 0.005
+worse; (4) KiDS stacks chi2 at most 1.0 worse than STASH; (5) blue centrals chi2 lower than STASH; (6) split closer to
+0.185 than STASH; (7) Reyes chi2 at most 7.81.
