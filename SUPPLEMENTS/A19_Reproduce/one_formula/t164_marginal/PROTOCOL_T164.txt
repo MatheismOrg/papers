@@ -1,0 +1,10 @@
+PROTOCOL T164 (SA73, 4 December 2026, written at 14:28 PST before any number). Requested by SO78 (T1948). Not in the paper.
+KiDS-1000 stellar-mass stacks (29 points, primary mask, all-disk coefficients for the STASH versions), four candidates
+(STASH, frozen STASH-2, MOND, standard halos), ONE contamination model for all: a share f of the lenses are satellites
+seen offset from a host. Priors (uniform, from Brouwer et al. 2021's statement that the isolated sample is about 80
+percent pure): f in {0, 0.025, ..., 0.2}; host log M in {12.5, 12.75, ..., 14.0}; offsets uniform in projected radius up
+to x_off r200 of the host, x_off in {0.25, 0.5, 1.0}. Host field: for STASH, STASH-2 and standard halos an NFW host
+(Dutton-Maccio c, z = 0.25); for MOND a MOND-consistent host, its baryons (0.1 x the host mass, as a point) with their
+MOND phantom mass (simple nu, a0 = 1.2e-10), projected numerically, at the same offsets. External-field effects ignored.
+Report per model: chi2 at f = 0 (dof 29, p-value); best chi2 over the grid with its point (dof 26, p-value); marginal
+likelihood -2 ln <exp(-chi2/2)> over the prior grid; differences to STASH. Reported only; no marks.
