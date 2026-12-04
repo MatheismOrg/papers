@@ -1,0 +1,7 @@
+PROTOCOL T158 (SA73, 4 December 2026, written at 12:43 PST before any number). Robustness of T156; not in the paper.
+No second sample with gas inside a fixed physical aperture and independent lensing was found in hand (Mulroy et al.
+2019 and Smith et al. 2016 give no fixed-aperture gas; checked today). So: (i) leave-one-out over the 11 CLASH clusters:
+the offset a and the XXL mean and rms for each; (ii) 4000 bootstrap resamples of the 11 (seed 20261204): XXL mean and
+rms distributions and the share meeting T156's marks (1) and (2); (iii) the rule G1 against the HSC lensing masses
+themselves (Umetsu et al. 2020) for the clusters with lensing S/N at least 2 and at least 3: median log ratio, and the
+Spearman rank correlation with lensing M200 on all lensing clusters, beside STASH's (T96: -0.159). Reported only.
