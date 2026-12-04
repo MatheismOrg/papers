@@ -33,3 +33,18 @@ Reading: on one stellar-mass scale STASH still has the lowest lensing chi2 witho
 and with the shared contamination allowance STASH-2 and STASH lead MOND by 4 to 7 and standard halos by 27 to 28. The
 paper's lead over standard halos at f = 0 (39) shrinks to about 20; T169's estimate (about 9) leaned on GAMA as a stand-in
 and is superseded.
+
+Addendum (15:14 PST), looks after the result (not in the plan): which scale the standard halos expect. Moster et al. (2013)
+used the Li and White (2009) stellar mass function with "the conversion to stellar mass based on the SDSS r-band model
+luminosities" of Guo et al. (2010), not Li and White's Petrosian-based NYU-VAGC masses; model magnitudes weigh massive
+red galaxies about 0.1 dex heavier. So converting the standard halos' inputs to the VAGC scale (primary above) was the
+wrong scale for them. Standard halos with KiDS masses put on:
+  the VAGC scale (above):                         f = 0 87.5, marginal 77.9
+  red on the MPA-JHU (model-magnitude) scale and blue on the VAGC scale (look170_hybrid.py; the closest stand-in for
+  Moster's scale here):                           f = 0 128.1, marginal 130.3
+  the MPA-JHU scale for all (look170_moster.py):  f = 0 161.3, marginal 165.1
+  published:                                      f = 0 103.6, marginal 104.9
+STASH on its calibration scale stays at 67.3 / 50.2, MOND 89.0 / 54.6. Corrected reading: the standard-halo lensing
+number swings by about 40 either way with the scale; with each recipe on its own scale STASH leads standard halos by
+about 60 (range 20 to 94), so the paper's order stands and its standard-halo number is if anything generous. The
+statements above that the lead shrinks (to about 20) are withdrawn.

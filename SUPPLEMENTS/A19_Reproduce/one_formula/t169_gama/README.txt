@@ -46,3 +46,7 @@ Addendum (15:10 PST): T170 matched the KiDS lens masses themselves (built as Bro
 poor stand-in for KiDS's red galaxies above 10^11 suns (KiDS lighter than GAMA there by 0.07 to 0.11 dex). With the
 direct KiDS offsets, standard halos score 86 to 88 at f = 0 (not 78 to 79) and 76 to 78 in the marginal (not 63 to 66);
 STASH 67 / 49 to 50. The numbers above are superseded by T170.
+
+Addendum 2 (15:14 PST): the standard-halo reading above assumed the Moster relation expects VAGC-scale masses; Moster et al.
+(2013) used model-luminosity masses (Guo et al. 2010), which read massive red galaxies about 0.1 dex heavier. See T170's
+addendum: on scales closer to Moster's, standard halos score 128 to 161 at f = 0, not 78 to 88. Withdrawn.
