@@ -1,0 +1,24 @@
+PROTOCOL T166 (session SA73, 4 December 2026, written at 14:44 PST, after a look at the stack-1 residuals of the
+published formula and before any other score). A diagnostic follow-up, not part of the paper.
+
+Question: why do all four candidates miss the lightest KiDS-1000 stellar-mass stack (stack 1, 9 points; T164)?
+Seen before this plan (published STASH only): the innermost stack-1 point (highest g_bar, the last in the file) is
+negative, -7.15 +- 12.28 Msun/pc^2, while STASH predicts +43.2: whitened residual -4.1, 16.8 of stack 1's 28.6.
+Covariance is close to diagonal (off-diagonal correlations about 0.001).
+
+Hypothesis: stack 1's misfit is that one point; no model with positive enclosed mass can reach a negative excess
+surface density, so the point cannot separate the candidates.
+
+Computed for STASH, STASH-2 (frozen), MOND and standard halos (as in T164; no contamination unless stated):
+ (a) the stars-and-gas-only prediction at that point (the smallest any of the four can give) and its residual;
+ (b) stack-1 chi2 with and without the point (9 and 8 points) and p-values;
+ (c) the all-stack chi2 at f = 0 with and without the point (29 and 28 points), p-values;
+ (d) T164's marginal -2 ln L over the same contamination grid without the point, and differences to STASH;
+ (e) the same for the innermost point of every stack removed (25 points), as a check that stack 1 is special.
+The paper's scores keep every point; this is a diagnostic of where the misfit sits, not a new score.
+
+Marks, set now:
+ (1) without the point, STASH's stack-1 chi2 is at most 15.51 (p above 0.05 for 8 points);
+ (2) the same holds for all four candidates;
+ (3) the T164 marginal order (STASH-2 lowest, STASH and MOND within 2, standard halos highest) is unchanged.
+All marks are reported, met or not.
