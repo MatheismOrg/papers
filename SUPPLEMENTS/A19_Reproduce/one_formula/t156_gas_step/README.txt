@@ -1,4 +1,4 @@
-Follow-up (SA73, 4 December 2026, 12:23 to 12:30 PST). Not in the paper. PROTOCOL_T156.txt (SHA-256 b5414075c45bdfc8...,
+Follow-up (SA73, 4 December 2026, 12:21 to 12:23 PST). Not in the paper. PROTOCOL_T156.txt (SHA-256 b5414075c45bdfc8...,
 before any score). gas156.py -> res156.json (reads ../pkg CLASH tables and dmfit/xxl_T96_rows_used.csv, unchanged).
 Gas step calibrated only on CLASH: baryons inside a fixed 500 kpc (Tian et al. 2020 profiles; 11 clusters reach 500 kpc)
 against Umetsu et al. 2016 lensing M200: M200 = 10^1.606 x M_b500 (about 40 times), scatter 0.19 dex on CLASH; free slope
