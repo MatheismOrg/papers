@@ -1,0 +1,22 @@
+PROTOCOL T177 (session SA73, 4 December 2026, written at 15:37 PST, before any score of these stacks in this form).
+A follow-up to the published paper, not part of it.
+
+Question: on the KiDS-1000 lensing of isolated early- and late-type galaxies (Brouwer et al. 2021, Fig. 8: red and blue
+by color, bulge and disc by Sersic index; inner mask, as kids_split.py and T146), how do the four candidates do when
+each takes the lens masses on its own stellar-mass scale (T170, T172, T173)?
+
+Versions (lens masses from the digitized Fig. 7 populations, as kids_split.py):
+ published: every model on the published KiDS masses.
+ own scale: STASH and STASH-2 with early-type rows on the VAGC scale (T170 red KiDS-minus-VAGC offsets) and late-type
+   rows on the SPARC scale of the stellar rule (T170 blue offsets, then +0.177, T173); standard halos with all rows on
+   the Moster scale (T172 KiDS-minus-Moster offsets); MOND on the published masses (true baryons; T170). Radii of the
+   measured points and the stars' own signal stay as published.
+Scores: chi2 of the blue, red, disc and bulge profiles against their own covariance blocks (inner bins), late = blue +
+disc, early = red + bulge (two views of the same galaxies, so the sums are not independent; reported, not combined
+further), and the early-to-late split S = log10 mean(ESD_early / ESD_late) against the data's.
+
+Marks, set now:
+ (1) published: STASH's late-type chi2 (blue + disc) is below MOND's;
+ (2) own scale: STASH's late-type chi2 is below MOND's;
+ (3) own scale: STASH's early-type chi2 (red + bulge) is below standard halos'.
+All marks are reported, met or not.
