@@ -1,0 +1,7 @@
+PROTOCOL T159 (SA73, 4 December 2026, written at 13:25 PST before any number). Diagnostic, not in the paper.
+Brouwer et al. (2021, Section 3.3 and Appendix A, read today) state their isolated sample is about 80 percent accurate
+and the isolation reliable above g_bar of about 1e-13 m/s^2 (our bins lie above it). Screen whether satellites left in
+the sample explain STASH's missing far-out signal: model = frozen STASH + f x the host halo's excess surface density
+seen from an offset satellite (host NFW, Dutton-Maccio concentration, z = 0.25; offsets uniform in projected radius
+from 0 to 0.5 r200 of the host; azimuthal and offset averages done numerically). Hosts 10^13 and 10^13.5 suns;
+f = 0.05, 0.1, 0.2. Report total chi2 and far/close model/data per stack (far = first half of the bins). Reported only.

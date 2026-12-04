@@ -1,0 +1,5 @@
+PROTOCOL T160 (SA73, 4 December 2026, written at 13:25 PST before any number). Diagnostic, POST HOC (after T149, T159).
+KiDS-1000 stacks with the T149 variant (gas-rich halos x 10^-0.1495, concentration x 1.15; gas-free exactly STASH) plus
+T159's satellite term (hosts 10^13.0 and 10^13.5, f = 0.05 and 0.10). Report chi2 and far/close per stack, beside STASH
+alone (63.0), STASH plus satellites (T159: 51.8 to 53.8) and T149 alone (76.4 primary-scheme value; here all-disk value).
+Mark, fixed now: chi2 below STASH plus satellites at the same host and f (variant helps once satellites are included).
