@@ -1,0 +1,8 @@
+PROTOCOL T148 (SA73, 4 December 2026, written at 09:34 PST before any score). Follow-up, not in the paper.
+POST HOC (after T143 to T147). Variant R: STASH exactly as fitted in each partition (T61.fit: A, B, C, t, kappa, log M_t),
+and for galaxies with cold gas only (g = 1 - (M*/M_p)^50, times 1 - q) the halo mass is multiplied by 10^(-0.236 g) and
+the concentration by 1.25^g. The pair (-0.236 dex, 1.25) is T143's all-disk fit (A 11.512 against 11.748 at f_c 1.25),
+fixed before this plan; nothing is refitted. Gas-free systems are exactly STASH.
+Scheme and marks as T147: (1) disks at most 2 percent worse; (2) dwarfs at most 0.010 worse; (3) early types, MaNGA,
+CLASH at most 0.005 worse; (4) KiDS lensing chi2 at most 1.0 worse; (5) Mandelbaum 2016 blue centrals chi2 lower;
+(6) KiDS early-late split closer to 0.185 than STASH's 0.051. Reported: Reyes 2012 chi2 (not independent).

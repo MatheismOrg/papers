@@ -1,0 +1,89 @@
+{
+ "held_out": {
+  "base": {
+   "disk": 0.1531,
+   "dwarfs": 0.3702,
+   "ETG": 0.1852,
+   "MaNGA": 0.116,
+   "CLASH": 0.101,
+   "CLASH_centre": 0.102,
+   "CLASH_outer": 0.1002,
+   "ETG_inner": 0.2204,
+   "ETG_outer": 0.1415,
+   "lensing": 64.52
+  },
+  "R": {
+   "disk": 0.1532,
+   "dwarfs": 0.3702,
+   "ETG": 0.1852,
+   "MaNGA": 0.116,
+   "CLASH": 0.101,
+   "CLASH_centre": 0.102,
+   "CLASH_outer": 0.1002,
+   "ETG_inner": 0.2204,
+   "ETG_outer": 0.1415,
+   "lensing": 85.45
+  }
+ },
+ "blue_centrals": {
+  "base": [
+   12.02,
+   [
+    0.052,
+    0.344,
+    0.131,
+    -0.149,
+    -0.093,
+    -0.012,
+    0.293
+   ]
+  ],
+  "R": [
+   17.72,
+   [
+    -0.195,
+    0.097,
+    -0.116,
+    -0.396,
+    -0.339,
+    -0.253,
+    0.06
+   ]
+  ]
+ },
+ "reyes": {
+  "base": [
+   11.75,
+   [
+    0.213,
+    0.263,
+    0.095
+   ]
+  ],
+  "R": [
+   1.05,
+   [
+    -0.023,
+    0.031,
+    -0.124
+   ]
+  ]
+ },
+ "kids_split": {
+  "base": 0.0507,
+  "R": 0.1738
+ },
+ "marks": {
+  "1": true,
+  "2": true,
+  "3": {
+   "ETG": true,
+   "MaNGA": true,
+   "CLASH_centre": true,
+   "CLASH_outer": true
+  },
+  "4": false,
+  "5": false,
+  "6": true
+ }
+}
