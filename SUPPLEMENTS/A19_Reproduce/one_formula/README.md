@@ -69,3 +69,11 @@ The protocols, forecasts and scripts are the files that were hashed, unchanged. 
 ## What is left out
 
 Scripts that queued jobs on a private server, the tools that build the manuscript, and raw third-party source files. For the last, `t59_outside/SOURCES_bundle59.txt` and `t65_history/SOURCES.txt` give each file's address, size and SHA-256, and the values read from them are in `t59_outside/lt59_inputs.json` and `t65_history/sfh65_inputs.json`.
+
+## Follow-ups after submission (1 to 4 December 2026)
+
+Folders `t66` to `t180` hold the follow-ups made after the paper went to Physical Review D (accession DZ13775). They
+are not part of the submitted paper. Each folder has its own `README.txt` and, where a score was made, a
+`PROTOCOL_Txxx.txt` hashed before that score. `REVISION_CANDIDATES_Dec4_2026.md` gathers what they suggest for a
+revision, with a score for each item (written 15:46 PST, 4 December 2026). Large public inputs (survey catalogs of up to
+716 MB) are not copied here; each README names its source.
