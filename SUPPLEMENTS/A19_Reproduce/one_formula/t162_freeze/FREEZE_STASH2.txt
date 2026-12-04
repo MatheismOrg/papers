@@ -1,0 +1,13 @@
+FREEZE: STASH-2 candidate (SA73, 4 December 2026, written at 13:58 PST). Not in the paper; frozen before any test on
+data not yet used for it. POST HOC in origin (T142 to T149: the direction came from SDSS disk lensing, Reyes et al.
+2012; the one number from KiDS-1000 late-type profiles, Brouwer et al. 2021 Fig. 8).
+Definition: published STASH exactly (harness_T61 model MOGF0IESBC: A 11.7481, B 0.8178, C -0.7119, core t 0.1501,
+kappa 0.6229 with core radius 1.75 R_e, log M_t 11.339, f_b 0.1543, Tinker08 x Moster expectation with each sample's
+selection, floor 10^8 suns), except for galaxies holding cold gas: with g = (1 - (M*/M_p)^50) x (1 - q), q the switch
+(q = 1 for halo-selected samples), the reference halo mass is multiplied by 10^(-0.1495 g) and the halo concentration by
+1.15^g. Code: t149_pick/pick149.py (P = {'FC': 1.15, 'DM': -0.1495}); szc136.py for the concentration hook.
+Data already used or seen for STASH-2 (not valid as independent tests): SPARC disks and every Table 8 population;
+KiDS-1000 stellar-mass stacks and Fig. 8 profiles; Reyes 2012; Mandelbaum 2016 (red and blue); Charlton 2017;
+XXL; LoCuSS; SLACS; Velander 2014 RED bins (T112); Taylor 2020 (read in T135).
+Candidate unused tests: Velander et al. 2014 BLUE bins (CFHTLenS); Hudson et al. 2015 blue (if a table exists);
+any HI-detected versus HI-poor split of central halo masses at fixed stellar mass.
