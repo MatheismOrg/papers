@@ -1,0 +1,342 @@
+{
+ "passing": [
+  {
+   "f": 0.07500000000000001,
+   "logM": 12.5,
+   "x_off": 0.5,
+   "boost_in": 0.07,
+   "boost_out": 0.212,
+   "ok": true
+  },
+  {
+   "f": 0.1,
+   "logM": 12.5,
+   "x_off": 0.5,
+   "boost_in": 0.094,
+   "boost_out": 0.283,
+   "ok": true
+  },
+  {
+   "f": 0.07500000000000001,
+   "logM": 12.5,
+   "x_off": 1.0,
+   "boost_in": 0.032,
+   "boost_out": 0.192,
+   "ok": true
+  },
+  {
+   "f": 0.1,
+   "logM": 12.5,
+   "x_off": 1.0,
+   "boost_in": 0.043,
+   "boost_out": 0.257,
+   "ok": true
+  },
+  {
+   "f": 0.125,
+   "logM": 12.5,
+   "x_off": 1.0,
+   "boost_in": 0.054,
+   "boost_out": 0.321,
+   "ok": true
+  },
+  {
+   "f": 0.15000000000000002,
+   "logM": 12.5,
+   "x_off": 1.0,
+   "boost_in": 0.065,
+   "boost_out": 0.385,
+   "ok": true
+  },
+  {
+   "f": 0.17500000000000002,
+   "logM": 12.5,
+   "x_off": 1.0,
+   "boost_in": 0.076,
+   "boost_out": 0.449,
+   "ok": true
+  },
+  {
+   "f": 0.05,
+   "logM": 12.75,
+   "x_off": 0.25,
+   "boost_in": 0.095,
+   "boost_out": 0.229,
+   "ok": true
+  },
+  {
+   "f": 0.05,
+   "logM": 12.75,
+   "x_off": 0.5,
+   "boost_in": 0.057,
+   "boost_out": 0.222,
+   "ok": true
+  },
+  {
+   "f": 0.07500000000000001,
+   "logM": 12.75,
+   "x_off": 0.5,
+   "boost_in": 0.085,
+   "boost_out": 0.333,
+   "ok": true
+  },
+  {
+   "f": 0.05,
+   "logM": 12.75,
+   "x_off": 1.0,
+   "boost_in": 0.025,
+   "boost_out": 0.19,
+   "ok": true
+  },
+  {
+   "f": 0.07500000000000001,
+   "logM": 12.75,
+   "x_off": 1.0,
+   "boost_in": 0.038,
+   "boost_out": 0.285,
+   "ok": true
+  },
+  {
+   "f": 0.1,
+   "logM": 12.75,
+   "x_off": 1.0,
+   "boost_in": 0.05,
+   "boost_out": 0.38,
+   "ok": true
+  },
+  {
+   "f": 0.025,
+   "logM": 13.0,
+   "x_off": 0.25,
+   "boost_in": 0.06,
+   "boost_out": 0.179,
+   "ok": true
+  },
+  {
+   "f": 0.025,
+   "logM": 13.0,
+   "x_off": 0.5,
+   "boost_in": 0.033,
+   "boost_out": 0.171,
+   "ok": true
+  },
+  {
+   "f": 0.05,
+   "logM": 13.0,
+   "x_off": 0.5,
+   "boost_in": 0.066,
+   "boost_out": 0.341,
+   "ok": true
+  },
+  {
+   "f": 0.05,
+   "logM": 13.0,
+   "x_off": 1.0,
+   "boost_in": 0.029,
+   "boost_out": 0.27,
+   "ok": true
+  },
+  {
+   "f": 0.07500000000000001,
+   "logM": 13.0,
+   "x_off": 1.0,
+   "boost_in": 0.044,
+   "boost_out": 0.406,
+   "ok": true
+  },
+  {
+   "f": 0.025,
+   "logM": 13.25,
+   "x_off": 0.25,
+   "boost_in": 0.073,
+   "boost_out": 0.275,
+   "ok": true
+  },
+  {
+   "f": 0.025,
+   "logM": 13.25,
+   "x_off": 0.5,
+   "boost_in": 0.037,
+   "boost_out": 0.256,
+   "ok": true
+  },
+  {
+   "f": 0.025,
+   "logM": 13.25,
+   "x_off": 1.0,
+   "boost_in": 0.017,
+   "boost_out": 0.185,
+   "ok": true
+  },
+  {
+   "f": 0.05,
+   "logM": 13.25,
+   "x_off": 1.0,
+   "boost_in": 0.033,
+   "boost_out": 0.37,
+   "ok": true
+  },
+  {
+   "f": 0.025,
+   "logM": 13.5,
+   "x_off": 0.25,
+   "boost_in": 0.086,
+   "boost_out": 0.415,
+   "ok": true
+  },
+  {
+   "f": 0.025,
+   "logM": 13.5,
+   "x_off": 0.5,
+   "boost_in": 0.04,
+   "boost_out": 0.37,
+   "ok": true
+  },
+  {
+   "f": 0.025,
+   "logM": 13.5,
+   "x_off": 1.0,
+   "boost_in": 0.019,
+   "boost_out": 0.242,
+   "ok": true
+  },
+  {
+   "f": 0.025,
+   "logM": 13.75,
+   "x_off": 1.0,
+   "boost_in": 0.021,
+   "boost_out": 0.303,
+   "ok": true
+  },
+  {
+   "f": 0.025,
+   "logM": 14.0,
+   "x_off": 1.0,
+   "boost_in": 0.023,
+   "boost_out": 0.361,
+   "ok": true
+  }
+ ],
+ "n_passing_f_pos": 27,
+ "kept_with_f0": {
+  "STASH": {
+   "mass_stacks": 56.72,
+   "types": {
+    "blue": 31.78,
+    "disc": 17.66,
+    "red": 3.93,
+    "bulge": 9.68,
+    "late": 49.44,
+    "early": 13.61,
+    "sum": 63.05
+   },
+   "mass_minus_STASH": 0.0,
+   "types_sum_minus_STASH": 0.0
+  },
+  "STASH-2": {
+   "mass_stacks": 59.8,
+   "types": {
+    "blue": 23.38,
+    "disc": 10.77,
+    "red": 3.93,
+    "bulge": 9.68,
+    "late": 34.15,
+    "early": 13.61,
+    "sum": 47.76
+   },
+   "mass_minus_STASH": 3.08,
+   "types_sum_minus_STASH": -15.29
+  },
+  "MOND": {
+   "mass_stacks": 60.6,
+   "types": {
+    "blue": 17.89,
+    "disc": 7.87,
+    "red": 26.19,
+    "bulge": 27.66,
+    "late": 25.76,
+    "early": 53.85,
+    "sum": 79.61
+   },
+   "mass_minus_STASH": 3.88,
+   "types_sum_minus_STASH": 16.56
+  },
+  "standard": {
+   "mass_stacks": 103.32,
+   "types": {
+    "blue": 73.01,
+    "disc": 55.99,
+    "red": 4.61,
+    "bulge": 11.25,
+    "late": 129.0,
+    "early": 15.86,
+    "sum": 144.86
+   },
+   "mass_minus_STASH": 46.6,
+   "types_sum_minus_STASH": 81.81
+  }
+ },
+ "f_positive_only": {
+  "STASH": {
+   "mass_stacks": 55.61,
+   "types": {
+    "blue": 32.77,
+    "disc": 18.89,
+    "red": 3.14,
+    "bulge": 8.91,
+    "late": 51.66,
+    "early": 12.05,
+    "sum": 63.71
+   },
+   "mass_minus_STASH": 0.0,
+   "types_sum_minus_STASH": 0.0
+  },
+  "STASH-2": {
+   "mass_stacks": 58.65,
+   "types": {
+    "blue": 22.84,
+    "disc": 10.37,
+    "red": 3.14,
+    "bulge": 8.91,
+    "late": 33.21,
+    "early": 12.05,
+    "sum": 45.26
+   },
+   "mass_minus_STASH": 3.04,
+   "types_sum_minus_STASH": -18.45
+  },
+  "MOND": {
+   "mass_stacks": 59.45,
+   "types": {
+    "blue": 19.55,
+    "disc": 9.57,
+    "red": 25.04,
+    "bulge": 26.51,
+    "late": 29.12,
+    "early": 51.55,
+    "sum": 80.67
+   },
+   "mass_minus_STASH": 3.84,
+   "types_sum_minus_STASH": 16.96
+  },
+  "standard": {
+   "mass_stacks": 103.16,
+   "types": {
+    "blue": 76.97,
+    "disc": 60.24,
+    "red": 4.88,
+    "bulge": 11.48,
+    "late": 137.21,
+    "early": 16.36,
+    "sum": 153.57
+   },
+   "mass_minus_STASH": 47.55,
+   "types_sum_minus_STASH": 89.86
+  }
+ },
+ "marks": {
+  "1_at_least_10_f_pos_pass": true,
+  "2_mass_STASH_below_MOND_by_2": true,
+  "3_types_STASH2_within_4_of_MOND": false
+ }
+}

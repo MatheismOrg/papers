@@ -1,0 +1,23 @@
+PROTOCOL T180 (session SA73, 4 December 2026, written at 15:42 PST, before any score with this prior).
+A follow-up to the published paper, not part of it.
+
+Question: T164 and T179 marginalized a satellite-contamination allowance over a flat grid. Brouwer et al. (2021) give
+two external facts about their isolated sample: false positives are under 20 percent of it (their magnitude-limit
+test), and in the MICE mock (a standard cold-dark-matter simulation) the isolated sample selected with KiDS-like errors
+has about 30 percent more signal than truly isolated galaxies beyond 0.3 Mpc, while the two agree inside (their Fig. A.3
+and text). Keep only the grid points that reproduce this in a standard-halo world, then redo the comparisons.
+
+Method: T164's grid and hosts (f 0 to 0.2; host log M 12.5 to 14.0; offsets up to 0.25, 0.5, 1.0 r200). Reference
+signal: standard halos on the published masses, all 15 bins of the four KiDS stellar-mass stacks; NFW hosts. For each
+grid point: boost_in = mean over the stacks and the bins inside 0.3 Mpc of f host / reference; boost_out = the same for
+the bins whose stack-weighted radius lies between 0.3 and 1.0 Mpc. A point is MICE-consistent if boost_in is at most 0.10
+and boost_out lies between 0.15 and 0.45. (f = 0 points are kept as well, as the no-contamination end.) Then T164's
+marginal (four stellar-mass stacks) and T179's marginals (blue, disc, red, bulge) are recomputed over the consistent
+points only, for STASH, STASH-2, MOND (with the same points' hosts in MOND form) and standard halos, published masses.
+
+Report: how many grid points pass and which; the marginals; differences to STASH.
+Marks, set now:
+ (1) at least 10 grid points with f above 0 pass;
+ (2) on the stellar-mass stacks, STASH's marginal stays below MOND's by at least 2;
+ (3) on the type stacks (summed as in T179), STASH-2's marginal stays within 4 of MOND's.
+All marks are reported, met or not.
