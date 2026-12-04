@@ -89,3 +89,7 @@ the ranking is robust. Revision: candidate for the cluster branch, reported sepa
 - Forecast 6 (MaNGA centrals from deeper single-Sersic fits) with the Siena Galaxy Atlas 2020 Tractor fits: undecided
   (error 0.106, correlation 0.42 on 27 free fits); these fits keep only 66 to 77 percent of the light, so not a clean
   test (T176). 6/10.
+- Forecast 9 (cusp against self-interaction cores on new gas-poor dwarfs), first test on 35 Virgo dwarf ellipticals
+  (SMAKCED): formula 0.190 dex against 0.189; fails as worded by 0.002 (95 percent -0.015 to +0.017); the cores center
+  the mean (formula overshoots by 0.05 dex) but the scatter swamps it. Report the formal failure and its lack of power
+  (T181). 8/10.
