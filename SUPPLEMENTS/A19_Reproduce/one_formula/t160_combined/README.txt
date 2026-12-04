@@ -1,4 +1,4 @@
-Diagnostic, POST HOC (SA73, 4 December 2026, 13:27 to 13:26 PST). Not in the paper. PROTOCOL_T160.txt (SHA-256
+Diagnostic, POST HOC (SA73, 4 December 2026, 13:26 PST). Not in the paper. PROTOCOL_T160.txt (SHA-256
 2c638135c086481a..., before any number). comb160.py -> res160.json. KiDS-1000 stacks (all-disk coefficients):
   case                          chi2    far model/data            close
   STASH                         63.0    0.77 0.93 0.91 0.87       1.22 1.12 1.07

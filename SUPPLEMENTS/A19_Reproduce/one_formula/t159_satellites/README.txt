@@ -1,4 +1,4 @@
-Diagnostic (SA73, 4 December 2026, 13:25 to 13:27 PST). Not in the paper. PROTOCOL_T159.txt (SHA-256 c4be40f3ff83b4bf...,
+Diagnostic (SA73, 4 December 2026, 13:25 to 13:26 PST). Not in the paper. PROTOCOL_T159.txt (SHA-256 c4be40f3ff83b4bf...,
 before any number). sat159.py -> res159.json. Frozen STASH plus a share f of lenses that are really satellites, seen
 offset from a host halo (offsets uniform to 0.5 r200), KiDS-1000 stacks:
   case              chi2   far model/data            close
