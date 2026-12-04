@@ -1,0 +1,24 @@
+PROTOCOL T181 (session SA73, 4 December 2026, written at 15:47 PST, after reading the table captions of the data paper and
+before reading any of its numbers or making any score). The paper's ninth forecast (Table 11; Note S11), tested.
+
+Forecast 9: on at least ten gas-poor dwarf galaxies in none of the paper's samples, each with a stellar mass, a
+half-light radius and a dynamical mass at or inside that radius, the formula with every coefficient frozen has a lower
+error than the same halos with self-interaction of 1 cm^2/g, with a paired bootstrap range that excludes zero; if the
+self-interacting halos have the lower error, the forecast fails.
+
+Data: the 39 Virgo cluster dwarf early-type galaxies of SMAKCED (Toloba et al. 2014, ApJS 215, 17; arXiv:1410.1550),
+read from the ar5iv HTML: Table 4 (r-band half-light radius, sigma_e within it with its error), Table 8 (log stellar mass
+within R_e). The four with emission lines (VCC 170, 781, 1304, 1684, named in the paper's text) are left out as not
+gas-poor; none of the 39 is in any of the paper's samples. Distance 16.5 Mpc for all (Mei et al. 2007). Stellar mass
+M* = 2 x the stellar mass within R_e.
+
+Construction, as the paper's dwarfs (A19_New_Dwarfs_v3.predict): r = 4/3 R_e; g_obs = 3 sigma_e^2 / r; g_bar =
+G (M*/2) / r^2. Formula: the final formula (harness_T61 MOGF0IESBC; A, B, C 11.7481, 0.8178, -0.7119; M_t 11.339;
+t 0.1501, kappa 0.6229) with M_p = M* (gas-poor), z = 0, no subhalo factor (Virgo is neither the Milky Way nor M31,
+as the paper's code treats other groups). Self-interaction: sidm64.py's method (harness_T64 halo of the formula without
+its core, the isothermal Jeans model of sidm46.py with sigma/m = 1 / (1 + (v/344 km/s)^2) cm^2/g, t_age 10 Gyr, the
+dwarf baryon profile with scale R_e). Also reported, not marked: MOND's relation (published a0) and standard halos.
+Score: error e = log10(g_obs / g_pred) per galaxy; rms; paired bootstrap of rms(formula) - rms(SIDM), 20,000 draws.
+
+Marks (the forecast's own): holds if the formula's rms is lower and the 95 percent range of the difference excludes
+zero; fails if the self-interacting halos have the lower rms; otherwise undecided.

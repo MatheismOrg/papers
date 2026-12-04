@@ -1,0 +1,7 @@
+ADDENDUM to PROTOCOL T181 (written at 15:49 PST, after reading the two tables' numbers and before any score).
+Table 8's third column (log M*_e) in the ar5iv HTML is unusable as printed: its 39 values rise steadily down the table,
+independent of the galaxies, and match the values of M_e (1 - f_DM) from the same table's columns 2 and 4 only after
+sorting. The stellar mass is therefore M* = 2 M_e (1 - f_DM), with M_e (dynamical mass inside R_e) and f_DM (dark-matter
+fraction inside R_e) as printed, i.e. twice the stellar-population mass inside R_e. It gives M*/L_r of 0.98 to 2.08
+(median 1.53). As a check, the scores are repeated with M* = 1.53 L_r from M_r (L_r with M_r,sun = 4.65). The half-light
+radius is Table 4's R_e,r as printed. Everything else as in PROTOCOL_T181.

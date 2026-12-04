@@ -1,0 +1,628 @@
+{
+ "primary (M* = 2 M_e (1 - f_DM))": {
+  "n": 35,
+  "rms": {
+   "formula": 0.1903,
+   "SIDM 1 cm2/g": 0.1885,
+   "standard halos": 0.1857,
+   "MOND (no external field)": 0.1862
+  },
+  "mean": {
+   "formula": -0.0535,
+   "SIDM 1 cm2/g": -0.0004,
+   "standard halos": -0.024,
+   "MOND (no external field)": -0.0568
+  },
+  "formula_minus_SIDM": {
+   "diff": 0.0018,
+   "ci95": [
+    -0.0151,
+    0.0172
+   ]
+  },
+  "flags": {
+   "ok": 35
+  },
+  "logMstar_range": [
+   8.57,
+   9.48
+  ],
+  "mean_log_gbar_over_gobs": -0.399,
+  "galaxies": [
+   {
+    "name": "VCC0009",
+    "logM": 11.296,
+    "c": 9.85,
+    "r1_kpc": 6.286,
+    "r_kpc": 3.968,
+    "flag": "ok"
+   },
+   {
+    "name": "VCC0021",
+    "logM": 11.039,
+    "c": 10.46,
+    "r1_kpc": 4.798,
+    "r_kpc": 1.621,
+    "flag": "ok"
+   },
+   {
+    "name": "VCC0033",
+    "logM": 11.168,
+    "c": 10.15,
+    "r1_kpc": 5.454,
+    "r_kpc": 1.045,
+    "flag": "ok"
+   },
+   {
+    "name": "VCC0308",
+    "logM": 11.368,
+    "c": 9.69,
+    "r1_kpc": 6.781,
+    "r_kpc": 1.984,
+    "flag": "ok"
+   },
+   {
+    "name": "VCC0389",
+    "logM": 11.428,
+    "c": 9.56,
+    "r1_kpc": 7.201,
+    "r_kpc": 1.92,
+    "flag": "ok"
+   },
+   {
+    "name": "VCC0397",
+    "logM": 11.159,
+    "c": 10.17,
+    "r1_kpc": 5.436,
+    "r_kpc": 1.451,
+    "flag": "ok"
+   },
+   {
+    "name": "VCC0437",
+    "logM": 11.251,
+    "c": 9.96,
+    "r1_kpc": 6.018,
+    "r_kpc": 3.146,
+    "flag": "ok"
+   },
+   {
+    "name": "VCC0523",
+    "logM": 11.407,
+    "c": 9.6,
+    "r1_kpc": 7.077,
+    "r_kpc": 2.784,
+    "flag": "ok"
+   },
+   {
+    "name": "VCC0543",
+    "logM": 11.214,
+    "c": 10.04,
+    "r1_kpc": 5.793,
+    "r_kpc": 2.517,
+    "flag": "ok"
+   },
+   {
+    "name": "VCC0634",
+    "logM": 11.178,
+    "c": 10.13,
+    "r1_kpc": 5.543,
+    "r_kpc": 3.968,
+    "flag": "ok"
+   },
+   {
+    "name": "VCC0750",
+    "logM": 10.981,
+    "c": 10.6,
+    "r1_kpc": 4.513,
+    "r_kpc": 2.08,
+    "flag": "ok"
+   },
+   {
+    "name": "VCC0751",
+    "logM": 11.331,
+    "c": 9.77,
+    "r1_kpc": 6.478,
+    "r_kpc": 1.312,
+    "flag": "ok"
+   },
+   {
+    "name": "VCC0794",
+    "logM": 10.778,
+    "c": 11.12,
+    "r1_kpc": 3.563,
+    "r_kpc": 3.946,
+    "flag": "ok"
+   },
+   {
+    "name": "VCC0856",
+    "logM": 11.315,
+    "c": 9.81,
+    "r1_kpc": 6.413,
+    "r_kpc": 1.76,
+    "flag": "ok"
+   },
+   {
+    "name": "VCC0917",
+    "logM": 11.087,
+    "c": 10.35,
+    "r1_kpc": 5.012,
+    "r_kpc": 1.056,
+    "flag": "ok"
+   },
+   {
+    "name": "VCC0940",
+    "logM": 11.161,
+    "c": 10.17,
+    "r1_kpc": 5.476,
+    "r_kpc": 2.112,
+    "flag": "ok"
+   },
+   {
+    "name": "VCC0990",
+    "logM": 11.384,
+    "c": 9.65,
+    "r1_kpc": 6.806,
+    "r_kpc": 1.088,
+    "flag": "ok"
+   },
+   {
+    "name": "VCC1010",
+    "logM": 11.514,
+    "c": 9.37,
+    "r1_kpc": 7.866,
+    "r_kpc": 2.368,
+    "flag": "ok"
+   },
+   {
+    "name": "VCC1087",
+    "logM": 11.223,
+    "c": 10.02,
+    "r1_kpc": 5.82,
+    "r_kpc": 3.776,
+    "flag": "ok"
+   },
+   {
+    "name": "VCC1122",
+    "logM": 11.125,
+    "c": 10.25,
+    "r1_kpc": 5.266,
+    "r_kpc": 1.845,
+    "flag": "ok"
+   },
+   {
+    "name": "VCC1183",
+    "logM": 11.284,
+    "c": 9.88,
+    "r1_kpc": 6.231,
+    "r_kpc": 2.251,
+    "flag": "ok"
+   },
+   {
+    "name": "VCC1261",
+    "logM": 11.487,
+    "c": 9.43,
+    "r1_kpc": 7.666,
+    "r_kpc": 2.538,
+    "flag": "ok"
+   },
+   {
+    "name": "VCC1355",
+    "logM": 11.043,
+    "c": 10.45,
+    "r1_kpc": 4.809,
+    "r_kpc": 3.232,
+    "flag": "ok"
+   },
+   {
+    "name": "VCC1407",
+    "logM": 11.207,
+    "c": 10.06,
+    "r1_kpc": 5.704,
+    "r_kpc": 1.291,
+    "flag": "ok"
+   },
+   {
+    "name": "VCC1431",
+    "logM": 11.55,
+    "c": 9.29,
+    "r1_kpc": 8.006,
+    "r_kpc": 1.045,
+    "flag": "ok"
+   },
+   {
+    "name": "VCC1453",
+    "logM": 11.351,
+    "c": 9.73,
+    "r1_kpc": 6.667,
+    "r_kpc": 2.016,
+    "flag": "ok"
+   },
+   {
+    "name": "VCC1528",
+    "logM": 11.433,
+    "c": 9.55,
+    "r1_kpc": 7.13,
+    "r_kpc": 1.024,
+    "flag": "ok"
+   },
+   {
+    "name": "VCC1549",
+    "logM": 11.356,
+    "c": 9.72,
+    "r1_kpc": 6.642,
+    "r_kpc": 1.291,
+    "flag": "ok"
+   },
+   {
+    "name": "VCC1695",
+    "logM": 11.095,
+    "c": 10.32,
+    "r1_kpc": 5.103,
+    "r_kpc": 2.56,
+    "flag": "ok"
+   },
+   {
+    "name": "VCC1861",
+    "logM": 11.315,
+    "c": 9.81,
+    "r1_kpc": 6.424,
+    "r_kpc": 2.027,
+    "flag": "ok"
+   },
+   {
+    "name": "VCC1895",
+    "logM": 11.06,
+    "c": 10.41,
+    "r1_kpc": 4.912,
+    "r_kpc": 1.739,
+    "flag": "ok"
+   },
+   {
+    "name": "VCC1910",
+    "logM": 11.537,
+    "c": 9.32,
+    "r1_kpc": 7.971,
+    "r_kpc": 1.429,
+    "flag": "ok"
+   },
+   {
+    "name": "VCC1912",
+    "logM": 11.286,
+    "c": 9.88,
+    "r1_kpc": 6.245,
+    "r_kpc": 2.4,
+    "flag": "ok"
+   },
+   {
+    "name": "VCC1947",
+    "logM": 11.552,
+    "c": 9.28,
+    "r1_kpc": 8.013,
+    "r_kpc": 0.992,
+    "flag": "ok"
+   },
+   {
+    "name": "VCC2083",
+    "logM": 10.84,
+    "c": 10.96,
+    "r1_kpc": 3.875,
+    "r_kpc": 1.824,
+    "flag": "ok"
+   }
+  ],
+  "verdict": "fails"
+ },
+ "check (M* = 1.53 L_r)": {
+  "n": 35,
+  "rms": {
+   "formula": 0.2043,
+   "SIDM 1 cm2/g": 0.205,
+   "standard halos": 0.1997,
+   "MOND (no external field)": 0.1975
+  },
+  "mean": {
+   "formula": -0.0538,
+   "SIDM 1 cm2/g": 0.0019,
+   "standard halos": -0.0221,
+   "MOND (no external field)": -0.0602
+  },
+  "formula_minus_SIDM": {
+   "diff": -0.0007,
+   "ci95": [
+    -0.0184,
+    0.0156
+   ]
+  },
+  "flags": {
+   "ok": 35
+  },
+  "logMstar_range": [
+   8.6,
+   9.52
+  ],
+  "mean_log_gbar_over_gobs": -0.39,
+  "galaxies": [
+   {
+    "name": "VCC0009",
+    "logM": 11.234,
+    "c": 10.0,
+    "r1_kpc": 5.888,
+    "r_kpc": 3.968,
+    "flag": "ok"
+   },
+   {
+    "name": "VCC0021",
+    "logM": 11.131,
+    "c": 10.24,
+    "r1_kpc": 5.293,
+    "r_kpc": 1.621,
+    "flag": "ok"
+   },
+   {
+    "name": "VCC0033",
+    "logM": 11.197,
+    "c": 10.08,
+    "r1_kpc": 5.619,
+    "r_kpc": 1.045,
+    "flag": "ok"
+   },
+   {
+    "name": "VCC0308",
+    "logM": 11.369,
+    "c": 9.69,
+    "r1_kpc": 6.785,
+    "r_kpc": 1.984,
+    "flag": "ok"
+   },
+   {
+    "name": "VCC0389",
+    "logM": 11.412,
+    "c": 9.59,
+    "r1_kpc": 7.082,
+    "r_kpc": 1.92,
+    "flag": "ok"
+   },
+   {
+    "name": "VCC0397",
+    "logM": 11.066,
+    "c": 10.4,
+    "r1_kpc": 4.931,
+    "r_kpc": 1.451,
+    "flag": "ok"
+   },
+   {
+    "name": "VCC0437",
+    "logM": 11.234,
+    "c": 10.0,
+    "r1_kpc": 5.911,
+    "r_kpc": 3.146,
+    "flag": "ok"
+   },
+   {
+    "name": "VCC0523",
+    "logM": 11.502,
+    "c": 9.39,
+    "r1_kpc": 7.787,
+    "r_kpc": 2.784,
+    "flag": "ok"
+   },
+   {
+    "name": "VCC0543",
+    "logM": 11.233,
+    "c": 10.0,
+    "r1_kpc": 5.907,
+    "r_kpc": 2.517,
+    "flag": "ok"
+   },
+   {
+    "name": "VCC0634",
+    "logM": 11.334,
+    "c": 9.77,
+    "r1_kpc": 6.547,
+    "r_kpc": 3.968,
+    "flag": "ok"
+   },
+   {
+    "name": "VCC0750",
+    "logM": 11.024,
+    "c": 10.5,
+    "r1_kpc": 4.732,
+    "r_kpc": 2.08,
+    "flag": "ok"
+   },
+   {
+    "name": "VCC0751",
+    "logM": 11.326,
+    "c": 9.78,
+    "r1_kpc": 6.449,
+    "r_kpc": 1.312,
+    "flag": "ok"
+   },
+   {
+    "name": "VCC0794",
+    "logM": 10.937,
+    "c": 10.71,
+    "r1_kpc": 4.253,
+    "r_kpc": 3.946,
+    "flag": "ok"
+   },
+   {
+    "name": "VCC0856",
+    "logM": 11.338,
+    "c": 9.76,
+    "r1_kpc": 6.564,
+    "r_kpc": 1.76,
+    "flag": "ok"
+   },
+   {
+    "name": "VCC0917",
+    "logM": 11.095,
+    "c": 10.32,
+    "r1_kpc": 5.057,
+    "r_kpc": 1.056,
+    "flag": "ok"
+   },
+   {
+    "name": "VCC0940",
+    "logM": 11.152,
+    "c": 10.19,
+    "r1_kpc": 5.422,
+    "r_kpc": 2.112,
+    "flag": "ok"
+   },
+   {
+    "name": "VCC0990",
+    "logM": 11.383,
+    "c": 9.66,
+    "r1_kpc": 6.793,
+    "r_kpc": 1.088,
+    "flag": "ok"
+   },
+   {
+    "name": "VCC1010",
+    "logM": 11.45,
+    "c": 9.51,
+    "r1_kpc": 7.378,
+    "r_kpc": 2.368,
+    "flag": "ok"
+   },
+   {
+    "name": "VCC1087",
+    "logM": 11.382,
+    "c": 9.66,
+    "r1_kpc": 6.885,
+    "r_kpc": 3.776,
+    "flag": "ok"
+   },
+   {
+    "name": "VCC1122",
+    "logM": 11.126,
+    "c": 10.25,
+    "r1_kpc": 5.27,
+    "r_kpc": 1.845,
+    "flag": "ok"
+   },
+   {
+    "name": "VCC1183",
+    "logM": 11.299,
+    "c": 9.85,
+    "r1_kpc": 6.324,
+    "r_kpc": 2.251,
+    "flag": "ok"
+   },
+   {
+    "name": "VCC1261",
+    "logM": 11.462,
+    "c": 9.48,
+    "r1_kpc": 7.479,
+    "r_kpc": 2.538,
+    "flag": "ok"
+   },
+   {
+    "name": "VCC1355",
+    "logM": 11.094,
+    "c": 10.33,
+    "r1_kpc": 5.082,
+    "r_kpc": 3.232,
+    "flag": "ok"
+   },
+   {
+    "name": "VCC1407",
+    "logM": 11.167,
+    "c": 10.15,
+    "r1_kpc": 5.47,
+    "r_kpc": 1.291,
+    "flag": "ok"
+   },
+   {
+    "name": "VCC1431",
+    "logM": 11.493,
+    "c": 9.41,
+    "r1_kpc": 7.575,
+    "r_kpc": 1.045,
+    "flag": "ok"
+   },
+   {
+    "name": "VCC1453",
+    "logM": 11.331,
+    "c": 9.77,
+    "r1_kpc": 6.53,
+    "r_kpc": 2.016,
+    "flag": "ok"
+   },
+   {
+    "name": "VCC1528",
+    "logM": 11.401,
+    "c": 9.62,
+    "r1_kpc": 6.907,
+    "r_kpc": 1.024,
+    "flag": "ok"
+   },
+   {
+    "name": "VCC1549",
+    "logM": 11.265,
+    "c": 9.92,
+    "r1_kpc": 6.058,
+    "r_kpc": 1.291,
+    "flag": "ok"
+   },
+   {
+    "name": "VCC1695",
+    "logM": 11.195,
+    "c": 10.09,
+    "r1_kpc": 5.675,
+    "r_kpc": 2.56,
+    "flag": "ok"
+   },
+   {
+    "name": "VCC1861",
+    "logM": 11.33,
+    "c": 9.78,
+    "r1_kpc": 6.52,
+    "r_kpc": 2.027,
+    "flag": "ok"
+   },
+   {
+    "name": "VCC1895",
+    "logM": 11.078,
+    "c": 10.37,
+    "r1_kpc": 5.004,
+    "r_kpc": 1.739,
+    "flag": "ok"
+   },
+   {
+    "name": "VCC1910",
+    "logM": 11.433,
+    "c": 9.55,
+    "r1_kpc": 7.192,
+    "r_kpc": 1.429,
+    "flag": "ok"
+   },
+   {
+    "name": "VCC1912",
+    "logM": 11.28,
+    "c": 9.89,
+    "r1_kpc": 6.204,
+    "r_kpc": 2.4,
+    "flag": "ok"
+   },
+   {
+    "name": "VCC1947",
+    "logM": 11.443,
+    "c": 9.52,
+    "r1_kpc": 7.199,
+    "r_kpc": 0.992,
+    "flag": "ok"
+   },
+   {
+    "name": "VCC2083",
+    "logM": 10.866,
+    "c": 10.89,
+    "r1_kpc": 3.985,
+    "r_kpc": 1.824,
+    "flag": "ok"
+   }
+  ],
+  "verdict": "undecided"
+ }
+}
