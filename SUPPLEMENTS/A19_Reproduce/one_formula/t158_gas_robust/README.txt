@@ -1,4 +1,4 @@
-Robustness of T156 (SA73, 4 December 2026, 12:43 to 12:46 PST). Not in the paper. PROTOCOL_T158.txt (SHA-256
+Robustness of T156 (SA73, 4 December 2026, 12:42 to 12:43 PST). Not in the paper. PROTOCOL_T158.txt (SHA-256
 e0adbf0cb1727fad..., before any number). robust158.py -> res158.json.
 No second fixed-aperture gas sample with independent lensing is in hand (Mulroy 2019 and Smith 2016 give none).
 CLASH calibration, 11 clusters (offset 1.606 dex):
