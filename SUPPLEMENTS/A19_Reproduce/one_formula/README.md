@@ -72,8 +72,8 @@ Scripts that queued jobs on a private server, the tools that build the manuscrip
 
 ## Follow-ups after submission (1 to 4 December 2026)
 
-Folders `t66` to `t180` hold the follow-ups made after the paper went to Physical Review D (accession DZ13775). They
-are not part of the submitted paper. Each folder has its own `README.txt` and, where a score was made, a
+Folders from `t106` on (1 to 4 December 2026) hold follow-ups made after the paper's Zenodo publication; the paper went
+to Physical Review D (accession DZ13775) the same evening. They are not part of the paper (earlier folders are). Each folder has its own `README.txt` and, where a score was made, a
 `PROTOCOL_Txxx.txt` hashed before that score. `REVISION_CANDIDATES_Dec4_2026.md` gathers what they suggest for a
 revision, with a score for each item (written 15:46 PST, 4 December 2026). Large public inputs (survey catalogs of up to
 716 MB) are not copied here; each README names its source.
