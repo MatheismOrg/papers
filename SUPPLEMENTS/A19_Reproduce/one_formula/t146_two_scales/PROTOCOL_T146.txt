@@ -1,0 +1,10 @@
+PROTOCOL T146 (SA73, 4 December 2026, written at 08:52 PST before any number). Follow-up, not in the paper.
+Question: KiDS isolated-galaxy lensing and SDSS disk lensing (Reyes 2012; Mandelbaum 2016 blue) seem to disagree on
+disk-halo mass by about 0.2 dex (T144). Measured on one yardstick (frozen STASH), how big is the gap at matched mass?
+Method: frozen STASH (abc 11.7481 0.8178 -0.7119; t 0.1501, kappa 0.6229, log M_t 11.339). For the KiDS-1000 isolated
+late-type profiles of Brouwer et al. 2021 Fig. 8 (blue by colour; disc by Sersic index; kids_split.py setup, inner
+bins, their covariance), multiply every halo mass of the late-type stack by 10^s and find s minimizing chi2 (grid -1
+to +1, step 0.005), with its 1-sigma range (delta chi2 = 1). Same for the early-type stack (red; bulge), reported.
+Compare s(late) with STASH's deviation from Mandelbaum 2016 blue centrals and Reyes 2012 interpolated at the KiDS
+late stack's mean log stellar mass (both from T126/T144, frozen STASH, sign flipped so that s = measured/predicted).
+Reported, no marks: the gap s(KiDS late) minus s(SDSS) in dex with its error.

@@ -1,0 +1,39 @@
+{
+ "kids_late_mean_logM": 10.435,
+ "blue_colour": {
+  "s": -0.175,
+  "lo": -0.235,
+  "hi": -0.12,
+  "chi2_min": 20.56,
+  "chi2_at_0": 30.97,
+  "n": 7
+ },
+ "disc_sersic": {
+  "s": -0.145,
+  "lo": -0.205,
+  "hi": -0.09,
+  "chi2_min": 8.98,
+  "chi2_at_0": 16.72,
+  "n": 7
+ },
+ "red_colour": {
+  "s": 0.05,
+  "lo": 0.015,
+  "hi": 0.08,
+  "chi2_min": 3.95,
+  "chi2_at_0": 5.89,
+  "n": 7
+ },
+ "bulge_sersic": {
+  "s": 0.04,
+  "lo": 0.005,
+  "hi": 0.075,
+  "chi2_min": 10.32,
+  "chi2_at_0": 11.56,
+  "n": 7
+ },
+ "sdss_measured_over_STASH": {
+  "mandelbaum_blue": -0.23,
+  "reyes": -0.282
+ }
+}

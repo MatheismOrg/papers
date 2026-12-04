@@ -11,3 +11,6 @@ Marks: (1) disks MET (better); (2) dwarfs MET (0.014 better); (3) others MET; (4
 Reading: lighter, more concentrated disk halos fit rotation curves and dwarfs at least as well and fit SDSS disk lensing
 (Reyes), but the KiDS isolated-galaxy stacks then come out too low. The two lensing surveys disagree on how heavy
 disk halos are; the fix moves STASH from one to the other rather than fitting both.
+
+Correction (4 December 2026, 08:53 PST, T146): the KiDS and SDSS surveys agree that disk halos are lighter than STASH
+says; the KiDS stacks fit worse here because variant F also lightened early-type halos. See t146_two_scales.
