@@ -48,3 +48,8 @@ systematic stellar-mass uncertainties of 0.15 dex (population models) and 0.14 d
 
 Bottom line: M_t stays as calibrated; neither outside sample can move it; T112's lead over standard halos is
 scale-dependent.
+
+Addendum (14:57 PST): the Velander look above is withdrawn. T168 matched 4,141 galaxies in CFHTLenS and SDSS: the offset is
+not uniform (red: about zero near 10^10.8 to 10^11.1, +0.12 to +0.20 above 10^11.4), and on the matched scale STASH fits
+Velander's red galaxies better than standard halos (20.3 against 45.0), with their best switch-over mass at the published
+11.339. T112's lead over standard halos stands. The SLACS result above is unchanged.
