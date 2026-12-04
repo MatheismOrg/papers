@@ -1,0 +1,18 @@
+{
+ "taylor2020_mixed_centrals": {
+  "logMstar": 10.49,
+  "eta": -1.058,
+  "err_from_A": 0.408,
+  "err_with_b": 0.479,
+  "z_vs_model_disk_forecast": -3.22,
+  "z_vs_minus0p6": -1.12,
+  "z_vs_zero": -2.59
+ },
+ "sonnenfeld2019_cmass_reference": {
+  "logMstar": ">11.0",
+  "eta": -0.14,
+  "err": 0.17,
+  "z_vs_minus0p6": 2.71,
+  "z_vs_zero": -0.82
+ }
+}

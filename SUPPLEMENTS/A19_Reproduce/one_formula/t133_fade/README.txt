@@ -34,3 +34,6 @@ concentration fits disks and dwarfs as well as the formula (0.148 and 0.36 dex a
 size falls to 0.02) and worsens MaNGA and CLASH if applied to every system.
 What would decide: lensing of central disks split by size with an error of 0.15 or less on the slope (forecast +0.03
 to +0.33, rising with mass; whole-halo reading -0.6), or rotation curves beyond 10 R_d for a few hundred disks.
+Added 3 December 2026, 21:50 PST (after SO78 T1946, checked in t135_referee): the 0.15 error named above settles the
+whole-halo reading (-0.6) against the model, not the model against zero. Seeing the model's positive trend needs an
+error near 0.12 at log M* 10.6 to 10.75 and 0.01 to 0.05 below 10^10.25 (t135_forecast_grid).

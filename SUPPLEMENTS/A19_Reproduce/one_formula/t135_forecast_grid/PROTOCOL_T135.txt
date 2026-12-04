@@ -1,0 +1,31 @@
+PROTOCOL T135 (session SA73, 3 December 2026, about 21:45 PST, written before the grid is computed and before any
+literature search). Follow-up, not in the paper (the paper is with the editors at Physical Review D and is not changed).
+
+Part 1, forecast. The whole-halo size trend eta (M_h ~ R_e^eta at fixed stellar mass) for central disks, from the
+T132 model exactly as frozen there (T130/T131 disk-formation model, halo response nu = 0.20, 2,000,000 draws, seed
+20261203, halo mass function weights, log M_h 10.0 to 14.5), with T132's primary statistic (three size classes,
+fixed-concentration NFW fitted to the stacks at 40 to 200 kpc), on a grid of stellar mass: log M* = 9.00, 9.25, ...,
+11.00, each bin +/- 0.20 dex. Alternatives carried with it: eta = -0.6 (the formula's size term read as a whole-halo
+trend, the paper's Section 3.8 value) and eta = 0. For each grid point also: the standard error a measurement needs for
+80 percent power (two-sided 5 percent test) against zero and against -0.6, taking the model value as true (SO78 T1946's
+method, checked in t135_referee).
+Variant, reported, not the forecast: the same model with the spin scatter sigma_ln(lambda) taken from {0.5, 0.4, 0.3,
+0.2} as the value whose size scatter in the log M* = 10.00 bin is nearest 0.21 dex (the SPARC disks' scatter about
+their size-mass line); T132 noted that the model's 0.31 to 0.35 dex may weaken its trend.
+The grid and the variant are written to FORECAST_T135.json and hashed (FORECAST_T135.sha256) before Part 2 starts.
+
+Part 2, literature. After the hash: WebSearch (standard mode) with these queries, in this order:
+ (a) weak lensing halo mass galaxy size at fixed stellar mass disk galaxies
+ (b) galaxy-galaxy lensing split by galaxy size late-type star-forming halo mass
+ (c) halo mass dependence on galaxy size at fixed stellar mass satellite kinematics OR group catalog
+ (d) larger galaxies live in more massive haloes at fixed stellar mass lensing 2024 OR 2025 OR 2026
+plus SO78's pointer arXiv 2609.29753 (GAMA isolated galaxies), read at the source for its sample only.
+Inclusion: a published measurement of how halo mass (from lensing, satellite kinematics or a group catalog) changes
+with galaxy size at fixed stellar mass, with an uncertainty, for a sample described as blue, star-forming, late-type or
+disk galaxies (centrals preferred; mixed samples reported separately). Charlton et al. (2017) is already scored (T132)
+and is not counted again. Red, quiescent or early-type samples, and splits by Sersic index or color alone, are reported
+for reference only. A result given as a halo-mass ratio between size halves or classes is converted to a slope with the
+log size difference the paper states; if it states none, only the sign is used.
+Scoring of each included measurement: z = (measured - forecast) / error for the model (interpolated at the sample's
+stellar mass), for -0.6 and for 0; all reported. No marks: this step collects and scores, it does not decide.
+All results reported, met or not; nothing found is reported as nothing found.

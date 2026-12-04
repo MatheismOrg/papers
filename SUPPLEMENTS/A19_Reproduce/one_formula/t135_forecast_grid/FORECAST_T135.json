@@ -1,0 +1,143 @@
+{
+ "model": "T132 frozen (nu = 0.20), statistic: fixed-concentration NFW stack fit 40-200 kpc, three size classes",
+ "grid": [
+  {
+   "log_Mstar": 9.0,
+   "eta_model": 0.022,
+   "size_scatter_dex": 0.304,
+   "logM200_lens_all": 10.99,
+   "se_80pct_vs_zero": 0.0079,
+   "se_80pct_vs_minus0p6": 0.222,
+   "eta_minus0p6": -0.6,
+   "eta_zero": 0.0
+  },
+  {
+   "log_Mstar": 9.25,
+   "eta_model": 0.023,
+   "size_scatter_dex": 0.309,
+   "logM200_lens_all": 11.104,
+   "se_80pct_vs_zero": 0.0082,
+   "se_80pct_vs_minus0p6": 0.2224,
+   "eta_minus0p6": -0.6,
+   "eta_zero": 0.0
+  },
+  {
+   "log_Mstar": 9.5,
+   "eta_model": 0.028,
+   "size_scatter_dex": 0.313,
+   "logM200_lens_all": 11.223,
+   "se_80pct_vs_zero": 0.01,
+   "se_80pct_vs_minus0p6": 0.2242,
+   "eta_minus0p6": -0.6,
+   "eta_zero": 0.0
+  },
+  {
+   "log_Mstar": 9.75,
+   "eta_model": 0.036,
+   "size_scatter_dex": 0.319,
+   "logM200_lens_all": 11.356,
+   "se_80pct_vs_zero": 0.0128,
+   "se_80pct_vs_minus0p6": 0.227,
+   "eta_minus0p6": -0.6,
+   "eta_zero": 0.0
+  },
+  {
+   "log_Mstar": 10.0,
+   "eta_model": 0.064,
+   "size_scatter_dex": 0.325,
+   "logM200_lens_all": 11.511,
+   "se_80pct_vs_zero": 0.0228,
+   "se_80pct_vs_minus0p6": 0.237,
+   "eta_minus0p6": -0.6,
+   "eta_zero": 0.0
+  },
+  {
+   "log_Mstar": 10.25,
+   "eta_model": 0.136,
+   "size_scatter_dex": 0.333,
+   "logM200_lens_all": 11.715,
+   "se_80pct_vs_zero": 0.0485,
+   "se_80pct_vs_minus0p6": 0.2627,
+   "eta_minus0p6": -0.6,
+   "eta_zero": 0.0
+  },
+  {
+   "log_Mstar": 10.5,
+   "eta_model": 0.257,
+   "size_scatter_dex": 0.342,
+   "logM200_lens_all": 11.987,
+   "se_80pct_vs_zero": 0.0917,
+   "se_80pct_vs_minus0p6": 0.3059,
+   "eta_minus0p6": -0.6,
+   "eta_zero": 0.0
+  },
+  {
+   "log_Mstar": 10.75,
+   "eta_model": 0.387,
+   "size_scatter_dex": 0.35,
+   "logM200_lens_all": 12.325,
+   "se_80pct_vs_zero": 0.1381,
+   "se_80pct_vs_minus0p6": 0.3523,
+   "eta_minus0p6": -0.6,
+   "eta_zero": 0.0
+  },
+  {
+   "log_Mstar": 11.0,
+   "eta_model": 0.486,
+   "size_scatter_dex": 0.352,
+   "logM200_lens_all": 12.745,
+   "se_80pct_vs_zero": 0.1735,
+   "se_80pct_vs_minus0p6": 0.3876,
+   "eta_minus0p6": -0.6,
+   "eta_zero": 0.0
+  }
+ ],
+ "variant_matched_size_scatter": {
+  "sigma_ln_lambda": 0.3,
+  "size_scatter_at_10": 0.198,
+  "scatter_by_sigma": {
+   "0.5": 0.325,
+   "0.4": 0.259,
+   "0.3": 0.198,
+   "0.2": 0.143
+  },
+  "grid": [
+   {
+    "log_Mstar": 9.0,
+    "eta": 0.058
+   },
+   {
+    "log_Mstar": 9.25,
+    "eta": 0.062
+   },
+   {
+    "log_Mstar": 9.5,
+    "eta": 0.075
+   },
+   {
+    "log_Mstar": 9.75,
+    "eta": 0.099
+   },
+   {
+    "log_Mstar": 10.0,
+    "eta": 0.165
+   },
+   {
+    "log_Mstar": 10.25,
+    "eta": 0.319
+   },
+   {
+    "log_Mstar": 10.5,
+    "eta": 0.545
+   },
+   {
+    "log_Mstar": 10.75,
+    "eta": 0.762
+   },
+   {
+    "log_Mstar": 11.0,
+    "eta": 0.914
+   }
+  ]
+ }
+}

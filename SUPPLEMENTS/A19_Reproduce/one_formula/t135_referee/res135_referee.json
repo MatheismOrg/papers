@@ -1,0 +1,49 @@
+{
+ "T1945": {
+  "-0.6": {
+   "max_abs_z": 2.825,
+   "bin": 3,
+   "p_bonferroni": 0.0189
+  },
+  "zero": {
+   "max_abs_z": 1.325,
+   "bin": 3,
+   "p_bonferroni": 0.7407
+  },
+  "T132": {
+   "max_abs_z": 1.005,
+   "bin": 3,
+   "p_bonferroni": 1.0
+  }
+ },
+ "T1946": {
+  "power_vs_minus0p6": [
+   0.9863,
+   0.9885,
+   0.9981,
+   1.0
+  ],
+  "power_vs_zero": [
+   0.0532,
+   0.0563,
+   0.1367,
+   0.5897
+  ],
+  "se_80pct_vs_zero": [
+   0.0089,
+   0.0125,
+   0.0457,
+   0.1171
+  ]
+ },
+ "T1892_tracer_full": {
+  "spin_response": 0.7782,
+  "fixed_j_mass_slope": -0.1456,
+  "fixed_spin_mass_slope": 0.3732
+ },
+ "T1892_tracer_8Rd": {
+  "spin_response": 0.776,
+  "fixed_j_mass_slope": -0.1439,
+  "fixed_spin_mass_slope": 0.3734
+ }
+}
