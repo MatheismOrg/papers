@@ -1,0 +1,12 @@
+PROTOCOL T144 (SA73, 4 December 2026, written at 08:31 PST before any score). Follow-up, not in the paper.
+Question: T143 found that halos 25 percent more concentrated (f_c = 1.25, chosen there against Reyes et al. 2012 disk
+lensing) bring STASH's disk halos down to the lensing values at a 1.4 percent cost on rotation curves. Does that
+hold at every scale, held out, and against lensing data f_c never saw?
+Variant F: the final formula with halo concentration times 1.25^(1 - q) (q = the switch; so only where the stellar term
+acts), A, B, C refitted on each partition's training disks with this concentration (plain fit, as the rule), then t,
+kappa and log M_t as T136. f_c is fixed at 1.25, not fitted. Scheme, baseline and scoring exactly as T136 (szc136.py,
+imported; its baseline reproduced Table 8).
+Marks (F against STASH, same scheme): (1) disks at most 2 percent worse; (2) dwarfs at most 0.010 dex worse; (3) early
+types, MaNGA, CLASH centers and outer each at most 0.005 worse; (4) KiDS lensing chi2 at most 1.0 worse; (5) Mandelbaum
+et al. (2016) blue centrals (independent of f_c's choice): chi2 with their asymmetric errors lower than STASH's.
+Reported: KiDS early-late split; Reyes chi2 (not independent); all-disk A, B, C, t, kappa, log M_t.
