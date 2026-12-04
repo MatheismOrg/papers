@@ -1,0 +1,6 @@
+PROTOCOL T151 (SA73, 4 December 2026, written at 10:58 PST before any number). Diagnostic, not in the paper.
+T150 found the KiDS-1000 stellar-mass stacks above frozen STASH at small radii (7 to 23 percent) and below it at large
+radii. Screen one cause: a scale error in the lenses' stellar masses. For true stellar masses 10^d times the catalogue
+values, d = -0.2, -0.1, 0, +0.1, +0.2 (members' M*, M_p and baryon term scaled; radial bins kept as the data define
+them), frozen STASH and the T149 variant: chi2 of the four stacks and model/data inside and outside (T150's split).
+Reported only; a d that fixes both inner and outer at once points to stellar masses, one that cannot points elsewhere.
