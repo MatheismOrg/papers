@@ -1,4 +1,4 @@
-Follow-up after publication (SA73, 3 December 2026, 21:38 to 21:50 PST). Not in the paper.
+Follow-up after publication (SA73, 3 December 2026, 21:36 to 21:41 PST). Not in the paper.
 PROTOCOL_T135.txt (SHA-256 3d320f687c0a8b6b..., before the grid and before any search). Its header says "about 21:45
 PST"; it was in fact written at 21:38 PST (clock read in the same command), a slip noticed after the run and left as
 hashed. forecast135.py (reuses t132_two_signs/two_signs132.py and t130_derive/mmw130.py) -> FORECAST_T135.json, hashed
