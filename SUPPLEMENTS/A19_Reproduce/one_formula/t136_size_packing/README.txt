@@ -1,4 +1,4 @@
-Follow-up after publication (SA73, 3 December 2026, 22:02 to 22:10 PST). Not in the paper.
+Follow-up after publication (SA73, 3 December 2026, 22:02 to 22:06 PST). Not in the paper.
 PROTOCOL_T136.txt (SHA-256 189fec4623cf16bf..., before any score; its header says 22:03, the clock read 22:02).
 szc136.py (SHA-256 f7697464445c4cc7...) -> res136.json, run136.log. One partition was run first as a plumbing and timing
 test after the plan was hashed (its output is the first line of run136.log; the full run repeats it).
