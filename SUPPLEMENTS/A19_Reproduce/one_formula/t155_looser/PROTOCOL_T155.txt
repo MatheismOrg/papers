@@ -1,0 +1,9 @@
+PROTOCOL T155 (SA73, 4 December 2026, written at 12:01 PST before any number). Diagnostic, not in the paper; no
+formula change. KiDS-1000 stellar-mass stacks (primary mask; bins at 0.03 to 0.26 Mpc): frozen STASH is too low far out
+and too high close in (T150 to T153, corrected). Screen on ALL halos of the stacks:
+ (a) a grid of halo-mass shift dM = -0.1, 0, +0.1, +0.2, +0.3 dex and concentration factor F = 0.4 to 1.0 by 0.1;
+ (b) a two-halo term, b(M) x the projected linear matter correlation (colossus, Tinker et al. 2010 bias, the paper's
+     cosmology, z = 0.25), added at full strength (an upper bound for isolated lenses), on top of (a);
+ (c) its share of the model signal in each stack's farthest bin.
+Report the chi2 grid (four stacks, full covariance), the best grid point with and without (b), and far/close
+model/data at the best point (far = first half of the bins, which are the large radii). Reported only.
