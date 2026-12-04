@@ -1,0 +1,19 @@
+PROTOCOL T179 (session SA73, 4 December 2026, written at 15:40 PST, before any score of this kind).
+A follow-up to the published paper, not part of it.
+
+Question: T177 found MOND best on the KiDS disk-type lenses and standard halos best on the early types. T164's shared
+satellite-contamination allowance closed STASH's far-out deficit on the stellar-mass stacks. Does the same allowance,
+applied the same way to every model, change the order by galaxy type?
+
+Method: T164's contamination grid and hosts exactly (share f 0 to 0.2 by 0.025; host log M 12.5 to 14.0 by 0.25; offsets
+uniform in projected radius up to 0.25, 0.5 or 1.0 r200; NFW hosts for STASH, STASH-2 and standard halos, MOND hosts of
+baryons 0.1 times the host mass with their phantom mass), on the KiDS Fig. 8 stacks of T177 (inner bins, own covariance
+blocks), published masses. For each model and each of the four profiles (blue, disc, red, bulge): chi2 at f = 0, the
+best grid chi2, and the marginal -2 ln of the grid mean of exp(-chi2/2). Late = blue and disc reported separately and
+summed (they share galaxies, so the sum is a summary, not a joint likelihood); likewise early = red and bulge.
+
+Marks, set now:
+ (1) with the allowance, the better of STASH and STASH-2 comes within 4 of MOND on the late-type marginal sum;
+ (2) with the allowance, STASH comes within 4 of standard halos on the early-type marginal sum;
+ (3) MOND's early-type marginal sum stays at least 20 above STASH's.
+All marks are reported, met or not.

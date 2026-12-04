@@ -1,0 +1,135 @@
+{
+ "STASH": {
+  "blue": {
+   "f0": 30.97,
+   "best": 30.97,
+   "marginal": 33.82
+  },
+  "disc": {
+   "f0": 16.72,
+   "best": 16.72,
+   "marginal": 19.81
+  },
+  "red": {
+   "f0": 5.89,
+   "best": 1.25,
+   "marginal": 3.49
+  },
+  "bulge": {
+   "f0": 11.56,
+   "best": 6.8,
+   "marginal": 9.14
+  },
+  "late": {
+   "f0": 47.69,
+   "best": 47.69,
+   "marginal": 53.63
+  },
+  "early": {
+   "f0": 17.45,
+   "best": 8.05,
+   "marginal": 12.63
+  }
+ },
+ "STASH-2": {
+  "blue": {
+   "f0": 24.36,
+   "best": 20.25,
+   "marginal": 23.23
+  },
+  "disc": {
+   "f0": 11.45,
+   "best": 9.21,
+   "marginal": 11.31
+  },
+  "red": {
+   "f0": 5.89,
+   "best": 1.25,
+   "marginal": 3.49
+  },
+  "bulge": {
+   "f0": 11.56,
+   "best": 6.8,
+   "marginal": 9.14
+  },
+  "late": {
+   "f0": 35.81,
+   "best": 29.46,
+   "marginal": 34.54
+  },
+  "early": {
+   "f0": 17.45,
+   "best": 8.05,
+   "marginal": 12.63
+  }
+ },
+ "MOND": {
+  "blue": {
+   "f0": 16.79,
+   "best": 16.79,
+   "marginal": 20.22
+  },
+  "disc": {
+   "f0": 6.77,
+   "best": 6.77,
+   "marginal": 10.2
+  },
+  "red": {
+   "f0": 46.18,
+   "best": 0.86,
+   "marginal": 5.44
+  },
+  "bulge": {
+   "f0": 45.91,
+   "best": 5.31,
+   "marginal": 9.68
+  },
+  "late": {
+   "f0": 23.56,
+   "best": 23.56,
+   "marginal": 30.42
+  },
+  "early": {
+   "f0": 92.09,
+   "best": 6.17,
+   "marginal": 15.12
+  }
+ },
+ "standard": {
+  "blue": {
+   "f0": 71.52,
+   "best": 71.52,
+   "marginal": 75.59
+  },
+  "disc": {
+   "f0": 54.48,
+   "best": 54.48,
+   "marginal": 58.58
+  },
+  "red": {
+   "f0": 4.31,
+   "best": 4.17,
+   "marginal": 6.29
+  },
+  "bulge": {
+   "f0": 11.0,
+   "best": 10.79,
+   "marginal": 12.87
+  },
+  "late": {
+   "f0": 126.0,
+   "best": 126.0,
+   "marginal": 134.17
+  },
+  "early": {
+   "f0": 15.31,
+   "best": 14.96,
+   "marginal": 19.16
+  }
+ },
+ "marks": {
+  "1_best_of_STASHs_within_4_of_MOND_late": false,
+  "2_STASH_within_4_of_standard_early": true,
+  "3_MOND_early_at_least_20_above_STASH": false
+ }
+}
