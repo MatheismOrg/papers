@@ -1,0 +1,11 @@
+PROTOCOL T143 (SA73, 4 December 2026, written at 08:10 PST before any number). Follow-up, not in the paper.
+Question: the excess of STASH's disk halos over lensing sits in the stellar term fitted to rotation curves (T142).
+If disk halos are more concentrated than the standard concentration-mass relation (the halo pulled in by the disk,
+T130/T131), rotation curves would ask for less total mass. Does a constant concentration factor f_c fitted with the
+rule reconcile rotation curves and lensing?
+Method: the rule's plain fit (harness ORIG: M_ref = M_p/f_b + 10^A (M*/1e10)^B (R_e/3)^C, NFW, Dutton-Maccio c times
+f_c) on all 149 disks' benchmark points, A, B, C refitted for f_c = 1, 1.25, 1.5, 2, 2.5, 3, 4; for each, the disk
+loss (rms dex) and the T142 prediction for Reyes et al. (2012) three bins (xGASS gas, mass of the plain rule).
+Marks: is there an f_c whose disk rms is within 1 percent of f_c = 1 and whose Reyes chi2 is at most 7.81 (both).
+Limits stated now: Reyes et al. inferred M200 assuming standard concentrations; a more concentrated true halo changes
+their inferred mass too (not modelled here); this is a screening test, not a fit to lensing.

@@ -1,0 +1,9 @@
+PROTOCOL T142 (SA73, 4 December 2026, written at 08:10 PST before any number). Follow-up, not in the paper.
+Question: STASH's disk halos are about 0.25 dex too heavy against stacked lensing of SDSS disks (T126). T126 took each
+bin's gas from the SPARC disks (HI-selected, gas-rich). How much does the gas choice move the prediction?
+Method: T126's script, frozen STASH, with gas mass = 1.33 x M_HI from xGASS (Catinella et al. 2018, Table 1, log of
+the average M_HI/M*, read at the source today: 9.14 -0.242, 9.44 -0.459, 9.74 -0.748, 10.07 -0.869, 10.34 -1.175,
+10.65 -1.231, 10.95 -1.475, 11.20 -1.589; linear interpolation in log M*). xGASS includes quiescent galaxies, so this
+is a lower bound on disk gas; SPARC is the upper. Report the three bins' deviations and chi2; marks as T126:
+(1) chi2 at most 7.81; (2) top bin within 1 sigma; (3) within 1.0 of standard halos (10.9).
+Reported: the share of the predicted halo mass carried by each term (M_p/f_b, stellar term, abundance term) per bin.

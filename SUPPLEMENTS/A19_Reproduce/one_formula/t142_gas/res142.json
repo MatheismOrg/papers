@@ -1,0 +1,77 @@
+{
+ "size_fit": [
+  0.2245,
+  -1.6721
+ ],
+ "gas_fit": [
+  -0.2027,
+  2.2607
+ ],
+ "bins": [
+  {
+   "logMstar": 9.829,
+   "obs_logM200": 11.42,
+   "err": 0.13,
+   "formula": 11.634,
+   "formula_no_core": 11.626,
+   "standard": 11.437,
+   "dev_formula": 0.213,
+   "dev_standard": 0.017,
+   "Re_kpc": 3.42,
+   "Mp_over_Ms": 1.22,
+   "w": 0.052
+  },
+  {
+   "logMstar": 10.465,
+   "obs_logM200": 11.806,
+   "err": 0.09,
+   "formula": 12.069,
+   "formula_no_core": 12.069,
+   "standard": 11.994,
+   "dev_formula": 0.263,
+   "dev_standard": 0.187,
+   "Re_kpc": 4.76,
+   "Mp_over_Ms": 1.084,
+   "w": -0.0
+  },
+  {
+   "logMstar": 10.851,
+   "obs_logM200": 12.252,
+   "err": 0.13,
+   "formula": 12.347,
+   "formula_no_core": 12.347,
+   "standard": 12.586,
+   "dev_formula": 0.095,
+   "dev_standard": 0.333,
+   "Re_kpc": 5.81,
+   "Mp_over_Ms": 1.054,
+   "w": -0.0
+  }
+ ],
+ "terms": [
+  {
+   "logMstar": 9.829,
+   "gas_term": 0.126,
+   "stellar_term": 0.874
+  },
+  {
+   "logMstar": 10.465,
+   "gas_term": 0.175,
+   "stellar_term": 0.825
+  },
+  {
+   "logMstar": 10.851,
+   "gas_term": 0.218,
+   "stellar_term": 0.781
+  }
+ ],
+ "chi2": {
+  "formula": 11.75,
+  "standard": 10.93
+ },
+ "marks": {
+  "1_chi2_le_7.81": false,
+  "2_top_bin_within_1sigma": true,
+  "3_within_1_of_standard": true
+ }
+}
