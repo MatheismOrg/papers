@@ -41,3 +41,8 @@ Reading:
 2. On one scale STASH moves ahead of MOND (by 4 to 8 in the marginal), where T164 found a tie on published masses.
 3. Caveat: Brouwer et al. normalized the KiDS masses to GAMA's overall mean, not by color; a direct KiDS-bright to SDSS
    match by color would settle the early-type offset (queued). The h convention is unchanged from the paper's harness.
+
+Addendum (15:10 PST): T170 matched the KiDS lens masses themselves (built as Brouwer et al. built them) to SDSS. GAMA was a
+poor stand-in for KiDS's red galaxies above 10^11 suns (KiDS lighter than GAMA there by 0.07 to 0.11 dex). With the
+direct KiDS offsets, standard halos score 86 to 88 at f = 0 (not 78 to 79) and 76 to 78 in the marginal (not 63 to 66);
+STASH 67 / 49 to 50. The numbers above are superseded by T170.

@@ -1,0 +1,149 @@
+{
+ "conversion_points": {
+  "red": [
+   [
+    10.392,
+    0.166
+   ],
+   [
+    10.797,
+    0.088
+   ],
+   [
+    11.14,
+    -0.003
+   ],
+   [
+    11.409,
+    -0.075
+   ],
+   [
+    11.678,
+    -0.062
+   ]
+  ],
+  "blue": [
+   [
+    9.797,
+    0.013
+   ],
+   [
+    10.305,
+    0.004
+   ],
+   [
+    10.724,
+    0.017
+   ],
+   [
+    11.085,
+    -0.019
+   ],
+   [
+    11.377,
+    -0.061
+   ]
+  ]
+ },
+ "published": {
+  "STASH": {
+   "chi2_f0": 63.04,
+   "best": 49.83,
+   "marginal": 54.59,
+   "marginal_minus_STASH": 0.0
+  },
+  "STASH-2": {
+   "chi2_f0": 75.1,
+   "best": 45.49,
+   "marginal": 50.3,
+   "marginal_minus_STASH": -4.29
+  },
+  "MOND": {
+   "chi2_f0": 88.99,
+   "best": 48.15,
+   "marginal": 54.64,
+   "marginal_minus_STASH": 0.05
+  },
+  "standard": {
+   "chi2_f0": 103.55,
+   "best": 101.8,
+   "marginal": 104.85,
+   "marginal_minus_STASH": 50.26
+  }
+ },
+ "mean_shift_and_early_share": [
+  [
+   -0.03705774291992387,
+   0.17816264936441656
+  ],
+  [
+   -0.07131179029648796,
+   0.42188893406012595
+  ],
+  [
+   -0.07081303788871023,
+   0.5633057787256723
+  ],
+  [
+   -0.04200180076424263,
+   0.6158962887111177
+  ]
+ ],
+ "primary_halos_converted": {
+  "STASH": {
+   "chi2_f0": 67.34,
+   "best": 45.69,
+   "marginal": 50.19,
+   "marginal_minus_STASH": 0.0
+  },
+  "STASH-2": {
+   "chi2_f0": 84.98,
+   "best": 41.34,
+   "marginal": 47.23,
+   "marginal_minus_STASH": -2.96
+  },
+  "MOND": {
+   "chi2_f0": 88.99,
+   "best": 48.15,
+   "marginal": 54.64,
+   "marginal_minus_STASH": 4.45
+  },
+  "standard": {
+   "chi2_f0": 87.48,
+   "best": 73.72,
+   "marginal": 77.93,
+   "marginal_minus_STASH": 27.74
+  }
+ },
+ "secondary_all_converted": {
+  "STASH": {
+   "chi2_f0": 66.84,
+   "best": 44.16,
+   "marginal": 48.59,
+   "marginal_minus_STASH": 0.0
+  },
+  "STASH-2": {
+   "chi2_f0": 85.31,
+   "best": 40.19,
+   "marginal": 45.99,
+   "marginal_minus_STASH": -2.6
+  },
+  "MOND": {
+   "chi2_f0": 105.84,
+   "best": 48.23,
+   "marginal": 55.32,
+   "marginal_minus_STASH": 6.73
+  },
+  "standard": {
+   "chi2_f0": 86.09,
+   "best": 71.59,
+   "marginal": 75.68,
+   "marginal_minus_STASH": 27.09
+  }
+ },
+ "marks": {
+  "1_kids_red_matches_gama_red_within_0.05": false,
+  "2_STASH_below_MOND_and_standard_primary": true,
+  "3_standard_f0_within_10_of_79.3": true
+ }
+}

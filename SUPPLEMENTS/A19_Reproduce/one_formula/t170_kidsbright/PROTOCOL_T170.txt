@@ -1,0 +1,25 @@
+PROTOCOL T170 (session SA73, 4 December 2026, written at 15:07 PST, before any KiDS galaxy was matched and before any score).
+A follow-up to the published paper, not part of it.
+
+Question: T169 used GAMA as a stand-in for the KiDS lens masses. Here the KiDS-bright masses themselves, built as
+Brouwer et al. (2021) built them, are matched to SDSS by color, and the four KiDS stacks are rescored.
+
+Data: KiDS DR4 bright galaxy catalog and its LePhare catalog (Bilicki et al. 2021; KiDS DR4 site), joined by ID;
+MAG_GAAP_r from the KiDS DR4.0 catalog at the ESO catalog service (safcat.KiDS_DR4_0_ugriZYJHKs_cat_fits_V3), by ID.
+KiDS total mass as in Brouwer et al. (2021): M_K = MASS_BEST + (MAG_GAAP_r - MAG_AUTO_calib)/2.5 + 0.056 (their
+normalization to the GAMA mean). Galaxies with MASK = 0 and MASS_BEST above 0. SDSS DR17 MPA-JHU masses as in T169 (the
+same three GAMA fields, same files), and GAMA StellarMassesv19 colors (rest-frame u - r of 2.2 or more = red), all as T169.
+Match KiDS to SDSS within 1 arcsec (no redshift cut: Brouwer's masses use the ANNz2 photometric redshift), and to GAMA
+within 1 arcsec for the color. Offset Delta = M_K - M_VAGC, median and bootstrap 68 percent interval in bins of the mean
+mass as T169; also M_K - M_GAMA as a check of the stand-in.
+
+Rescore of the four KiDS stacks as T169, with the KiDS offsets: primary, halo inputs converted (stellar mass, gas, size for
+STASH, STASH-2 and standard halos) with the stars' own signal and MOND on the published masses (T169's look, made primary
+here because only the halo relations were set on the VAGC scale); secondary, everything converted (T169's plan). Chi2 at
+f = 0 and T164's marginal.
+
+Marks, set now:
+ (1) the KiDS red offset agrees with T169's GAMA red offset within 0.05 dex in every bin with at least 50 red matches;
+ (2) in the primary rescore, STASH's marginal stays below MOND's and standard halos';
+ (3) in the primary rescore, standard halos' chi2 at f = 0 lies within 10 of T169's look (79.3).
+All marks are reported, met or not.
