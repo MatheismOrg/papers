@@ -1,0 +1,7 @@
+PROTOCOL T141 (SA73, 4 December 2026, written at 07:46 PST before any number). Follow-up, not in the paper.
+Question: STASH's disk halos are about 0.25 dex too heavy against stacked lensing of SDSS disks (T126). Does the
+size-as-packing variant V1 of T136 (all-disk fit: A 11.6903, B 0.6642, C 0, k_s 0.3146, t 0.1257, kappa 0.5096,
+log M_t 11.246), fixed before this plan, bring them down?
+Method: T126's script and inputs unchanged (Reyes et al. 2012, three bins; mean-size disk on the SPARC size line, so the
+packing factor is 1), only the coefficients replaced. Marks as T126: (1) chi2 at most 7.81; (2) top bin within 1 sigma;
+(3) chi2 within 1.0 of standard halos (10.9). Reported: per-bin deviations against T126's +0.25, +0.28, +0.10.
