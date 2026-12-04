@@ -34,3 +34,8 @@ Reading:
    contamination allowance STASH, STASH-2 and MOND all fit KiDS acceptably (p 0.14 to 0.25); standard halos do not.
 3. The STASH versus MOND order on KiDS flips with such data choices (-2.0 to +0.8), as with the host prior in T164: these
    stacks separate both from standard halos (by 45 to 54) but not from each other.
+
+Addendum (14:47 PST): already in the paper. Table 9's last row (the stricter mask without this negative point, 24 points:
+chi2 21.3; MOND 4 percent, standard halos under 0.01 percent) and Sections 6.3 and 6.6 set this point aside and name it.
+What T166 adds is only the four-way comparison under T164's shared contamination allowance, and the point's radius.
+No new revision sentence is needed for the point itself.
