@@ -1,0 +1,9 @@
+PROTOCOL T156 (SA73, 4 December 2026, written at 12:22 PST before any score). Follow-up, not in the paper.
+Question: can a gas step for single clusters, calibrated only on CLASH (independent of XXL), predict XXL cluster masses?
+Calibration (CLASH, Tian et al. 2020 baryon profiles in the A19 data package; Umetsu et al. 2016 lensing M200c): the
+baryonic mass inside a fixed 500 kpc, M_b500 = g_bar r^2 / G interpolated in log between the bracketing radii (only the
+CLASH clusters whose profiles reach 500 kpc). Rule G1: log M200 = log M_b500 + a (slope 1; a = mean offset on CLASH).
+Rule G2: log M200 = a + b log M_b500 (least squares on CLASH). Test (XXL, the 31 clusters with M200MT of T96, unchanged
+rows): M_b500 = M_gas(500 kpc) + M*_BCG; scores against log M200MT as T96. Marks for G1 (fixed now): (1) |mean| at most
+0.10; (2) rms at most 0.25 (STASH 0.325, constant 0.263); (3) Spearman with M200MT at least 0.4. G2 reported. Note: the
+XXL gas-only rank correlation (0.60) was seen in T96, so only the CLASH calibration is new.
