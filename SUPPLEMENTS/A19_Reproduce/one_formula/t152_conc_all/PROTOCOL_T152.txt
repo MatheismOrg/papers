@@ -1,0 +1,6 @@
+PROTOCOL T152 (SA73, 4 December 2026, written at 11:18 PST before any number). Diagnostic, not in the paper.
+Does one concentration factor F for every halo in the four KiDS-1000 stellar-mass stacks (frozen STASH masses, all
+149 disks' coefficients) fix the inner and outer signal at once (T150, T151)? F = 1.0 to 2.0 by 0.1, and 2.5, 3.0:
+total chi2 and model/data inside and outside per stack. Also the same with the T149 variant's masses (gas-rich x
+10^-0.1495) under the same F for all. Reported only. If an F near the T149 line value (1.15) or modestly above fixes
+the shape, the packing picture covers both rotation curves and lensing profiles.
