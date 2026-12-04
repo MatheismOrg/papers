@@ -1,0 +1,10 @@
+PROTOCOL T147 (SA73, 4 December 2026, written at 09:12 PST before any score). Follow-up, not in the paper.
+POST HOC: designed after T144 and T146 showed that disk halos (with cold gas) are 0.15 to 0.28 dex lighter than STASH
+in lensing while gas-free early types are 0.05 heavier.
+Variant G: as T144's F (halo concentration times f_c = 1.25, A, B, C, t, kappa, log M_t refitted, same scheme), but the
+factor applies only to galaxies holding cold gas: f_c^(g (1 - q)), g = 1 - (M*/M_p)^50 (about 1 with gas, 0 without;
+the switch's own gas gate). Gas-free early types and dwarf spheroidals keep STASH's halo shape (their A, B, C are the
+refitted ones). f_c fixed at T143's 1.25.
+Marks (G against STASH): (1) disks at most 2 percent worse; (2) dwarfs at most 0.010 worse; (3) early types, MaNGA,
+CLASH each at most 0.005 worse; (4) KiDS lensing chi2 at most 1.0 worse; (5) Mandelbaum 2016 blue centrals chi2 lower;
+(6) KiDS early-late split closer to the measured 0.16 to 0.21 than STASH's 0.051.
