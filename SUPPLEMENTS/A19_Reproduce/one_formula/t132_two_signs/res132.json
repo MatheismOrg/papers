@@ -1,0 +1,283 @@
+{
+ "protocol_sha256": "6c37c94b302339fa9065ad389e9414088fa22fb702c3a9bb022e4965fa18ddbc",
+ "code_check_dsig_ratio_analytic_to_numeric": [
+  1.0,
+  1.0,
+  1.0,
+  1.0
+ ],
+ "size_line_log_Re_on_log_Mstar": [
+  -1.6347,
+  0.2187
+ ],
+ "primary_blue": {
+  "bins": [
+   9.308,
+   9.73,
+   10.23,
+   10.634
+  ],
+  "measured": [
+   0.13,
+   0.32,
+   0.53,
+   0.22
+  ],
+  "measured_err": [
+   0.3,
+   0.35,
+   0.4,
+   0.42
+  ],
+  "model_eta": [
+   0.025,
+   0.035,
+   0.128,
+   0.328
+  ],
+  "model_se_from_tenths": [
+   0.001,
+   0.001,
+   0.001,
+   0.002
+  ],
+  "detail": [
+   {
+    "eta": 0.025,
+    "dr_med": [
+     -0.285,
+     0.023,
+     0.286
+    ],
+    "dlogM": [
+     -0.007,
+     0.0,
+     0.007
+    ],
+    "logM_all": 11.131,
+    "slope_M_on_Mstar": 0.464,
+    "n": 83063,
+    "size_scatter": 0.31
+   },
+   {
+    "eta": 0.035,
+    "dr_med": [
+     -0.338,
+     -0.022,
+     0.253
+    ],
+    "dlogM": [
+     -0.01,
+     -0.0,
+     0.011
+    ],
+    "logM_all": 11.345,
+    "slope_M_on_Mstar": 0.551,
+    "n": 96488,
+    "size_scatter": 0.319
+   },
+   {
+    "eta": 0.128,
+    "dr_med": [
+     -0.359,
+     -0.03,
+     0.259
+    ],
+    "dlogM": [
+     -0.039,
+     -0.004,
+     0.04
+    ],
+    "logM_all": 11.696,
+    "slope_M_on_Mstar": 0.917,
+    "n": 161172,
+    "size_scatter": 0.333
+   },
+   {
+    "eta": 0.328,
+    "dr_med": [
+     -0.274,
+     0.071,
+     0.373
+    ],
+    "dlogM": [
+     -0.107,
+     -0.021,
+     0.106
+    ],
+    "logM_all": 12.159,
+    "slope_M_on_Mstar": 1.496,
+    "n": 327160,
+    "size_scatter": 0.347
+   }
+  ],
+  "chi2_vs_model": 1.86,
+  "model_weighted_mean": 0.103,
+  "measured_weighted_mean": 0.276
+ },
+ "marks": {
+  "1_eta_positive_all_four": true,
+  "2_chi2_le_7.78": true,
+  "3_weighted_mean_within_0.18_of_0.28": true
+ },
+ "published_numbers_alone": {
+  "chi2_vs_eta_-0.6": 24.62,
+  "chi2_vs_eta_-0.712": 31.14,
+  "chi2_vs_eta_0.0": 3.05
+ },
+ "variants_blue": {
+  "true_M200_ensemble_mean": {
+   "eta": [
+    0.036,
+    0.051,
+    0.158,
+    0.384
+   ],
+   "chi2": 1.71,
+   "weighted_mean": 0.128
+  },
+  "true_M200_median": {
+   "eta": [
+    0.034,
+    0.047,
+    0.12,
+    0.324
+   ],
+   "chi2": 1.82,
+   "weighted_mean": 0.107
+  },
+  "galaxy_by_galaxy_regression": {
+   "eta": [
+    0.029,
+    0.04,
+    0.109,
+    0.274
+   ],
+   "chi2": 1.88,
+   "weighted_mean": 0.092
+  },
+  "fit_range_30_100_kpc": {
+   "eta": [
+    0.015,
+    0.024,
+    0.113,
+    0.308
+   ],
+   "chi2": 1.99,
+   "weighted_mean": 0.09
+  },
+  "fit_range_80_300_kpc": {
+   "eta": [
+    0.035,
+    0.047,
+    0.141,
+    0.343
+   ],
+   "chi2": 1.74,
+   "weighted_mean": 0.115
+  },
+  "unweighted_T130_sample": {
+   "eta": [
+    0.025,
+    0.042,
+    0.18,
+    0.298
+   ],
+   "chi2": 1.55,
+   "weighted_mean": 0.11
+  },
+  "scatter_0.18": {
+   "eta": [
+    0.041,
+    0.059,
+    0.187,
+    0.413
+   ],
+   "chi2": 1.59,
+   "weighted_mean": 0.143
+  }
+ },
+ "red_reference_only": {
+  "bins": [
+   10.316,
+   10.78,
+   11.089,
+   11.31
+  ],
+  "measured": [
+   0.65,
+   -0.02,
+   0.59,
+   1.29
+  ],
+  "measured_err": [
+   0.52,
+   0.25,
+   0.29,
+   0.3
+  ],
+  "model_eta": [
+   0.165,
+   0.402,
+   0.505,
+   0.506
+  ],
+  "chi2": 10.63
+ },
+ "rotation_side_nu_0.20": {
+  "1Rd": {
+   "nu": 0.2,
+   "n": 6288,
+   "dropped": 0,
+   "A": 12.508,
+   "B": 1.084,
+   "C": -0.988,
+   "rms": 0.585
+  },
+  "2.2Rd": {
+   "nu": 0.2,
+   "n": 6288,
+   "dropped": 0,
+   "A": 12.337,
+   "B": 1.052,
+   "C": -0.88,
+   "rms": 0.486
+  },
+  "4Rd": {
+   "nu": 0.2,
+   "n": 6288,
+   "dropped": 0,
+   "A": 12.169,
+   "B": 0.992,
+   "C": -0.691,
+   "rms": 0.408
+  },
+  "6Rd": {
+   "nu": 0.2,
+   "n": 6288,
+   "dropped": 0,
+   "A": 12.051,
+   "B": 0.934,
+   "C": -0.506,
+   "rms": 0.359
+  },
+  "10Rd": {
+   "nu": 0.2,
+   "n": 6288,
+   "dropped": 0,
+   "A": 11.923,
+   "B": 0.854,
+   "C": -0.25,
+   "rms": 0.304
+  },
+  "15Rd": {
+   "nu": 0.2,
+   "n": 6288,
+   "dropped": 0,
+   "A": 11.85,
+   "B": 0.8,
+   "C": -0.077,
+   "rms": 0.268
+  }
+ }
+}

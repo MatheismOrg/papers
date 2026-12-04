@@ -1,0 +1,42 @@
+PROTOCOL T133 (session SA73, 3 December 2026, about 21:00 PST, written before any fit of the size exponent by radius
+is computed on the SPARC disks). Follow-up, not in the paper (the paper is with the editors and is not changed).
+
+Why: T132 (hash 6c37c94b3023...) gave the forecast of the disk-formation model with its one halo-response number frozen
+(nu = 0.20): the size exponent C of the equivalent standard halo fades outward,
+  r = 1, 2.2, 4, 6, 10, 15 R_d:  C = -0.988, -0.880, -0.691, -0.506, -0.250, -0.077,
+and is positive for whole halos (+0.03 to +0.33), as lensing finds (Charlton et al. 2017). If the formula's size term is
+a trait of the whole halo, the exponent is the same at every radius. If size tells how tightly the dark matter is
+packed near the disk, the exponent fades outward on the very curves the formula was fitted to.
+
+Data: the benchmark's 149 SPARC disks (2,700 points), loaded as in harness.py (disks()). No other data.
+Zones by x = r / R_d with R_d = R_e / 1.678 (the model's convention): inner x < 3, middle 3 <= x < 6, outer x >= 6.
+The edges were fixed from the radii alone (1,193, 734 and 773 points; no residual or fit was looked at).
+Common sample (primary): the 84 galaxies with points in all three zones, so that the same galaxies are weighed in
+three places. Medians of the galaxies' median x: 1.79, 4.49, 8.27.
+
+Fit: the paper's stellar rule of Section 3.1 (harness model ORIG): M_ref = M_p/f_b + 10^A (M*/1e10)^B (R_e/3 kpc)^C,
+NFW halo, Dutton and Maccio concentration, baryons added; least squares on log10(g_obs/g_pred), each galaxy weighted
+equally within the zone (the paper's disk loss). A, B and C all free, fitted separately to each zone's points. Three
+starts (the frozen values; C = 0; C = -1.5), lowest loss kept; bounds as in harness.py.
+Uncertainty: 400 bootstrap resamples of the 84 galaxies (seed 20261203); each resample refits all three zones (paired).
+
+Forecast (T132's table, straight-line interpolation at the zone medians): C_inner = -0.92, C_middle = -0.65,
+C_outer = -0.36; outer minus inner = +0.56; middle minus inner = +0.27. No-fade alternative: all differences zero.
+
+Marks, fixed now:
+ (1) C_outer - C_inner is positive (the size term fades outward).
+ (2) the bootstrap 95 percent range of C_outer - C_inner excludes zero.
+ (3) C_outer - C_inner lies within two bootstrap standard deviations of the forecast +0.56.
+ (4) the order C_inner < C_middle < C_outer holds.
+
+Reported, not marks: A, B, C per zone with bootstrap errors; the fit on all points of the common sample and of all
+149 (the latter must return the paper's 11.748, 0.818, -0.712); the loss in each zone with C held at the all-points
+value against C free; variants: every galaxy that has points in a zone (143, 134, 89 galaxies); zone edges 2.5 and 5,
+and 4 and 8; the common-sample galaxies without a bulge (58); and a second method, galaxy by galaxy: each galaxy's own
+equivalent halo mass in the inner and in the outer zone (one number fitted per galaxy per zone, the same loss,
+bounds 10^8 to 10^15 suns, galaxies at a bound counted and dropped), then the straight-line fit of
+log(M_outer / M_inner) on log M* and log R_e; its size slope is the fade measured on paired galaxies
+(forecast +0.56; no fade 0).
+Limits stated in advance: inside 3 R_d the stars carry much of the pull in bright compact disks, so the inner zone
+leans on the adopted mass-to-light ratios (0.5 for disks, 0.7 for bulges); the outer zone needs extended gas curves,
+which selects larger and gas-richer disks (hence the common sample). All results reported, met or not.

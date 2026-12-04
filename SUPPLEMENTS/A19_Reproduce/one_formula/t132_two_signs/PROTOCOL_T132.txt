@@ -1,0 +1,62 @@
+PROTOCOL T132 (session SA73, 3 December 2026, about 20:55 PST, written before any model value of the whole-halo size
+trend is computed). Follow-up, not in the paper (the paper is with the editors at Physical Review D and is not changed).
+
+Why: the formula's stellar term gives a compact disk a heavier reference halo (M_ref ~ R_e^C, C = -0.712, fitted on
+rotation curves, which reach a few tens of kpc). Lensing, which weighs whole halos at tens to hundreds of kpc, finds the
+opposite sign at fixed stellar mass and color (Charlton et al. 2017, MNRAS 472, 2367, Table 2, read at the source today):
+M_h ~ r_eff^eta with, for blue galaxies and the three redshift bins combined,
+  log M* = 9.308: eta = 0.13 +/- 0.30;  9.730: 0.32 +/- 0.35;  10.230: 0.53 +/- 0.40;  10.634: 0.22 +/- 0.42;
+blue average 0.28 +/- 0.18 (all bins 0.42 +/- 0.12, red 0.53 +/- 0.15). The paper already states this conflict
+(Section 3.8, Note S5). SO78's note of 3 December (INBOX) asks whether the sign reversal has a measured cause.
+
+Question: in the disk-formation model of T130 and T131, with its one halo-response number already frozen at nu = 0.20
+(T131, set from C alone), does the whole-halo trend with size come out positive and of the measured strength, with no
+number added or changed? If yes, the two signs are two views of one picture: size traces how the dark matter is packed
+near the disk, not how much of it there is in total.
+
+Model: T130's (t130_derive/mmw130.py), every input unchanged: NFW halos (200 times critical, z = 0, h = 0.671,
+Omega_m = 0.3175); concentration from Dutton and Maccio (2014) with 0.11 dex scatter; spin lognormal, median 0.035,
+sigma_ln 0.5; M* from Moster et al. (2013) at z = 0 with 0.15 dex scatter; M_p/M* from the SPARC power law of T126;
+m_d = min(M_p/M_h, 0.15); R_d from Mo, Mao and White's formulas; R_e = 1.678 R_d. The halo response (nu) moves dark
+matter only inside the galaxy's own region and leaves the lensing signal at 40 kpc and beyond unchanged to the accuracy
+needed here, so the lensing side uses each halo's own NFW profile (its own mass and concentration).
+
+Sample: log M_h uniform from 10.0 to 14.5 (wider than T130's 10.3 to 12.8, so that the spread of halo mass at fixed
+stellar mass is not cut), 2,000,000 draws, seed 20261203. Each draw is weighted by the halo mass function dn/dlnM
+(Tinker et al. 2008, 200c, z = 0, colossus, the paper's cosmology as in harness_T37.py), so that the mix of halos at a
+given stellar mass is the cosmic one.
+
+Statistic (follows Charlton et al., Sections 3.4, 3.5 and 5): for each of the four blue bins, model galaxies with
+log M* within 0.20 dex of the bin's mean. Size offset dr = log R_e minus the weighted straight-line fit of log R_e on
+log M* over 8.8 to 11.1. Three size classes split at the weighted terciles of dr inside the bin. For each class the
+weighted mean excess surface density DeltaSigma(R) of the halos is stacked at 10 radii spaced evenly in log from 40 to
+200 kpc (analytic NFW, each halo's own mass and concentration), and one NFW with the Dutton and Maccio concentration
+(fixed by mass, as Charlton et al. fix theirs) is fitted to the stack by least squares with weights R^2 (shape noise in
+log-spaced rings): this gives the class's lensing mass. The same fit to the whole bin gives the expected mass; the
+small difference in mean log M* between a class and the bin is removed with the local slope of lensing mass on stellar
+mass (from the bin's lower and upper halves in M*). eta = least-squares slope of log(class mass / expected mass) on the
+class's weighted median dr, over the three classes (their equation 12).
+
+Marks, fixed now:
+ (1) eta positive in all four blue bins.
+ (2) chi-square of the four measured blue values about the model's four values, nothing adjusted, at most 7.78
+     (p = 0.10 for four degrees of freedom).
+ (3) the model's mean eta, weighted as the data (1/sigma^2), within 0.18 (the data's one sigma) of the measured 0.28.
+
+Reported, not marks:
+ - chi-square of the same four measurements about eta = -0.6 (the formula's size term read as a whole-halo trend, the
+   paper's value) and -0.712, and about eta = 0. From the published numbers alone these are 24.6, 31.1 and 3.1 (computed
+   from the published numbers before the run; the script recomputes them).
+ - variants of the lensing side: the halos' true M_200 with ensemble means in the three classes (Charlton et al.'s own
+   treatment of simulations); the slope of log M_200 on dr and log M* galaxy by galaxy; fit ranges 30 to 100 kpc and
+   80 to 300 kpc; T130's unweighted sample (uniform 10.3 to 12.8); scatter of M* at fixed halo mass 0.18 dex (the value
+   the formula's high-mass term uses) in place of 0.15.
+ - the model's standard error on each eta from 10 independent tenths of the draws.
+ - the four red bins for reference only (the model describes disks).
+ - the rotation-curve side on T131's draws (8,000 before the stellar-mass cut, seed 20261202) at the fixed nu = 0.20:
+   the size exponent C of the equivalent standard halo at r_fit = 1, 2.2, 4, 6, 10 and 15 R_d (4 R_d gave -0.712 by
+   construction in T131). This is the model's forecast for a later test on the SPARC curves themselves (inner against
+   outer points), written down here before any SPARC number of that test is computed.
+Limits stated in advance: the model is for central disks at z = 0; the measured samples are blue galaxies at z = 0.2 to
+0.8 with satellites kept (Charlton et al. find satellites strengthen eta in simulations); the measured errors are large,
+so a pass shows consistency, not proof. All results reported, met or not.
