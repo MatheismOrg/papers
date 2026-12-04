@@ -1,0 +1,25 @@
+PROTOCOL T173 (session SA73, 4 December 2026, written at 15:22 PST, before any SPARC galaxy was matched and before any score).
+A follow-up to the published paper, not part of it.
+
+Question: STASH's stellar rule (A, B, C) was fitted on SPARC disks with M* = 0.5 L[3.6]. The lensing disks it is
+carried to (KiDS late types; SDSS blue centrals of Mandelbaum et al. 2016; Reyes et al. 2012) carry optical masses on
+the NYU-VAGC scale or close to it (T170: KiDS blue agrees with VAGC). If the two scales differ for the same disks, part
+of the disk-halo gap (T146: lensing disk halos 0.15 to 0.28 dex below STASH) is a scale artifact, which STASH-2 was
+built to absorb.
+
+Data: SPARC table 1 from VizieR (J/AJ/152/157; positions _RA, _DE; distances; L[3.6]); the 149 benchmark disks use
+M* = 0.5 L[3.6]. NASA-Sloan Atlas at SDSS DR17 (table nsatlas: ra, dec, z, zdist, elpetro_mass, sersic_mass; masses in
+h^-2 suns at the distance zdist c / 100 h^-1 Mpc). Match: nearest NSA object within 30 arcsec. NSA masses rescaled to the
+SPARC distance: M = M_NSA (D_SPARC 100 / (zdist c))^2. Offset Delta = log(0.5 L[3.6]) - log M_NSA,elpetro (taken as the
+VAGC scale: same kcorrect method, elliptical Petrosian fluxes); median, bootstrap 68 percent interval, all matches and
+the 149 benchmark disks, and against log M*; the same with sersic_mass as a check.
+
+Rescore, if |median Delta| is at least 0.05: STASH and STASH-2 on (a) the KiDS stacks with late-type rows' masses moved
+to the SPARC scale for the halo (early-type rows on the VAGC scale as in T170; baryons published); (b) the Mandelbaum
+blue centrals with masses moved to the SPARC scale. Report chi2 against the T170 primary and T146-style deviations.
+
+Marks, set now:
+ (1) |median Delta| on the benchmark disks is at most 0.10 dex (the scales agree);
+ (2) if the rescore runs, STASH's KiDS chi2 at f = 0 falls below T170's 67.3;
+ (3) if the rescore runs, STASH's mean deviation on the Mandelbaum blue centrals moves toward zero by at least 0.05 dex.
+All marks are reported, met or not.

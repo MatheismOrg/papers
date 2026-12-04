@@ -1,0 +1,80 @@
+{
+ "sparc_minus_nsa_median": 0.177,
+ "kids_T170_primary": {
+  "STASH": {
+   "chi2_f0": 67.34,
+   "best": 45.69,
+   "marginal": 50.19,
+   "marginal_minus_STASH": 0.0
+  },
+  "STASH-2": {
+   "chi2_f0": 84.98,
+   "best": 41.34,
+   "marginal": 47.23,
+   "marginal_minus_STASH": -2.96
+  }
+ },
+ "kids_late_on_sparc_scale": {
+  "STASH": {
+   "chi2_f0": 62.74,
+   "best": 55.65,
+   "marginal": 59.77,
+   "marginal_minus_STASH": 0.0
+  },
+  "STASH-2": {
+   "chi2_f0": 72.73,
+   "best": 49.68,
+   "marginal": 54.24,
+   "marginal_minus_STASH": -5.53
+  }
+ },
+ "mandelbaum_blue_STASH": {
+  "vagc": [
+   0.052,
+   0.344,
+   0.131,
+   -0.149,
+   -0.093,
+   -0.012,
+   0.293
+  ],
+  "sparc": [
+   0.175,
+   0.472,
+   0.261,
+   -0.012,
+   0.078,
+   0.242,
+   0.623
+  ],
+  "mean_vagc_3to10e10": 0.237,
+  "mean_sparc_3to10e10": 0.366
+ },
+ "mandelbaum_blue_STASH-2": {
+  "vagc": [
+   -0.105,
+   0.187,
+   -0.026,
+   -0.306,
+   -0.249,
+   -0.165,
+   0.145
+  ],
+  "sparc": [
+   0.018,
+   0.315,
+   0.104,
+   -0.168,
+   -0.075,
+   0.093,
+   0.482
+  ],
+  "mean_vagc_3to10e10": 0.081,
+  "mean_sparc_3to10e10": 0.209
+ },
+ "marks": {
+  "1_abs_median_le_0.10": false,
+  "2_STASH_kids_below_67.3": true,
+  "3_mandelbaum_blue_toward_zero_0.05": false
+ }
+}
