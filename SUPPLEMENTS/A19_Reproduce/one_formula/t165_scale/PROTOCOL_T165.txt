@@ -1,0 +1,32 @@
+PROTOCOL T165 (session SA73, 4 December 2026, written at 14:39 PST, before any SDSS stellar mass of the lenses was
+seen and before any score). A follow-up to the published paper, not part of it.
+
+Question: the switch-over mass M_t was set on the red central galaxies of Mandelbaum et al. (2016), whose stellar masses
+are on the NYU-VAGC (kcorrect) scale. The SLACS lenses (T107, Auger et al. 2009 stellar masses from HST photometry)
+pulled M_t lower; the red CFHTLenS galaxies (T112, Velander et al. 2014) pulled it higher. Does putting the SLACS lenses
+on the calibration scale remove their pull? (The queue line said "with the gas step": the cluster gas step acts only on
+samples chosen by their halos, where q = 1 and M_t does not enter, so it cannot move M_t; the scale question is tested
+instead.)
+
+Data: Auger et al. (2009), the same VizieR file as T107 (SHA-256 begins 24d8d4bcfa55afd88ff6): its first table for the
+lens positions, its second for the lens data. SDSS DR17 galSpecExtra (MPA-JHU): lgm_tot_p50 of the primary SDSS
+spectrum within 2 arcsec of each lens position with |z - zFG| below 0.01. Lenses without a valid MPA mass are dropped and
+listed. MPA to VAGC: subtract the MPA minus VAGC offset of Mandelbaum's seven red bins (0.11, 0.12, 0.11, 0.10, 0.09,
+0.08, 0.07 at log M_MPA 10.39, 10.70, 10.97, 11.20, 11.38, 11.56, 11.75), interpolated in log M_MPA, held flat outside.
+
+Predictions: T107's code and inputs exactly, except that the stellar mass given to the halo (formula and standard halos)
+is the VAGC-scale mass; stars (M_pull), sizes, Einstein radii, redshifts and MOND unchanged. The same lens subset is also
+scored with T107's inputs (Auger Chabrier masses) for comparison.
+
+Report: number of lenses; median and spread of logMc(Auger) minus log M(VAGC scale); rms and mean error for formula,
+standard halos, MOND and stars alone on both inputs; paired bootstrap of formula minus standard (4,000 draws); a look at
+the formula rms against log M_t = 10.6, 11.0, 11.2, 11.339, 11.5, 11.7 on both inputs.
+
+Forecast, stated now: HST total magnitudes put Auger's masses about 0.1 dex above the Petrosian-based VAGC scale, so the
+conversion lowers the lens masses, turns the switch further off, and widens the gap to standard halos.
+
+Marks, set now:
+ (1) on the VAGC scale the formula rms is at most 0.004 dex above the standard halos' (T107's mark 1);
+ (2) the gap between the formula rms at 11.339 and the lowest rms of the M_t look is smaller than with Auger's masses;
+ (3) the formula's mean error on the VAGC scale is within +-0.10 dex.
+All marks are reported, met or not.
