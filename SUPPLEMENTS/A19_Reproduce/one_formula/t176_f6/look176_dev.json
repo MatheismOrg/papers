@@ -1,0 +1,99 @@
+{
+ "look: SER and DEV fits": {
+  "n": 44,
+  "n_sga_free": 44,
+  "formula": {
+   "rms": 0.1238,
+   "rms_boot95": [
+    0.0988,
+    0.1476
+   ],
+   "mean": 0.085,
+   "corr_logRe": 0.257,
+   "corr_boot95": [
+    -0.042,
+    0.513
+   ]
+  },
+  "standard halos": {
+   "rms": 0.1245,
+   "rms_boot95": [
+    0.0994,
+    0.1484
+   ],
+   "mean": 0.086,
+   "corr_logRe": 0.258,
+   "corr_boot95": [
+    -0.041,
+    0.514
+   ]
+  },
+  "MOND": {
+   "rms": 0.2157,
+   "rms_boot95": [
+    0.1834,
+    0.2479
+   ],
+   "mean": 0.184,
+   "corr_logRe": 0.403,
+   "corr_boot95": [
+    0.124,
+    0.626
+   ]
+  },
+  "flux_ratio_sga_over_nsa": {
+   "median": 0.656
+  },
+  "log_re_ratio_sga_over_nsa": -0.242,
+  "n_sga_minus_nsa": -1.931
+ },
+ "look: all 50, NSA where no SGA fit": {
+  "n": 50,
+  "n_sga_free": 44,
+  "formula": {
+   "rms": 0.1204,
+   "rms_boot95": [
+    0.0978,
+    0.1428
+   ],
+   "mean": 0.077,
+   "corr_logRe": 0.01,
+   "corr_boot95": [
+    -0.327,
+    0.385
+   ]
+  },
+  "standard halos": {
+   "rms": 0.121,
+   "rms_boot95": [
+    0.0983,
+    0.1435
+   ],
+   "mean": 0.078,
+   "corr_logRe": 0.011,
+   "corr_boot95": [
+    -0.326,
+    0.385
+   ]
+  },
+  "MOND": {
+   "rms": 0.2089,
+   "rms_boot95": [
+    0.1791,
+    0.2387
+   ],
+   "mean": 0.177,
+   "corr_logRe": 0.239,
+   "corr_boot95": [
+    -0.033,
+    0.503
+   ]
+  },
+  "flux_ratio_sga_over_nsa": {
+   "median": 0.656
+  },
+  "log_re_ratio_sga_over_nsa": -0.242,
+  "n_sga_minus_nsa": -1.931
+ },
+ "verdict_primary": "fails"
+}

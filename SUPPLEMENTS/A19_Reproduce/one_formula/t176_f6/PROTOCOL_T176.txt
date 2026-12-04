@@ -1,0 +1,21 @@
+PROTOCOL T176 (session SA73, 4 December 2026, written at 15:32 PST, before any Legacy Survey fit of these galaxies was read
+and before any score). The paper's sixth forecast (Table 11; hashed at T53 as FORECASTS_T53.txt, 96c0e2e4...), tested.
+
+Forecast 6: the 50 MaNGA central galaxies' accelerations rebuilt from single-Sersic fits of images at least one magnitude
+deeper than SDSS's. The formula holds if the error is below 0.10 dex and the correlation of the residuals with radius
+below 0.3; it fails if the error is above 0.116 or the correlation above 0.45.
+
+Data: the Siena Galaxy Atlas 2020 (Moustakas et al. 2023), file SGA-2020.fits from the Legacy Surveys project area at
+NERSC, its Tractor table (model fits on the DESI Legacy Imaging Surveys DR9 images, about one magnitude deeper than SDSS
+in r): TYPE, SERSIC, SHAPE_R, FLUX_R and FITBITS, for the SGA galaxy nearest each MaNGA position (SDSS mangaDrpAll objra,
+objdec) within 5 arcsec. NSA values (SDSS DR17 nsatlas joined on nsa_nsaid): sersic_n, sersic_th50, sersic_nmgy_r,
+sersic_mass.
+
+Rebuild: f5_full.py's full rebuild (T53) with n, R_e and M* replaced by the Tractor SERSIC, SHAPE_R and the NSA Sersic
+mass times FLUX_R / sersic_nmgy_r. Galaxies whose Tractor shape was frozen (FITBITS frozen bit), not fit as SER, or not
+found are reported and left out; the forecast is scored on the rest and, separately, with NSA values filled in for them.
+Scores: the formula's error (dex) and the correlation of its residuals with log R_e, with bootstrap ranges as in T53;
+standard halos and MOND alongside.
+
+Marks: the forecast's own (holds: error below 0.10 and correlation below 0.3; fails: error above 0.116 or correlation
+above 0.45; otherwise undecided). Also reported: how many of the 50 have a free single-Sersic fit.
