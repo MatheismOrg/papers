@@ -1,0 +1,76 @@
+# A19 (STASH): revision candidates from the post-submission follow-ups
+
+Session SA73, 1 to 4 December 2026 (written 15:26 PST). The paper is at Physical Review D (DZ13775, "With editors");
+nothing changes at the journal until the editor's decision. Every follow-up below had its plan hashed before scoring;
+each folder here (named by its T number) holds the code, README and results. Scores (0 to 10) rate how much each item
+belongs in a revision.
+
+## 1. Stellar-mass scales (4 December)
+
+Each relation in the comparison was set on its own stellar-mass scale:
+- STASH's stellar rule: SPARC disks, M* = 0.5 L[3.6].
+- STASH's switch-over mass M_t: NYU-VAGC masses of the SDSS red centrals (Mandelbaum et al. 2016).
+- The Moster relation (standard halos, and STASH's high-mass branch): the Li and White (2009) stellar mass function with
+  masses from SDSS r-band model luminosities (Guo et al. 2010), which is the VAGC scale plus about 0.03 dex for big red
+  galaxies (T172).
+
+Measured offsets, same galaxies matched across catalogs:
+- KiDS-bright lens masses, built as Brouwer et al. (2021) built them, minus VAGC: red +0.09 to +0.17 dex below 10^11
+  suns, -0.00 to -0.08 above; blue about 0 (T170, 8,733 galaxies).
+- CFHTLenS (Velander et al. 2014) minus VAGC: red about 0 near 10^10.8 to 10^11.1 and +0.12 to +0.20 above 10^11.4;
+  blue -0.11 to -0.23 (T168, 4,141 galaxies).
+- SLACS (Auger et al. 2009) minus VAGC: +0.10 (T165, 62 lenses).
+- GAMA (Taylor et al. 2011) minus VAGC: blue about 0, red +0.04 to +0.11 (T169, 13,886 galaxies).
+- SPARC 0.5 L[3.6] minus the NASA-Sloan Atlas (optical kcorrect): +0.18 dex (elliptical Petrosian) or +0.10 (Sersic) for
+  the same 94 benchmark disks (T173).
+
+What this does to the headline comparisons:
+- KiDS lensing with each recipe on its own scale: STASH 67, MOND 89, standard halos 104 (paper: 64.5, 89.0, 103.6). The
+  paper's order and numbers stand (T170, T172). Revision: one sentence and a note. 8/10.
+- With the lensing disks also moved to the rule's SPARC scale, STASH's halos for SDSS blue centrals at 3 to 10 x 10^10
+  suns sit 0.37 dex above the lensing masses (0.24 on the published inputs): forecast 4 (a predicted miss of 0.1 to 0.3
+  dex) is larger on one scale (T173). Revision: state the offset where the rule is carried to lensing and widen
+  forecast 4. 8/10.
+- Withdrawn along the way: T169 to T171 (stand-in scales) and T165's uniform-shift look at Velander's red galaxies.
+
+## 2. The switch-over mass (T165, T168)
+
+- The SLACS strong lenses pull M_t lower on any scale, and even standard halos fall short of them by 0.07 dex: lens
+  selection, not a scale artifact.
+- Velander's red CFHTLenS galaxies, put on SDSS's scale by the direct match, recover the published M_t (11.339 is the
+  minimum of the grid) and favor STASH over standard halos (chi2 20.3 against 45.0; 76.5 against 102.9 on their native
+  masses). Revision sentence: 8/10.
+
+## 3. Lensing contamination by satellites (T159 to T164, T166)
+
+- One shared, marginalized allowance for lenses that are really satellites (share up to 20 percent, hosts 10^12.5 to
+  10^14 suns, three offset spreads): marginal -2 ln L on published masses STASH 54.6, STASH-2 50.3, MOND 54.6, standard
+  halos 104.9. The STASH versus MOND order depends on the host prior (-1.9 to +4.2). With each recipe on its own scale
+  STASH leads MOND by 4 to 7. Revision: KiDS alone does not separate STASH from MOND once contamination is allowed;
+  STASH's edge over MOND rests on the dwarfs and clusters. 8/10.
+- The lightest KiDS stack fails for every model because of one negative point, which the paper already sets aside
+  (Table 9). No change.
+
+## 4. STASH-2 (post hoc candidate, frozen in T162)
+
+Gas-rich disks only: halo mass times 10^(-0.1495 g) and concentration times 1.15^g, with g = (1 - (M*/M_p)^50)(1 - q).
+The direction came from Reyes et al. (2012), the size from KiDS late-type profiles.
+- Unused Velander blue galaxies: native chi2 8.85 against STASH 9.91 and standard halos 6.94 (T163, 2 of 3 marks); on
+  SDSS's scale 11.1 against 21.6 and 12.3 (T168).
+- KiDS with the shared allowance: best of the four (46 to 50).
+- On the rule's SPARC scale it covers only part of the disk-halo gap (+0.21 dex left, T173).
+Revision: include as a labeled post hoc candidate, not a replacement.
+
+## 5. Clusters (T156, T158)
+
+A gas step, M200 = 40 x the baryons inside 500 kpc, calibrated on 11 CLASH clusters, predicts 31 XXL clusters with rms
+0.249 dex against STASH's 0.325 and ranks them better (Spearman 0.57 against 0.29). The level is uncertain by 0.06 dex;
+the ranking is robust. Revision: candidate for the cluster branch, reported separately.
+
+## 6. Other items
+
+- Size trend at fixed stellar mass (T132 to T136): one disk-formation model gives both signs; the forecast direction
+  holds on SPARC but is not established. Revision sentences: 8/10.
+- Asadi et al. (2026, arXiv:2611.15852, nuclear atomic dark matter) as a particle model whose halos STASH's could test:
+  5/10.
+- Dwarfs' size trend (Table 11, forecast 2): still untestable; only five dwarfs qualify.
