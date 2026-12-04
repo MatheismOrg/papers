@@ -1,0 +1,11 @@
+PROTOCOL T163 (SA73, 4 December 2026, written at 14:07 PST before the blue table is read or any prediction made).
+Test of the frozen STASH-2 (t162_freeze, FREEZE_STASH2.txt, SHA-256 7ecb1d88537eeafc...) on data never used for it:
+the BLUE galaxies of Velander et al. (2014, CFHTLenS; Tables 3 and 4: mean stellar mass, halo mass with asymmetric
+errors, mean redshift per bin), read at the source (ar5iv page saved in vel_data/v14.html for T112, which used only the
+red rows). Conventions exactly as T112 (h70 units converted with 0.7/0.671; halo masses compared as in vel112.py).
+Lenses: blue galaxies as gas-rich disks: R_e on the SPARC size-mass line, M_p = M* + 1.33 x 10^(SPARC HI line) (as for
+the blue centrals in T144 to T149). Predictions: STASH (published), STASH-2 (frozen), standard halos (Moster x Tinker,
+as T112). chi2 with asymmetric errors as T112.
+Marks for STASH-2, fixed now: (1) chi2 below STASH's; (2) chi2 at most the 95th percentile for the number of bins
+(dof = N); (3) mean deviation (dex) closer to zero than STASH's. Reported: per-bin deviations; the same with xGASS gas
+(T142's table) instead of the SPARC HI line; standard halos.
