@@ -9,3 +9,9 @@ Reading: the KiDS stack shape is not fixed by packing halos (T152) nor by stella
 high far out and too low close in; candidates are a halo that falls off faster at large radii than NFW (the isolation
 cut removes neighbours; halos may be truncated) together with extra mass close to the lenses. Packing still helps the
 disk-only profiles (T149); the stacks' shape is a separate problem, present in STASH as published.
+
+CORRECTION (4 December 2026, 11:45 PST, found in T153): the KiDS bins run from large to small radius (bin 1 is about
+0.2 Mpc, the last about 0.04 Mpc in stack 1), so the columns labelled "inner" above are the FAR-OUT half and "outer"
+the CLOSE-IN half. Corrected reading: STASH is too LOW far out (model/data 0.77 to 0.93) and too HIGH close in (1.07
+to 1.22). The data want less mass close in and more far out, i.e. less centrally concentrated profiles or extra mass
+at large radii, not more packing.

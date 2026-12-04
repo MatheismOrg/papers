@@ -1,0 +1,7 @@
+PROTOCOL T153 (SA73, 4 December 2026, written at 11:40 PST before any number). Diagnostic, not in the paper.
+KiDS-1000 stacks: STASH is too high far out and too low close in (T150 to T152). Screen halo truncation: the dark
+excess surface density of each lens multiplied by the ratio ESD(truncated NFW)/ESD(NFW), truncated NFW = NFW x
+r_t^2/(r^2 + r_t^2) (Baltz, Marshall and Oguri 2009 form, tau = r_t/r_s), r_t = x r200, x = 0.75, 1, 1.5, 2, 3, 5;
+the ratio computed numerically on a grid of R/r200 and concentration and interpolated. Frozen STASH masses and
+concentrations (all 149 disks' coefficients). Report total chi2 and model/data inside and outside per stack (T150's
+split). Reported only; no fit.
