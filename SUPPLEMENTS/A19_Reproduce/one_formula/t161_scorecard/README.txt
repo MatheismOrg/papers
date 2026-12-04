@@ -1,4 +1,4 @@
-Scorecard, POST HOC (SA73, 4 December 2026, 13:47 to 13:47 PST). Not in the paper. PROTOCOL_T161.txt (SHA-256
+Scorecard, POST HOC (SA73, 4 December 2026, 13:46 to 13:47 PST). Not in the paper. PROTOCOL_T161.txt (SHA-256
 0d8c06ee034d0806...) and ADDENDUM (1daaeb468f0a73a5..., written before any new number: rows (A) for MOND and standard
 halos use the paper's Table 8, not the older res46). score161.py -> res161_kids.json.
 STASH-2 = STASH with gas-rich galaxies' halos 0.15 dex lighter and 15 percent more concentrated (T149).
