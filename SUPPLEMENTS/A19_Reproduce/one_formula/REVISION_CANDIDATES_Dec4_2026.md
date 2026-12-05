@@ -144,3 +144,6 @@ the ranking is robust. Revision: candidate for the cluster branch, reported sepa
 - X-COP accelerations with the gas step's halo (T202): offset -0.052, error 0.128, as near the edge as the formula
   (-0.039, 0.133). The gas step fixes masses, not profiles: the two low-concentration mergers set forecast 3's error.
   One sentence beside T198. 6/10.
+- Gas step against independent weak-lensing masses (T203, LoCuSS, 41 clusters): mean +0.017, rms 0.173, Spearman 0.35:
+  2 of 3 marks (formula's route: +0.047, 0.183, 0.06). Level transfers; ranking weak over a narrow mass range. 8/10 with
+  T156 and T201.

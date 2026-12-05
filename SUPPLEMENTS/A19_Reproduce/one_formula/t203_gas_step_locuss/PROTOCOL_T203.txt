@@ -1,0 +1,15 @@
+PROTOCOL T203 (session SA73, 4 December 2026, written at 17:12 PST, after reading the table captions and method text of
+Mulroy et al. (2019) and before reading any of its numbers or making any score). T156's gas step tested against weak-
+lensing masses that share no data with the gas (the caveat of T201).
+
+Data: LoCuSS (Mulroy et al. 2019, MNRAS 484, 60; arXiv:1901.11276): Table 1 M_WL (Okabe and Smith 2016 weak-lensing
+M500, NFW fits to shear profiles) and redshift; Table 2 M_gas inside r500,WL (Martino et al. 2014) and L_K,BCG. Clusters
+with both M_WL and M_gas.
+Baryons inside 500 kpc: M_gas(<r500,WL) times the stacked X-COP profile's ratio of the gas inside 500 kpc to the gas
+inside r500 (T198's F, at x = 500 kpc / r500,WL), plus the brightest galaxy, 0.8 L_K,BCG (T198's M/L_K), all of it
+counted (Hernquist inside 500 kpc is above 95 percent of the total at these sizes). r500,WL from M_WL at the cluster's
+redshift (500 times the critical density, flat cosmology, H0 70, Omega_m 0.3).
+Prediction: M200 = 10^1.606 x M_b500 (T156, unchanged), converted to M500 with an NFW of the formula's concentration law
+(K.c_dm14 at z), compared with M_WL. Also reported: the formula's halo from the brightest galaxy (harness_T64 halo of
+MOGF0IESBC, M* = 0.8 L_K,BCG, R_e 20 kpc for all, z) converted the same way.
+Marks (T156's): |mean log ratio| at most 0.10; rms at most 0.25; Spearman with M_WL at least 0.4. Reported: per cluster.
