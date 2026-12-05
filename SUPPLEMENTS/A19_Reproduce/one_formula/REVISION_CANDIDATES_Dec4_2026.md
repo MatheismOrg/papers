@@ -230,3 +230,8 @@ the ranking is robust. Revision: candidate for the cluster branch, reported sepa
   0.64 (population stars) against the formula's 0.54. Their dispersions squared run 0.15 dex above forecast 9's for the
   seven shared galaxies, as VIRUS-dE (App. B) warns for low-resolution data. Methods sentence: forecast-9 dispersions
   should come from spectra whose instrumental dispersion lies well below the galaxies'. 4/10.
+- Forecast 9 by spectral resolution (T233, a look; not blind): without SMAKCED (instrumental dispersions 44 to 69 km/s;
+  median measured dispersion 0.73 of the instrument's), the 93 dwarfs measured at 27 km/s or sharper give -0.0255
+  (-0.042, -0.010): holds; SMAKCED alone +0.0018 (tie); Geha's sharper values for seven SMAKCED galaxies (dispersions
+  squared 0.07 dex lower) keep it at -0.026. The blur does not manufacture the cusps' lead. One sentence beside
+  forecast 9. 6/10.

@@ -218,3 +218,9 @@ and their differences for the same galaxies come mostly from the measured disper
 dispersion approaches the galaxies' own give dispersions biased high (Lipka et al. 2024, App. B). Since a higher pull
 favors cusps over cores, forecast 9 is also checked on the dwarfs whose dispersions come from higher-resolution spectra
 [pending: the check is queued as T233; this sentence is completed with its result].
+
+# Added at 00:53 PST, 5 December 2026 (T233; completes the pending sentence above)
+
+On the 93 dwarfs whose dispersions come from spectra with instrumental dispersions of 27 km/s or less (all sources but
+SMAKCED, whose instruments give 44 to 69 km/s), the cusps lead the cores by 0.026 dex (95 percent range 0.010 to
+0.042); the SMAKCED sample alone ties (0.002 the other way). The lead does not come from low-resolution dispersions.

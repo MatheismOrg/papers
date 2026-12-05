@@ -20,6 +20,7 @@ for drafted wording see REVISION_DRAFT_TEXT_Dec4_2026.md.
 | 9. Cusps against self-interaction cores in ten new gas-poor dwarfs | First test (35 Virgo dwarfs) failed as worded by 0.002 dex; on 103 compact dwarfs (Virgo, Fornax, Coma) cusps lead by 0.013 dex, range -0.029 to +0.001: not decided; about 130 needed; ultra-diffuse galaxies cannot test it | T181 to T183 |
 | 9 (update) | HOLDS on 115 compact gas-poor dwarfs with Penny et al. (2015) group and Virgo dwarfs added: formula minus self-interaction -0.020 (95 percent -0.035 to -0.006); every check holds; T181's narrow Virgo-only failure stays on record | T224 |
 | 9 (confirmed) | Confirmed on 128 compact dwarfs with Geha et al. (2003) Virgo and Penny et al. (2014) Perseus dwarfs added: -0.020 (-0.035 to -0.007), every check holds | T225 |
+| 9 (resolution) | HOLDS without the one low-resolution source (SMAKCED, instrumental dispersions 44 to 69 km/s): 93 dwarfs measured at 27 km/s or sharper, -0.026 (-0.042 to -0.010); SMAKCED alone ties (+0.002); with Geha's sharper values for seven SMAKCED galaxies, -0.026 (-0.043 to -0.012) | T233 |
 | 10. Central densities of four gas-free dwarfs that formed stars for 9 Gyr | Not testable (the new Andromeda densities come from dwarfs that formed stars for 6.5 to 8.3 Gyr), but its failure mode appears: 8 of 11 Andromeda dwarfs lie 0.2 dex or more below the formula's cusps | T185 |
 | 10 (look) | Nine Virgo dEs with orbit models (VIRUS-dE): dark matter inside 1 r_e 0.29 dex below the formula's cusps, but the total mass inside r_e agrees within 0.06 to 0.09 dex; the gap is in the star/dark-matter split (the models' IMF factor runs 0.5 to 2.8), so star-dominated dEs cannot decide forecast 10 as worded | T229, T231 |
 
@@ -55,3 +56,5 @@ Main findings since submission, by weight for a revision (0 to 10):
   (SMAKCED -0.05, VIRUS-dE -0.06, Rys +0.11), with team-to-team gaps up to 0.15 dex from the dispersions; the split
   swings far more (VCC 2048: dark-matter share 7 percent in VIRUS-dE, 64 percent here). Raises a systematic for
   forecast 9: low-resolution dispersions run high, and a high pull favors cusps; next check (T233 plan).
+- 6 (T233): that systematic does not drive forecast 9: without SMAKCED (the only low-resolution source) the cusps lead
+  by 0.026 dex on 93 dwarfs (range -0.042 to -0.010, holds); SMAKCED alone is where cusps and cores tie.

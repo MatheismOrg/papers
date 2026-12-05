@@ -1,0 +1,26 @@
+PROTOCOL T233 (session SA73, 5 December 2026, written at 00:51 PST). A LOOK at forecast 9's robustness (queue item 48),
+after T232: does the cusps' lead over self-interaction cores survive when the dispersions come only from spectra sharp
+enough for dwarfs? A dispersion biased high favors the cusps, so this is the check that could undo forecast 9's pass.
+
+Prior knowledge, stated: forecast 9's per-sample results are known (T181: SMAKCED alone, formula rms minus
+self-interaction rms +0.002, no lead; T225: all 128, -0.020 with 95 percent range -0.035 to -0.007; T230 by
+environment). This look is not blind.
+
+Instrumental dispersions, read from the source papers before this plan: SMAKCED (Toloba et al. 2014, Tables 2 and 3):
+INT/IDS 45 km/s, WHT/ISIS 44 (blue) and 67 (red), VLT/FORS2 69; SAMI-Fornax (Eftekhari et al. 2022): 26.7; Coma
+(Kourkchi et al. 2012a, Keck/DEIMOS, R about 5000): about 25; Penny et al. 2015 (Keck/ESI): 15.8 (0.5 arcsec slit,
+the Virgo dwarfs) and 23.7 (0.75 arcsec, the group dwarfs); Geha et al. 2003 (Keck/ESI, 0.75 arcsec): 23; Penny et al.
+2014 (Keck/ESI, 0.5 arcsec): 15.8.
+
+Pool: forecast 9's 128 compact dwarfs exactly as T230 builds them (samples V, B, C, D, E in that order, first
+occurrence kept), with each galaxy's formula and self-interaction (1 cm^2/g) errors from score182.errors.
+Primary: drop the SMAKCED galaxies (the only source with instrumental dispersions above 30 km/s, resolving power 1900
+to 3300); on the rest, the formula's rms minus the self-interaction rms with the paired bootstrap (20,000 draws, seed
+20261204), read with forecast 9's marks: holds if the difference is below zero with the whole 95 percent range below
+zero; fails if the difference is above zero; otherwise undecided.
+Checks: (1) per galaxy, keep only dwarfs whose measured dispersion is at least its source's instrumental dispersion
+(WHT taken at 44 km/s), all sources; (2) SMAKCED alone (should reproduce T181's sign); (3) the SMAKCED galaxies that
+Geha et al. 2003 also measured, given Geha's dispersion, size and V-band mass (M/L_V 2, as T225) in place of SMAKCED's,
+pooled with the rest (Geha's mass cut as in T225).
+Reading: the lead survives if the primary holds by the marks; it is fragile if the primary is undecided; it does not
+survive if the primary fails.
