@@ -158,3 +158,11 @@ The result survives thirteen further dwarfs not used before, ten Virgo dwarf ell
 Marel (2003) and three Perseus dwarfs of Penny et al. (2014): on all 128 the cusps lead by 0.020 dex (95 percent range
 -0.035 to -0.007), with every stellar-mass choice and without the rotating dwarf; the thirteen alone lean the same way
 without deciding.
+
+# Added at 22:24 PST (T226)
+
+## Section 6.5 or Note S11, a limit on self-interaction from the compact dwarfs (T226)
+
+Built on the formula's own halos, cores from velocity-dependent self-interaction lose to the cusps on these 128 dwarfs from
+0.3 cm^2/g upward (by 0.004 dex at 0.3, 0.020 at 1 and 0.045 at 3, each range clear of zero), while at 0.1 cm^2/g cores
+and cusps cannot be told apart; at these dwarfs' speeds self-interaction must stay below about 0.3 cm^2/g.
