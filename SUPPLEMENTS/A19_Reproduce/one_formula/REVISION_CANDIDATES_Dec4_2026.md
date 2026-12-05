@@ -275,3 +275,6 @@ the ranking is robust. Revision: candidate for the cluster branch, reported sepa
   T238's same-photometry offset) instead of T173's +0.177: STASH +0.282 / +0.286 (inside the forecast's 0.1 to 0.3),
   STASH-2 +0.126 / +0.130. Wording: forecast 4's predicted failure is confirmed at 0.28 to 0.29 dex on the measured
   ladder (0.24 on the published inputs), as forecast. 7/10.
+- KiDS-1000 on the direct ladder (T242, completes T241's correction of T173): late-type step +0.062/+0.068 instead of
+  +0.177: STASH chi2 at f = 0 64.5 (T170 67.3, T173 62.7), marginal 53.0 (50.2, 59.8); STASH-2 f = 0 79.9, marginal
+  49.2 (3.8 below STASH). T173's KiDS pattern holds in a weaker form. 3/10.

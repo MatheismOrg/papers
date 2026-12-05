@@ -1,0 +1,58 @@
+{
+ "T170 primary (0, T173 reproduced)": {
+  "STASH": {
+   "chi2_f0": 67.34,
+   "best": 45.69,
+   "marginal": 50.19,
+   "marginal_minus_STASH": 0.0
+  },
+  "STASH-2": {
+   "chi2_f0": 84.98,
+   "best": 41.34,
+   "marginal": 47.23,
+   "marginal_minus_STASH": -2.96
+  }
+ },
+ "T173 SPARC scale (+0.177, reproduced)": {
+  "STASH": {
+   "chi2_f0": 62.74,
+   "best": 55.65,
+   "marginal": 59.77,
+   "marginal_minus_STASH": 0.0
+  },
+  "STASH-2": {
+   "chi2_f0": 72.73,
+   "best": 49.68,
+   "marginal": 54.24,
+   "marginal_minus_STASH": -5.53
+  }
+ },
+ "direct, elpetro route (+0.062)": {
+  "STASH": {
+   "chi2_f0": 64.51,
+   "best": 48.43,
+   "marginal": 52.96,
+   "marginal_minus_STASH": 0.0
+  },
+  "STASH-2": {
+   "chi2_f0": 79.95,
+   "best": 43.63,
+   "marginal": 49.16,
+   "marginal_minus_STASH": -3.8
+  }
+ },
+ "direct, Sersic route (+0.068)": {
+  "STASH": {
+   "chi2_f0": 64.3,
+   "best": 48.66,
+   "marginal": 53.25,
+   "marginal_minus_STASH": 0.0
+  },
+  "STASH-2": {
+   "chi2_f0": 79.5,
+   "best": 43.91,
+   "marginal": 49.37,
+   "marginal_minus_STASH": -3.88
+  }
+ }
+}

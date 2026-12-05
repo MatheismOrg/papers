@@ -1,0 +1,10 @@
+PROTOCOL T242 (session SA73, 5 December 2026, written at 03:38 PST), queue item 58: T173's other half on the direct ladder.
+T173 rescored the KiDS-1000 lensing stacks with the late-type lens masses moved KiDS -> VAGC (T170) and then by +0.177
+to SPARC's scale: STASH chi^2 at f = 0 62.7 (T170 primary 67.3), marginal 59.8 (50.2); STASH-2 72.7 (85.0), marginal
+54.2 (47.2). On the direct ladder (T240, T241) the VAGC-to-SPARC method step is +0.062 (elliptical Petrosian route) or
++0.068 (Sersic route).
+Run: T173's kids_eval exactly (score173.py executed up to its first kids_eval call, so res173.json is not rewritten) at
+shifts 0 and +0.177 (reproducing T173) and +0.062 and +0.068; report STASH and STASH-2 chi^2 at f = 0, best and
+marginal over the stray-lens allowance, as T173 did.
+Reading: whether T173's KiDS statements (heavier disk halos fill the outer deficit at f = 0 but overshoot the inner
+points under the shared allowance) still hold at the direct step; no new marks.
