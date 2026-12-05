@@ -44,3 +44,31 @@ Forecast 2: the current Local Volume Database (December 2026) has the same five 
 Forecasts 7 and 8: only nine gas-rich dwarfs with tilted-ring curves lie outside SPARC and Iorio et al. (2017); the
 BIG-SPARC compilation (Haubner et al. 2024) will test them when public. Forecast 1 still needs a stack of spectroscopic
 isolated lenses.
+
+# Added at 17:29 PST (T195 to T205)
+
+## Section 6.6, the dwarfs' size pattern (T195, T196, T205)
+
+The pattern recurs outside this paper's samples. On 118 gas-poor dwarfs that no rule has seen (Virgo, Fornax and Coma
+dwarf early types and 15 ultra-diffuse galaxies), the formula's residuals at fixed stellar mass fall with half-light
+radius by -0.44 dex per dex (95 percent range -0.75 to -0.16), as in the Milky Way's satellites. Standard halos and
+self-interacting halos show it as strongly (-0.56 and -0.55); MOND's relation shows half of it (-0.22, range including
+zero). Neither a core that grows with the galaxy (slope -0.36) nor a size exponent refitted on this paper's dwarfs
+(-0.43 instead of -0.71; no change on the new dwarfs) removes it. A cusped halo's acceleration at a dwarf's half-light
+radius barely changes with that radius, while the measured one falls; the pattern belongs to halo models generally.
+
+## Section 5 and forecast 3, clusters (T198, T201 to T203)
+
+Forecast 3 was tested on the twelve X-COP clusters, chosen by Planck SZ signal, with hydrostatic total-mass fits, their
+gas, and the brightest galaxies from 2MASS: at 100 to 600 kpc the formula's offset is -0.04 dex and its error 0.133,
+which meets the forecast's offset and misses its error mark of 0.13 by 0.003 (failing mark 0.16): not decided. Two
+merging clusters of low concentration carry most of the error under every halo recipe. A gas step for the cluster branch,
+M200 = 40 times the baryons inside 500 kpc, set on the CLASH lensing masses, predicts the masses of 31 XXL clusters
+(scatter 0.25 dex), the 12 X-COP clusters (0.10, with hydrostatic masses that share the gas data) and 41 LoCuSS clusters
+with weak-lensing masses (0.17 dex, level +0.02, ranking 0.35), against the formula's route through the brightest galaxy
+(0.17 to 0.18 dex and no ranking); it fixes the masses but not the profiles.
+
+## Section 5, the Milky Way (T200)
+
+With the Gaia DR3 curve of Ou, Eilers and Frebel (2023) the comparison stands: the formula's curve is 8 percent low
+inside 15 kpc and 2 percent low beyond, flatter than the measured decline at 23 to 27 kpc.
