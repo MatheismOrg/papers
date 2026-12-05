@@ -141,3 +141,6 @@ the ranking is robust. Revision: candidate for the cluster branch, reported sepa
 - Gas step on X-COP (T201): M200 = 10^1.606 x baryons inside 500 kpc (T156, set on CLASH lensing) on 12 X-COP clusters:
   mean +0.005, rms 0.103, Spearman +0.62, 3 of 3 marks (formula's halo masses: +0.04, 0.166, -0.11). Second sample after
   XXL. Caveat: X-COP masses are hydrostatic and share the gas data. 8/10.
+- X-COP accelerations with the gas step's halo (T202): offset -0.052, error 0.128, as near the edge as the formula
+  (-0.039, 0.133). The gas step fixes masses, not profiles: the two low-concentration mergers set forecast 3's error.
+  One sentence beside T198. 6/10.

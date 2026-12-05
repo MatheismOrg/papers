@@ -1,0 +1,8 @@
+PROTOCOL T202 (session SA73, 4 December 2026, written at 17:11 PST, before any score). T198's forecast-3 accelerations on
+X-COP (48 points at 100-600 kpc; the formula's offset -0.039, error 0.133) recomputed with the gas step's halo of T156
+and T201: M200 = 10^1.606 x the baryons inside 500 kpc, an NFW of dark mass (1 - f_b) M200 with the concentration law
+the formula uses (K.c_dm14 at the cluster's redshift), plus the same baryons (gas and brightest galaxy) as T198.
+Known before writing: T198 and T201 results only.
+Score: offset and error of log10(g_obs / g_pred) over the 48 points; forecast 3's marks applied for comparison (HOLDS:
+|offset| at most 0.05 and error below 0.13; FAILS: offset beyond 0.10 or error above 0.16). Reported beside: T198's
+formula and standard halos. A comparison of a revision candidate, not a new test of the paper's formula.
