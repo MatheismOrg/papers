@@ -1,0 +1,18 @@
+PROTOCOL T207 (session SA73, 4 December 2026, written at 17:51 PST, after reading the abstract, table captions and method
+text of Treiber et al. (2025, arXiv:2509.20434v2) and before reading any number of their Table 1 or computing any
+prediction). A new test of the stellar rule where the paper's lensing did not reach: halo masses of dwarf galaxies
+(log M* 8 to 10) from weak lensing of DESI spectroscopic and DES photometric lenses.
+
+Data: Treiber et al. (2025) Table 1: for each stellar-mass bin, the DESI-fiducial and DES samples' median log M*, log
+M_halo (M200 with respect to the critical density, NFW fits to the one-halo scales with free concentration; 16th, 50th,
+84th percentiles) and S/N. The samples include satellites; the authors find the one-halo scales insensitive to that.
+Predictions at each bin's median M*:
+  - the formula's halo (harness_T64 halo of the frozen MOGF0IESBC, the halo mass M200c) for a star-forming galaxy with
+    the paper's lensing population relations fitted on SPARC (A19 Lens: H.pop_coeff on SPARC's 175 disks, M* = 0.5
+    L[3.6], M_p = M* + 1.33 M_HI, R_e = Reff): R_e and M_HI from M*; z = 0.1;
+  - standard halos: the Moster relation's expected halo mass (S.m_exp, as in score182.g_std) at the same M* and z.
+Stellar-mass scale: the DESI masses (SAGA-like optical) are put on SPARC's scale for the stellar rule by +0.14 dex (the
+midpoint of T173's +0.10 and +0.18); check without the shift. The Moster relation uses the DESI masses as they are.
+Score: d = log M_halo,obs - log M_pred per bin; mean over bins; chi^2 with the mean of each bin's two error bars.
+Marks (each recipe, all bins of both samples): AGREES if |mean d| at most 0.20 and chi^2 per bin at most 2; DISAGREES if
+|mean d| above 0.30; otherwise MIXED. Reported: each bin, and DESI and DES separately.

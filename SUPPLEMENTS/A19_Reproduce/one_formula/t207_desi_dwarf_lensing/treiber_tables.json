@@ -1,0 +1,100 @@
+{
+ "table1": {
+  "caption": "Table 1: Halo mass measurements for the stellar mass selections used throughout this work. For the DESI-fiducial lenses, the stellar mass bin column refers to the range of DESI galaxy stellar masses selected for each lens bin. For the DES case, it refers to the range of mean stellar masses of the SOM cells selected for that bin (see Section V ). The reported stellar mass uncertainties include an additional 0.3 dex added in quadrature with the error derived from the 16^{\\rm th} and 84^{\\rm th} percentiles. For the halo mass, the median of the posterior from the NFW fit to the inner ( 15\\,h^{-1}\\,\\mathrm{kpc} \u2217 , indicated with \u2217 ), includes overlapping DES galaxies with the 10 . We compute the signal-to-noise ratios for the full measured profiles following 114 .",
+  "rows": [
+   [
+    "Stellar mass bin",
+    "DESI-fiducial",
+    "DES"
+   ],
+   [
+    "",
+    "N gal",
+    "\\log_{10}(M_{*}/M_{\\odot})",
+    "\\log_{10}(M_{\\rm halo}/M_{\\odot})",
+    "S/N",
+    "N gal",
+    "\\log_{10}(M_{*}/M_{\\odot})",
+    "\\log_{10}(M_{\\rm halo}/M_{\\odot})",
+    "S/N"
+   ],
+   [
+    "<8^{*}",
+    "\\dots",
+    "\\dots",
+    "\\dots",
+    "\\dots",
+    "5,892",
+    "8.04_{-0.52}^{+0.77}",
+    "10.45_{-0.40}^{+0.48}",
+    "5"
+   ],
+   [
+    "< 8.55",
+    "48,890",
+    "8.28^{+0.36}_{-0.50}",
+    "10.68^{+0.40}_{-0.49}",
+    "5",
+    "90,661",
+    "8.43^{+0.51}_{-0.68}",
+    "10.23^{+0.29}_{-0.23}",
+    "11"
+   ],
+   [
+    "8.55 - 8.9",
+    "60,004",
+    "8.75^{+0.32}_{-0.33}",
+    "10.68^{+0.36}_{-0.48}",
+    "8",
+    "232,280",
+    "8.83^{+0.51}_{-0.62}",
+    "10.90^{+0.12}_{-0.11}",
+    "20"
+   ],
+   [
+    "8.9 - 9.25",
+    "112,731",
+    "9.10^{+0.32}_{-0.33}",
+    "10.98^{+0.21}_{-0.34}",
+    "10",
+    "378,182",
+    "9.15^{+0.50}_{-0.58}",
+    "11.08^{+0.09}_{-0.11}",
+    "30"
+   ],
+   [
+    "9.25 - 9.6",
+    "186,677",
+    "9.45^{+0.32}_{-0.33}",
+    "11.02^{+0.31}_{-0.46}",
+    "15",
+    "552,682",
+    "9.48^{+0.47}_{-0.52}",
+    "11.47^{+0.06}_{-0.07}",
+    "41"
+   ],
+   [
+    "9.6 - 9.95",
+    "278,136",
+    "9.79^{+0.32}_{-0.32}",
+    "11.43^{+0.16}_{-0.20}",
+    "20",
+    "522,481",
+    "9.82^{+0.44}_{-0.49}",
+    "11.52^{+0.06}_{-0.07}",
+    "43"
+   ],
+   [
+    "9.95 - 10.3",
+    "372,768",
+    "10.14^{+0.32}_{-0.32}",
+    "11.55^{+0.09}_{-0.11}",
+    "26",
+    "260,738",
+    "10.14^{+0.42}_{-0.48}",
+    "11.72^{+0.06}_{-0.07}",
+    "40"
+   ]
+  ]
+ }
+}

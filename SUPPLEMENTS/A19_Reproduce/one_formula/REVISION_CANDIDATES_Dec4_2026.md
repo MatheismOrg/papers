@@ -150,3 +150,6 @@ the ranking is robust. Revision: candidate for the cluster branch, reported sepa
 - Size term refit for dwarfs (T205): the paper's 75 dwarfs prefer C_d = -0.43 (disks -0.71); held out on 118 new dwarfs
   it changes nothing (0.3397 to 0.3392) and the size slope stays (-0.47). With T196, the size pattern is beyond the
   formula's present ingredients; keep it as a stated open point. 6/10 (one sentence).
+- Dwarf lensing halos (T207, Treiber et al. 2025, DESI and DES, log M* 8.0-10.1): the formula's halos are heavier than
+  measured by 0.24 dex on SPARC's scale (chi2 4.0 per bin; MIXED) or 0.15 on the DESI masses as they are (1.8); the
+  excess grows with mass toward forecast 4's range. Standard halos -0.10 (1.4; AGREES). Beside forecast 4. 8/10.
