@@ -66,7 +66,7 @@ merging clusters of low concentration carry most of the error under every halo r
 M200 = 40 times the baryons inside 500 kpc, set on the CLASH lensing masses, predicts the masses of 31 XXL clusters
 (scatter 0.25 dex), the 12 X-COP clusters (0.10, with hydrostatic masses that share the gas data) and 41 LoCuSS clusters
 with weak-lensing masses (0.17 dex, level +0.02, ranking 0.35), against the formula's route through the brightest galaxy
-(0.17 to 0.18 dex and no ranking); it fixes the masses but not the profiles.
+(0.33 dex on XXL, 0.17 on X-COP, 0.18 on LoCuSS, ranking 0.29, -0.11 and 0.06); it fixes the masses but not the profiles.
 
 ## Section 5, the Milky Way (T200)
 
