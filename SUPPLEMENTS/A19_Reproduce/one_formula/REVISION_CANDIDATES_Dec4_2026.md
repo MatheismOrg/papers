@@ -111,3 +111,7 @@ the ranking is robust. Revision: candidate for the cluster branch, reported sepa
   history recipe (nothing fitted) gives 0.290 dex on the dispersion points against the formula's 0.311 (-0.021, range
   -0.058 to +0.022: keeps), and cuts the central-density error on 19 dwarf spheroidals from 0.45 to 0.19 dex.
   Self-interaction costs (+0.042, +0.006 to +0.085). Revision: use the history recipe where a time exists. 9/10.
+- Control (T187): the history recipe with each dwarf's own star-formation time (0.188 dex on 19 central densities) beats
+  the same recipe with one time for all (0.221 to 0.233) and shuffled times (p = 0.011): the cores of gas-free dwarfs
+  follow their star-formation history, not merely the presence of a core. "Cores follow the gas" becomes "cores follow
+  the baryons: cold gas in disks, star-formation history in gas-free dwarfs". 9/10 (with T185, T186).

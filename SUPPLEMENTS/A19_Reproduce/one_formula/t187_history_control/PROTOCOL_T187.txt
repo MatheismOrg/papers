@@ -1,0 +1,19 @@
+PROTOCOL T187 (session SA73, 4 December 2026, written at 16:26 PST, before any score). Control for T185 and T186: does the
+history of star formation matter, or would a core in every gas-free dwarf do as well?
+
+Known before writing: T186's results (history recipe H1: densities at 150 pc 0.188 dex on 19 dwarf spheroidals, formula
+0.450; dispersion points 0.290 on 27, formula 0.311). Nothing else computed.
+
+Data and inputs exactly as T186: densities at 150 pc for Read, Walker and Steger's eight (their t_trunc, as T65) and
+T185's eleven Andromeda dwarfs (T185's times); the 27 dispersion points of T186 with their times.
+Readings, all with the published history recipe's form (Read, Agertz and Collins 2016: coreNFW in the formula's halo,
+r_c = 1.75 R_1/2, n = tanh(0.04 t_SF / t_dyn)), changing only t_SF:
+  H1      each dwarf's own t_SF (T186's reading);
+  C_full  t_SF = 13.8 Gyr for every dwarf (the largest core the recipe gives);
+  C_med   t_SF = the median of the dwarfs' own times in that set, for every dwarf;
+  PERM    each dwarf's t_SF replaced by another dwarf's, 2,000 random permutations within the set (seed 20261204).
+Scores: rms of log10(observed / predicted) on the 19 densities (primary) and on the 27 points; for PERM the fraction
+of permutations whose rms is at or below H1's (p).
+Marks, on the 19 densities: HISTORY MATTERS if H1's rms is below C_full's and C_med's by at least 0.02 dex each and
+p < 0.05; A CORE IS NEEDED BUT HISTORY IS NOT SHOWN if either constant reading is within 0.02 dex of H1 or below it, or
+p >= 0.05. The 27 points are reported with the same quantities, not marked.

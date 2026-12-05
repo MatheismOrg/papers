@@ -1,0 +1,377 @@
+{
+ "densities (primary)": {
+  "n": 19,
+  "rms": {
+   "H1": 0.188,
+   "C_full": 0.2327,
+   "C_med": 0.2208,
+   "cusp_t0": 0.4505
+  },
+  "median_t_SF": 8.3,
+  "mean": {
+   "H1": -0.001,
+   "C_full": 0.131,
+   "C_med": 0.031,
+   "cusp_t0": -0.311
+  },
+  "PERM": {
+   "median_rms": 0.2536,
+   "p_at_or_below_H1": 0.011,
+   "range95": [
+    0.1949,
+    0.3106
+   ]
+  },
+  "per_dwarf": [
+   {
+    "name": "Read: UMi",
+    "t_SF": 1.4,
+    "H1": 0.019,
+    "C_full": 0.256,
+    "C_med": 0.202
+   },
+   {
+    "name": "Read: Draco",
+    "t_SF": 2.1,
+    "H1": 0.195,
+    "C_full": 0.344,
+    "C_med": 0.304
+   },
+   {
+    "name": "Read: Sculptor",
+    "t_SF": 2.0,
+    "H1": -0.144,
+    "C_full": 0.04,
+    "C_med": -0.017
+   },
+   {
+    "name": "Read: Sextans",
+    "t_SF": 3.2,
+    "H1": 0.2,
+    "C_full": 0.524,
+    "C_med": 0.43
+   },
+   {
+    "name": "Read: Leo I",
+    "t_SF": 10.7,
+    "H1": 0.099,
+    "C_full": 0.132,
+    "C_med": 0.068
+   },
+   {
+    "name": "Read: Leo II",
+    "t_SF": 7.5,
+    "H1": 0.155,
+    "C_full": 0.191,
+    "C_med": 0.16
+   },
+   {
+    "name": "Read: Carina",
+    "t_SF": 11.0,
+    "H1": 0.092,
+    "C_full": 0.116,
+    "C_med": 0.054
+   },
+   {
+    "name": "Read: Fornax",
+    "t_SF": 12.05,
+    "H1": 0.003,
+    "C_full": 0.046,
+    "C_med": -0.12
+   },
+   {
+    "name": "T185: And I",
+    "t_SF": 8.3,
+    "H1": -0.347,
+    "C_full": -0.22,
+    "C_med": -0.347
+   },
+   {
+    "name": "T185: And III",
+    "t_SF": 8.3,
+    "H1": 0.129,
+    "C_full": 0.191,
+    "C_med": 0.129
+   },
+   {
+    "name": "T185: And V",
+    "t_SF": 8.3,
+    "H1": 0.297,
+    "C_full": 0.37,
+    "C_med": 0.297
+   },
+   {
+    "name": "T185: And VII",
+    "t_SF": 8.3,
+    "H1": -0.206,
+    "C_full": -0.029,
+    "C_med": -0.206
+   },
+   {
+    "name": "T185: And IX",
+    "t_SF": 8.3,
+    "H1": 0.133,
+    "C_full": 0.208,
+    "C_med": 0.133
+   },
+   {
+    "name": "T185: And XXXI",
+    "t_SF": 8.3,
+    "H1": -0.175,
+    "C_full": -0.038,
+    "C_med": -0.175
+   },
+   {
+    "name": "T185: And XXXII",
+    "t_SF": 8.3,
+    "H1": -0.344,
+    "C_full": -0.156,
+    "C_med": -0.344
+   },
+   {
+    "name": "T185: And VI",
+    "t_SF": 7.0,
+    "H1": 0.139,
+    "C_full": 0.289,
+    "C_med": 0.175
+   },
+   {
+    "name": "T185: And XXIII",
+    "t_SF": 6.5,
+    "H1": 0.08,
+    "C_full": 0.325,
+    "C_med": 0.172
+   },
+   {
+    "name": "T185: And XXI",
+    "t_SF": 8.3,
+    "H1": -0.1,
+    "C_full": 0.026,
+    "C_med": -0.1
+   },
+   {
+    "name": "T185: And XXV",
+    "t_SF": 8.0,
+    "H1": -0.243,
+    "C_full": -0.133,
+    "C_med": -0.233
+   }
+  ]
+ },
+ "points": {
+  "n": 27,
+  "rms": {
+   "H1": 0.2895,
+   "C_full": 0.3037,
+   "C_med": 0.2985,
+   "cusp_t0": 0.3106
+  },
+  "median_t_SF": 8.0,
+  "mean": {
+   "H1": 0.008,
+   "C_full": 0.067,
+   "C_med": 0.03,
+   "cusp_t0": -0.095
+  },
+  "PERM": {
+   "median_rms": 0.2996,
+   "p_at_or_below_H1": 0.1105,
+   "range95": [
+    0.2835,
+    0.316
+   ]
+  },
+  "per_dwarf": [
+   {
+    "name": "andromeda_01",
+    "t_SF": 8.3,
+    "H1": -0.168,
+    "C_full": -0.137,
+    "C_med": -0.17
+   },
+   {
+    "name": "andromeda_02",
+    "t_SF": 8.18,
+    "H1": -0.387,
+    "C_full": -0.346,
+    "C_med": -0.389
+   },
+   {
+    "name": "andromeda_03",
+    "t_SF": 8.3,
+    "H1": 0.169,
+    "C_full": 0.201,
+    "C_med": 0.166
+   },
+   {
+    "name": "andromeda_05",
+    "t_SF": 8.3,
+    "H1": 0.295,
+    "C_full": 0.329,
+    "C_med": 0.292
+   },
+   {
+    "name": "andromeda_06",
+    "t_SF": 7.0,
+    "H1": 0.26,
+    "C_full": 0.312,
+    "C_med": 0.27
+   },
+   {
+    "name": "andromeda_11",
+    "t_SF": 0.92,
+    "H1": 0.406,
+    "C_full": 0.563,
+    "C_med": 0.534
+   },
+   {
+    "name": "andromeda_13",
+    "t_SF": 1.21,
+    "H1": 0.152,
+    "C_full": 0.301,
+    "C_med": 0.268
+   },
+   {
+    "name": "carina_1",
+    "t_SF": 10.92,
+    "H1": -0.056,
+    "C_full": -0.042,
+    "C_med": -0.08
+   },
+   {
+    "name": "canes_venatici_1",
+    "t_SF": 5.48,
+    "H1": 0.114,
+    "C_full": 0.187,
+    "C_med": 0.145
+   },
+   {
+    "name": "canes_venatici_2",
+    "t_SF": 5.48,
+    "H1": 0.539,
+    "C_full": 0.603,
+    "C_med": 0.57
+   },
+   {
+    "name": "draco_1",
+    "t_SF": 3.57,
+    "H1": 0.269,
+    "C_full": 0.366,
+    "C_med": 0.331
+   },
+   {
+    "name": "fornax_1",
+    "t_SF": 11.4,
+    "H1": -0.182,
+    "C_full": -0.168,
+    "C_med": -0.208
+   },
+   {
+    "name": "hercules_1",
+    "t_SF": 1.21,
+    "H1": -0.569,
+    "C_full": -0.419,
+    "C_med": -0.449
+   },
+   {
+    "name": "leo_1",
+    "t_SF": 12.1,
+    "H1": 0.016,
+    "C_full": 0.025,
+    "C_med": -0.01
+   },
+   {
+    "name": "leo_2",
+    "t_SF": 7.34,
+    "H1": 0.201,
+    "C_full": 0.247,
+    "C_med": 0.207
+   },
+   {
+    "name": "leo_4",
+    "t_SF": 2.58,
+    "H1": -0.067,
+    "C_full": 0.051,
+    "C_med": 0.021
+   },
+   {
+    "name": "phoenix_1",
+    "t_SF": 11.11,
+    "H1": 0.263,
+    "C_full": 0.279,
+    "C_med": 0.237
+   },
+   {
+    "name": "sculptor_1",
+    "t_SF": 3.08,
+    "H1": -0.011,
+    "C_full": 0.088,
+    "C_med": 0.051
+   },
+   {
+    "name": "tucana_1",
+    "t_SF": 7.34,
+    "H1": -0.046,
+    "C_full": 0.002,
+    "C_med": -0.04
+   },
+   {
+    "name": "ursa_minor_1",
+    "t_SF": 4.68,
+    "H1": 0.163,
+    "C_full": 0.241,
+    "C_med": 0.207
+   },
+   {
+    "name": "andromeda_07",
+    "t_SF": 8.3,
+    "H1": -0.046,
+    "C_full": -0.007,
+    "C_med": -0.049
+   },
+   {
+    "name": "andromeda_09",
+    "t_SF": 8.3,
+    "H1": 0.363,
+    "C_full": 0.392,
+    "C_med": 0.361
+   },
+   {
+    "name": "lacerta_1",
+    "t_SF": 8.3,
+    "H1": 0.023,
+    "C_full": 0.063,
+    "C_med": 0.02
+   },
+   {
+    "name": "cassiopeia_3",
+    "t_SF": 8.3,
+    "H1": -0.431,
+    "C_full": -0.391,
+    "C_med": -0.434
+   },
+   {
+    "name": "andromeda_23",
+    "t_SF": 6.5,
+    "H1": -0.227,
+    "C_full": -0.173,
+    "C_med": -0.209
+   },
+   {
+    "name": "andromeda_21",
+    "t_SF": 8.3,
+    "H1": -0.171,
+    "C_full": -0.14,
+    "C_med": -0.174
+   },
+   {
+    "name": "andromeda_25",
+    "t_SF": 8.0,
+    "H1": -0.658,
+    "C_full": -0.626,
+    "C_med": -0.658
+   }
+  ]
+ },
+ "mark": "HISTORY MATTERS"
+}
