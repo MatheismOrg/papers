@@ -181,3 +181,6 @@ the ranking is robust. Revision: candidate for the cluster branch, reported sepa
 - STASH-2 on Iorio et al.'s eight gas-rich dwarfs outside SPARC (T216, unused for it): 0.322 against STASH 0.308 dex
   (+0.014, range +0.001 to +0.023; 6 of 8 worse): STASH-2 WORSE on inner rotation curves (its 1.15 concentration factor),
   while better on dwarf lensing (T212). 6/10 (if STASH-2 is offered).
+- STASH-2 on CFHTLenS blue lenses, Hudson et al. 2015 Table 2 (T217; named in the freeze): 13 bins at z 0.2 to 0.8:
+  chi2 12.4 (STASH 28.4, standard halos 32.6; 95th percentile 22.4); mean deviation -0.04 (STASH +0.11); 3 of 3 marks on
+  every variant (xGASS gas, SPARC-scale masses). Lowest slice overlaps Velander's survey. 8/10 (if STASH-2 is offered).

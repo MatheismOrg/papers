@@ -1,0 +1,15 @@
+PROTOCOL T217 (session SA73, 4 December 2026, written at 19:56 PST, after reading the abstract, the table captions and
+the method sentences of Hudson et al. (2015, MNRAS 447, 298; arXiv:1310.6784) and before reading any row of their
+Table 2 or computing any prediction). A test the STASH-2 freeze named in advance ("Hudson et al. 2015 blue (if a table
+exists)"): the frozen STASH-2 (t162_freeze/FREEZE_STASH2.txt) on the BLUE galaxies of CFHTLenS, Table 2 ("Halo model
+fits for blue galaxies": per redshift slice and stellar-mass bin, <z_lens>, <M*> in 1e10 suns, M_h in 1e11 suns with
+errors). Their conventions: h = 0.7; M_h = M_200 with respect to the critical density (NFW); stellar masses from LePhare.
+
+Method exactly as T163 (t163_velander_blue/blue163.py, the same team's halo model): h70 units converted with 0.7/0.671
+(M* times hf^2, M_h times hf); blue lenses as gas-rich disks, R_e on the SPARC size-mass line, M_p = M* + 1.33 x 10^(SPARC
+HI line) (primary) or the xGASS gas line (look); predictions for STASH (published), STASH-2 (frozen) and standard halos
+(Moster expectation, as T163), each bin at its <z_lens>; deviations in dex, chi^2 with the asymmetric errors as T163.
+Marks for STASH-2, as T163: (1) chi^2 below STASH's; (2) chi^2 at most the 95th percentile for the number of bins;
+(3) mean deviation closer to zero than STASH's. Reported: per bin, per redshift slice, standard halos; and a check with
+the stellar masses put on SPARC's scale (+0.14 dex, as T207) for STASH and STASH-2.
+Caveat stated now: the lowest redshift slice shares survey and lenses with Velander et al. (2014), T163's data.
