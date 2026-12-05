@@ -1,0 +1,193 @@
+{
+ "rows": [
+  {
+   "name": "Read: UMi",
+   "key": "ursa_minor_1",
+   "host": "MW",
+   "eH1": 0.019,
+   "eG": -0.02812637464318984,
+   "d_host_kpc": 72.08
+  },
+  {
+   "name": "Read: Draco",
+   "key": "draco_1",
+   "host": "MW",
+   "eH1": 0.195,
+   "eG": 0.1506106729322462,
+   "d_host_kpc": 81.53
+  },
+  {
+   "name": "Read: Sculptor",
+   "key": "sculptor_1",
+   "host": "MW",
+   "eH1": -0.144,
+   "eG": -0.1909108742075437,
+   "d_host_kpc": 84.04
+  },
+  {
+   "name": "Read: Sextans",
+   "key": "sextans_1",
+   "host": "MW",
+   "eH1": 0.2,
+   "eG": -0.010124246125829189,
+   "d_host_kpc": 88.91
+  },
+  {
+   "name": "Read: Leo I",
+   "key": "leo_1",
+   "host": "MW",
+   "eH1": 0.099,
+   "eG": -0.07038507359871897,
+   "d_host_kpc": 262.02
+  },
+  {
+   "name": "Read: Leo II",
+   "key": "leo_2",
+   "host": "MW",
+   "eH1": 0.155,
+   "eG": 0.08967178769872267,
+   "d_host_kpc": 211.47
+  },
+  {
+   "name": "Read: Carina",
+   "key": "carina_1",
+   "host": "MW",
+   "eH1": 0.092,
+   "eG": -0.1545189617417198,
+   "d_host_kpc": 107.18
+  },
+  {
+   "name": "Read: Fornax",
+   "key": "fornax_1",
+   "host": "MW",
+   "eH1": 0.003,
+   "eG": -0.5115119235595903,
+   "d_host_kpc": 144.59
+  },
+  {
+   "name": "T185: And I",
+   "key": "andromeda_01",
+   "host": "M31",
+   "eH1": -0.347,
+   "eG": -0.928,
+   "d_host_kpc": 44.39
+  },
+  {
+   "name": "T185: And III",
+   "key": "andromeda_03",
+   "host": "M31",
+   "eH1": 0.129,
+   "eG": -0.114,
+   "d_host_kpc": 85.14
+  },
+  {
+   "name": "T185: And V",
+   "key": "andromeda_05",
+   "host": "M31",
+   "eH1": 0.297,
+   "eG": 0.025,
+   "d_host_kpc": 108.97
+  },
+  {
+   "name": "T185: And VII",
+   "key": "andromeda_07",
+   "host": "M31",
+   "eH1": -0.206,
+   "eG": -0.614,
+   "d_host_kpc": 229.96
+  },
+  {
+   "name": "T185: And IX",
+   "key": "andromeda_09",
+   "host": "M31",
+   "eH1": 0.133,
+   "eG": -0.247,
+   "d_host_kpc": 82.46
+  },
+  {
+   "name": "T185: And XXXI",
+   "key": "lacerta_1",
+   "host": "M31",
+   "eH1": -0.175,
+   "eG": -0.518,
+   "d_host_kpc": 260.25
+  },
+  {
+   "name": "T185: And XXXII",
+   "key": "cassiopeia_3",
+   "host": "M31",
+   "eH1": -0.344,
+   "eG": -0.86,
+   "d_host_kpc": 144.69
+  },
+  {
+   "name": "T185: And VI",
+   "key": "andromeda_06",
+   "host": "M31",
+   "eH1": 0.139,
+   "eG": -0.097,
+   "d_host_kpc": 281.36
+  },
+  {
+   "name": "T185: And XXIII",
+   "key": "andromeda_23",
+   "host": "M31",
+   "eH1": 0.08,
+   "eG": -0.438,
+   "d_host_kpc": 126.91
+  },
+  {
+   "name": "T185: And XXI",
+   "key": "andromeda_21",
+   "host": "M31",
+   "eH1": -0.1,
+   "eG": -0.667,
+   "d_host_kpc": 121.55
+  },
+  {
+   "name": "T185: And XXV",
+   "key": "andromeda_25",
+   "host": "M31",
+   "eH1": -0.243,
+   "eG": -0.728,
+   "d_host_kpc": 84.08
+  }
+ ],
+ "Andromeda 11 (primary)": {
+  "eH1": {
+   "n": 11,
+   "spearman": 0.145,
+   "p_one_sided": 0.3316
+  },
+  "eG": {
+   "n": 11,
+   "spearman": 0.227,
+   "p_one_sided": 0.2475
+  }
+ },
+ "all 19": {
+  "eH1": {
+   "n": 19,
+   "spearman": 0.03,
+   "p_one_sided": 0.4595
+  },
+  "eG": {
+   "n": 19,
+   "spearman": -0.03,
+   "p_one_sided": 0.5563
+  }
+ },
+ "Milky Way 8": {
+  "eH1": {
+   "n": 8,
+   "spearman": 0.095,
+   "p_one_sided": 0.4241
+  },
+  "eG": {
+   "n": 8,
+   "spearman": -0.214,
+   "p_one_sided": 0.7136
+  }
+ },
+ "mark": "NONE SEEN"
+}

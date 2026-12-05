@@ -1,0 +1,13 @@
+PROTOCOL T188 (session SA73, 4 December 2026, written at 16:28 PST, before any score). The other explanation for T185's
+low Andromeda densities: tides. If the host's tides lowered the central densities, dwarfs nearer their host should lie
+lower. Known before writing: T185-T187's residuals (not yet compared with any distance).
+
+Tidal proxy: the present-day 3D distance to the host, distance_host in the paper's own LVDB file (no other source).
+Residuals at 150 pc: e = log10(rho_obs / rho_pred) for the history recipe with each dwarf's own time (H1, as T186 and
+T187) and for the formula's cusps (G).
+Sets: the 11 Andromeda dwarf spheroidals of T185 (primary); all 19 (with Read, Walker and Steger's eight Milky Way
+dwarfs), reported.
+Statistic: Spearman rank correlation of e with log distance_host; one-sided permutation p for a positive correlation
+(nearer dwarfs lower), 10,000 permutations, seed 20261204.
+Marks (primary, H1 on the 11): TIDAL SIGNAL if rho > 0 and p < 0.05; NONE SEEN otherwise. The present-day distance is a
+weak stand-in for the closest approach and 11 dwarfs give little power, so NONE SEEN would not rule tides out.
