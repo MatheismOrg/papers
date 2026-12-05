@@ -1,0 +1,36 @@
+PROTOCOL T182 (session SA73, 4 December 2026, written at 15:58 PST, after reading the table captions, column headers and
+method text of the two data papers, and before reading any of their numbers or making any score). The paper's ninth
+forecast (Table 11; Note S11), tested again on two samples independent of T181's.
+
+Forecast 9: on at least ten gas-poor dwarf galaxies in none of the paper's samples, each with a stellar mass, a
+half-light radius and a dynamical mass at or inside that radius, the formula with every coefficient frozen has a lower
+error than the same halos with self-interaction of 1 cm^2/g, with a paired bootstrap range that excludes zero; if the
+self-interacting halos have the lower error, the forecast fails. Its first test (T181, 35 Virgo dwarf early types)
+failed as worded; that verdict stands whatever follows. These are further tests of the same statement.
+
+Sample A, ultra-diffuse galaxies: Gannon et al. (2024, MNRAS 531, 1856; arXiv:2405.09104), Tables 1 and 2 of the arXiv
+HTML. Every galaxy with a stellar velocity dispersion (sigma_star) that has both an upper and a lower error (no upper
+limits; dispersions of globular clusters alone are not used), a stellar mass, a semi-major half-light radius and an
+axis ratio b/a. Left out: any galaxy in the paper's 85 dwarfs (matched by name, e.g. Andromeda XIX) or in T181's
+SMAKCED list, and any that the catalogue's notes call star-forming or HI-detected or with emission lines. Radius
+circularized, R_e sqrt(b/a); distance as listed.
+
+Sample B, Fornax cluster dwarfs: SAMI-Fornax Dwarfs Survey II (Eftekhari et al. 2022, MNRAS 517, 4714;
+arXiv:2209.05525), Table 1 (r-band R_e in arcsec along the major axis and axis ratio q, from the FDS catalogue) and
+Table 5 (class, sigma_e from spectra summed in a 15 arcsec aperture, log stellar mass within R_e from Taylor et al.
+2011). Early-type dwarfs only (the FDS class; the irregulars are gas-rich), leaving out any named in the text with
+emission lines (FCC 33, 181, 263). Distance 19.7 Mpc (the paper's). M* = 2 x the stellar mass within R_e; radius
+circularized, R_e sqrt(q).
+
+Construction and models, as T181 (and the paper's dwarfs): r = 4/3 R_e; g_obs = 3 sigma^2 / r; g_bar = G (M*/2) / r^2.
+Formula: harness_T61 MOGF0IESBC frozen (A, B, C 11.7481, 0.8178, -0.7119; M_t 11.339; t 0.1501, kappa 0.6229) with
+M_p = M* (gas-poor), z = 0, no subhalo factor. Self-interaction: the halo of the formula without its core
+(harness_T64), the isothermal Jeans model of sidm46.py with sigma/m = 1 / (1 + (v/344 km/s)^2) cm^2/g, t_age 10 Gyr,
+Plummer baryons of scale R_e. Also reported, not marked: MOND's relation (published a0, no external field) and
+standard halos.
+
+Score: e = log10(g_obs / g_pred) per galaxy; rms; paired bootstrap of rms(formula) - rms(SIDM), 20,000 draws, seed
+20261204. Marks per sample (the forecast's own): holds if the formula's rms is lower and the 95 percent range excludes
+zero; fails if the self-interacting halos have the lower rms; otherwise undecided. Summary, declared now: the pooled
+set of T181's 35 and samples A and B (a galaxy in two samples counted once, first sample kept), same marks. Check, not
+marked: semi-major radii instead of circularized ones. All samples, counts and flags are reported whatever they show.

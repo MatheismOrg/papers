@@ -1,0 +1,122 @@
+{
+ "V_SMAKCED (T181, reproduced)": {
+  "n": 35,
+  "formula minus MOND": {
+   "diff": 0.0041,
+   "ci95": [
+    -0.0085,
+    0.0162
+   ]
+  },
+  "formula minus standard": {
+   "diff": 0.0046,
+   "ci95": [
+    -0.0052,
+    0.0129
+   ]
+  },
+  "formula minus SIDM": {
+   "diff": 0.0018,
+   "ci95": [
+    -0.0151,
+    0.0172
+   ]
+  }
+ },
+ "A_UDG": {
+  "n": 15,
+  "formula minus MOND": {
+   "diff": 0.0654,
+   "ci95": [
+    -0.0024,
+    0.116
+   ]
+  },
+  "formula minus standard": {
+   "diff": -0.0505,
+   "ci95": [
+    -0.0788,
+    -0.0163
+   ]
+  },
+  "formula minus SIDM": {
+   "diff": 0.0,
+   "ci95": [
+    0.0,
+    0.0001
+   ]
+  }
+ },
+ "B_Fornax": {
+  "n": 30,
+  "formula minus MOND": {
+   "diff": 0.0124,
+   "ci95": [
+    -0.0087,
+    0.0302
+   ]
+  },
+  "formula minus standard": {
+   "diff": -0.0059,
+   "ci95": [
+    -0.0125,
+    0.0008
+   ]
+  },
+  "formula minus SIDM": {
+   "diff": -0.026,
+   "ci95": [
+    -0.0624,
+    0.0091
+   ]
+  }
+ },
+ "pooled": {
+  "n": 80,
+  "formula minus MOND": {
+   "diff": 0.0249,
+   "ci95": [
+    0.003,
+    0.0445
+   ]
+  },
+  "formula minus standard": {
+   "diff": -0.0165,
+   "ci95": [
+    -0.0278,
+    -0.004
+   ]
+  },
+  "formula minus SIDM": {
+   "diff": -0.0092,
+   "ci95": [
+    -0.0249,
+    0.0046
+   ]
+  }
+ },
+ "pooled without A (UDGs)": {
+  "n": 65,
+  "formula minus MOND": {
+   "diff": 0.0086,
+   "ci95": [
+    -0.0041,
+    0.0202
+   ]
+  },
+  "formula minus standard": {
+   "diff": -0.0014,
+   "ci95": [
+    -0.0069,
+    0.0043
+   ]
+  },
+  "formula minus SIDM": {
+   "diff": -0.0139,
+   "ci95": [
+    -0.0368,
+    0.0077
+   ]
+  }
+ }
+}

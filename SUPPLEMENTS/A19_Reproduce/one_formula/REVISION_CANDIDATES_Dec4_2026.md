@@ -93,3 +93,9 @@ the ranking is robust. Revision: candidate for the cluster branch, reported sepa
   (SMAKCED): formula 0.190 dex against 0.189; fails as worded by 0.002 (95 percent -0.015 to +0.017); the cores center
   the mean (formula overshoots by 0.05 dex) but the scatter swamps it. Report the formal failure and its lack of power
   (T181). 8/10.
+- Forecast 9, further tests (T182): 30 Fornax early-type dwarfs (SAMI-Fornax II): cusps better by 0.026 dex, range
+  -0.062 to +0.009, undecided; 15 UDGs (Gannon et al. 2024): an exact tie, because their measured radius lies near or
+  outside the self-interaction core, where the enclosed mass is the cold halo's; pooled with T181 (80): -0.009, range
+  -0.025 to +0.005, undecided. Restate forecast 9 to require compact dwarfs (radius well inside the core) and about 60
+  galaxies. 8/10. Look: MOND's relation (no external field) has the lowest error on the 80 (formula minus MOND +0.025,
+  +0.003 to +0.045), driven by the UDGs, which every model overshoots (formula by 0.28 dex); state as a limit. 7/10.
