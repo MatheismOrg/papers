@@ -1,0 +1,593 @@
+{
+ "table1": {
+  "caption": "Table 1: Properties of the dE galaxy sample. The galaxy types are from taken from the NASA Extragalactic Database (NED), with the exception NGC 1023_18, which is classified in Trentham & Tully (2009). The distances of the two galaxy groups are taken from Brodie et al. ( 2011 ) . Where available, surface brightness fluctuation distances are provided for dEs in the Virgo Cluster, otherwise the surface brightness fluctuation distance to M87 from Blakeslee et al. ( 2009 ) is used. The R -band magnitudes are described in Section 3.4 . The half-light radii for dwarfs in the NGC 1023 and NGC 1407 groups are measured in this work, and taken from Janz & Lisker (2008) for the Virgo Cluster objects. The effective radius in kpc is calculated using the distance provided in the table. The last column lists the S\u00e9rsic index n of our surface brightness fits.",
+  "rows": [
+   [
+    "Galaxy",
+    "Other name",
+    "Type",
+    "Dist.",
+    "R",
+    "R e",
+    "R e",
+    "n"
+   ],
+   [
+    "",
+    "",
+    "",
+    "(Mpc)",
+    "(mag)",
+    "( {}^{{}^{\\prime\\prime}} )",
+    "(kpc)",
+    ""
+   ],
+   [
+    "NGC 1023_11",
+    "UGC 2165",
+    "dE",
+    "11.1",
+    "13.70",
+    "17.6",
+    "0.95",
+    "1.0"
+   ],
+   [
+    "NGC 1023_14",
+    "UGC 1807",
+    "Im",
+    "11.1",
+    "14.38",
+    "22.8",
+    "1.23",
+    "1.4"
+   ],
+   [
+    "NGC 1023_18",
+    "\u2026",
+    "dE/I",
+    "11.1",
+    "14.92",
+    "19.4",
+    "1.04",
+    "1.6"
+   ],
+   [
+    "NGC 1407_13",
+    "ESO 548-G79",
+    "dE",
+    "26.8",
+    "13.03",
+    "14.9",
+    "1.93",
+    "1.9"
+   ],
+   [
+    "NGC 1407_36",
+    "LEDA074838",
+    "dE",
+    "26.8",
+    "15.33",
+    "8.5",
+    "1.11",
+    "1.4"
+   ],
+   [
+    "NGC 1407_37",
+    "LSBG F548-012",
+    "dE",
+    "26.8",
+    "15.52",
+    "11.6",
+    "1.50",
+    "1.1"
+   ],
+   [
+    "NGC 1407_43",
+    "LSBG F549-023",
+    "dE",
+    "26.8",
+    "16.40",
+    "8.4",
+    "1.10",
+    "0.9"
+   ],
+   [
+    "NGC 1407_47",
+    "LSBG F549-038",
+    "dE",
+    "26.8",
+    "16.70",
+    "6.3",
+    "0.83",
+    "1.3"
+   ],
+   [
+    "NGC 1407_48",
+    "LSBG F548-026",
+    "dE",
+    "26.8",
+    "16.67",
+    "6.7",
+    "0.87",
+    "0.9"
+   ],
+   [
+    "VCC 50",
+    "\u2026",
+    "dE2",
+    "16.7",
+    "14.89",
+    "12.5",
+    "0.99",
+    "0.9"
+   ],
+   [
+    "VCC 158",
+    "UGC 07269",
+    "dE3",
+    "16.7",
+    "14.61",
+    "20.9",
+    "1.66",
+    "1.2"
+   ],
+   [
+    "VCC 538",
+    "NGC 4309A",
+    "E0",
+    "23.0\\pm 0.9",
+    "14.90",
+    "4.8",
+    "0.54",
+    "2.3"
+   ],
+   [
+    "VCC 1151",
+    "NGC 4472 DW02",
+    "dE0",
+    "16.7",
+    "15.29",
+    "17.5",
+    "1.39",
+    "1.2"
+   ],
+   [
+    "VCC 1199",
+    "\u2026",
+    "E2",
+    "16.3\\pm 1.5",
+    "14.91",
+    "3.4",
+    "0.27",
+    "2.9"
+   ],
+   [
+    "VCC 1440",
+    "IC 0798",
+    "E0",
+    "16.1\\pm 0.6",
+    "13.55",
+    "6.9",
+    "0.54",
+    "4.8"
+   ],
+   [
+    "VCC 1627",
+    "\u2026",
+    "E0",
+    "15.6\\pm 1.6",
+    "13.92",
+    "3.7",
+    "0.28",
+    "2.0"
+   ],
+   [
+    "VCC 1896",
+    "\u2026",
+    "dSB0",
+    "16.7",
+    "13.82",
+    "14.6",
+    "1.16",
+    "1.2"
+   ],
+   [
+    "VCC 1993",
+    "\u2026",
+    "E0",
+    "16.6\\pm 0.5",
+    "14.28",
+    "10.7",
+    "0.86",
+    "4.6"
+   ]
+  ]
+ },
+ "table3": {
+  "caption": "Table 3: Velocity measurements for the dEs targeted in this work. \\sigma_{ap} is the velocity dispersion measured from the full slit aperture. The values of \\sigma_{ap} are calculated from 3 regions: CaT, H \\alpha , and the Mg, Fe lines. Heliocentric corrections have been applied to all recessional velocities. The velocity dispersions for VCC 50, VCC 158, and NGC 1407_47 are flagged as upper limits due to their spectra having low S/N <10 and measured velocity dispersions comparable to the instrumental resolution for their observational setup.",
+  "rows": [
+   [
+    "Galaxy Name",
+    "Galaxy \\sigma_{ap}",
+    "Recession Velocity"
+   ],
+   [
+    "",
+    "(km s -1 )",
+    "(km s -1 )"
+   ],
+   [
+    "NGC 1023_11",
+    "31.6\\pm 5.4",
+    "699\\pm 8"
+   ],
+   [
+    "NGC 1023_14",
+    "\u2026",
+    "594\\pm 24"
+   ],
+   [
+    "NGC 1023_18",
+    "22.5\\pm 7.9",
+    "438\\pm 8"
+   ],
+   [
+    "NGC 1407_13",
+    "60.8\\pm 5.9",
+    "2002\\pm 7"
+   ],
+   [
+    "NGC 1407_36",
+    "25.0\\pm 5.5",
+    "1726\\pm 9"
+   ],
+   [
+    "NGC 1407_37",
+    "28.1\\pm 8.0",
+    "1476\\pm 14"
+   ],
+   [
+    "NGC 1407_43",
+    "\u2026",
+    "1684\\pm 7"
+   ],
+   [
+    "NGC 1407_47",
+    "<24.3\\pm 5.2",
+    "1349\\pm 12"
+   ],
+   [
+    "NGC 1407_48",
+    "26.5\\pm 5.1",
+    "1372\\pm 8"
+   ],
+   [
+    "VCC 50",
+    "<13.5\\pm 5.9",
+    "1220\\pm 11"
+   ],
+   [
+    "VCC 158",
+    "<16.1\\pm 5.4",
+    "1083\\pm 6"
+   ],
+   [
+    "VCC 538",
+    "29.2\\pm 5.2",
+    "743\\pm 5"
+   ],
+   [
+    "VCC 1151",
+    "\u2026",
+    "630\\pm 8"
+   ],
+   [
+    "VCC 1199",
+    "58.7\\pm 6.1",
+    "1395\\pm 8"
+   ],
+   [
+    "VCC 1440",
+    "38.0\\pm 6.5",
+    "431\\pm 5"
+   ],
+   [
+    "VCC 1627",
+    "49.1\\pm 6.2",
+    "294\\pm 5"
+   ],
+   [
+    "VCC 1896",
+    "22.4\\pm 6.5",
+    "1867\\pm 8"
+   ],
+   [
+    "VCC 1993",
+    "23.3\\pm 6.1",
+    "875\\pm 6"
+   ]
+  ]
+ },
+ "table5": {
+  "caption": "Table 5: Stellar and dynamical masses for dEs in four environments: the NGC 1023 group, the NGC 1407 group, the Virgo Cluster, and the Perseus Cluster. Stellar masses were calculated using the Maraston ( 2005 ) models assuming a Kroupa IMF, a fixed metallicity [Z/H] =-0.33 , and three mean stellar ages: 10 Gyr, 5 Gyr, and 3 Gyr. All values are determined out to 1 R_{e} , and the stellar and dynamical masses are therefore half-light masses. The values of M_{R} , M_{\\star} and M_{dyn} are calculated using the distances listed in Table 1 . Also included are three dEs in the Perseus Cluster with esi spectroscopy first presented in Penny et al. ( 2014b ) , at an assumed distance of 70 Mpc.",
+  "rows": [
+   [
+    "Galaxy",
+    "M_{R}",
+    "\\sigma_{0}",
+    "M_{dyn}",
+    "M_{\\star} (10 Gyr)",
+    "M_{\\star} (5 Gyr)",
+    "M_{\\star} (3 Gyr)",
+    "M_{dyn}/M_{\\star}",
+    "M_{dyn}/M_{\\star}",
+    "M_{dyn}/M_{\\star}"
+   ],
+   [
+    "",
+    "(mag)",
+    "(km s -1 )",
+    "( \\times 10^{8} M \u2299 )",
+    "( \\times 10^{8} M \u2299 )",
+    "( \\times 10^{8} M \u2299 )",
+    "( \\times 10^{8} M \u2299 )",
+    "(10 Gyr)",
+    "(5 Gyr)",
+    "(3 Gyr)"
+   ],
+   [
+    "NGC 1023_11",
+    "-16.53\\pm 0.21",
+    "34.6",
+    "17.2\\pm 4.3",
+    "3.6\\pm 0.6",
+    "2.1\\pm 0.4",
+    "1.3\\pm 0.4",
+    "4.8\\pm 1.5",
+    "8.3\\pm 3.3",
+    "12.9\\pm 4.8"
+   ],
+   [
+    "NGC 1023_14",
+    "-15.85\\pm 0.21",
+    "\u2026",
+    "\u2026",
+    "1.9\\pm 0.4",
+    "1.1\\pm 0.2",
+    "0.7\\pm 0.2",
+    "\u2026",
+    "\u2026",
+    "\u2026"
+   ],
+   [
+    "NGC 1023_18",
+    "-15.31\\pm 0.21",
+    "23.8",
+    "8.9\\pm 4.3",
+    "1.2\\pm 0.3",
+    "0.7\\pm 0.2",
+    "0.4\\pm 0.2",
+    "7.7\\pm 4.3",
+    "13.2\\pm 9.1",
+    "20.5\\pm 10.4"
+   ],
+   [
+    "NGC 1407_13",
+    "-19.11\\pm 0.26",
+    "65.9",
+    "126.7\\pm 22.3",
+    "38.4\\pm 7.9",
+    "22.4\\pm 5.3",
+    "14.4\\pm 4.7",
+    "3.3\\pm 0.9",
+    "5.7\\pm 2.2",
+    "8.8\\pm 2.5"
+   ],
+   [
+    "NGC 1407_36",
+    "-16.81\\pm 0.26",
+    "26.1",
+    "11.4\\pm 3.7",
+    "4.6\\pm 1.0",
+    "2.7\\pm 0.6",
+    "1.7\\pm 0.6",
+    "2.5\\pm 0.9",
+    "4.2\\pm 2.0",
+    "6.6\\pm 2.6"
+   ],
+   [
+    "NGC 1407_37",
+    "-16.62\\pm 0.26",
+    "29.9",
+    "20.3\\pm 8.1",
+    "3.9\\pm 0.8",
+    "2.3\\pm 0.5",
+    "1.5\\pm 0.5",
+    "5.2\\pm 2.3",
+    "9.0\\pm 4.8",
+    "13.9\\pm 4.3"
+   ],
+   [
+    "NGC 1407_43",
+    "-15.74\\pm 0.26",
+    "\u2026",
+    "\u2026",
+    "1.7\\pm 0.4",
+    "1.0\\pm 0.2",
+    "0.7\\pm 0.1",
+    "\u2026",
+    "\u2026",
+    "\u2026"
+   ],
+   [
+    "NGC 1407_47",
+    "-15.44\\pm 0.26",
+    "<24.9",
+    "<7.8\\pm 2.5",
+    "1.3\\pm 0.3",
+    "0.8\\pm 0.2",
+    "0.5\\pm 0.2",
+    "<5.9\\pm 2.3",
+    "<10.2\\pm 4.9",
+    "<15.9\\pm 10.1"
+   ],
+   [
+    "NGC 1407_48",
+    "-15.47\\pm 0.26",
+    "25.2",
+    "8.4\\pm 2.6",
+    "1.3\\pm 0.3",
+    "0.8\\pm 0.2",
+    "0.5\\pm 0.2",
+    "6.2\\pm 2.3",
+    "10.7\\pm 5.0",
+    "16.6\\pm 10.5"
+   ],
+   [
+    "VCC 50",
+    "-16.22\\pm 0.09",
+    "<14.6",
+    "<3.2\\pm 1.9",
+    "2.7\\pm 0.3",
+    "1.6\\pm 0.2",
+    "1.0\\pm 0.2",
+    "<1.2\\pm 0.7",
+    "<2.0\\pm 1.3",
+    "<3.2\\pm 2.1"
+   ],
+   [
+    "VCC 158",
+    "-16.50\\pm 0.09",
+    "<18.6",
+    "<8.7\\pm 3.7",
+    "3.5\\pm 0.4",
+    "2.0\\pm 0.3",
+    "1.3\\pm 0.2",
+    "<2.5\\pm 1.1",
+    "<4.3\\pm 2.0",
+    "<6.7\\pm 3.5"
+   ],
+   [
+    "VCC 538",
+    "-16.91\\pm 0.09",
+    "33.7",
+    "9.3\\pm 2.3",
+    "5.1\\pm 0.6",
+    "2.9\\pm 0.4",
+    "1.9\\pm 0.4",
+    "1.8\\pm 0.5",
+    "3.1\\pm 1.0",
+    "4.9\\pm 2.0"
+   ],
+   [
+    "VCC 1151",
+    "-15.80\\pm 0.10",
+    "\u2026",
+    "\u2026",
+    "1.8\\pm 0.1",
+    "1.1\\pm 0.2",
+    "0.7\\pm 0.1",
+    "\u2026",
+    "\u2026",
+    "\u2026"
+   ],
+   [
+    "VCC 1199",
+    "-16.15\\pm 0.20",
+    "58.4",
+    "13.9\\pm 2.7",
+    "2.5\\pm 0.5",
+    "1.5\\pm 0.3",
+    "0.9\\pm 0.3",
+    "5.5\\pm 1.5",
+    "9.5\\pm 3.4",
+    "14.8\\pm 7.6"
+   ],
+   [
+    "VCC 1440",
+    "-17.48\\pm 0.09",
+    "39.6",
+    "12.8\\pm 3.4",
+    "8.6\\pm 1.0",
+    "5.0\\pm 0.7",
+    "3.2\\pm 0.6",
+    "1.5\\pm 0.4",
+    "2.6\\pm 0.8",
+    "4.0\\pm 1.6"
+   ],
+   [
+    "VCC 1627",
+    "-17.05\\pm 0.22",
+    "49.2",
+    "10.2\\pm 2.2",
+    "5.7\\pm 1.1",
+    "3.3\\pm 0.7",
+    "2.2\\pm 0.6",
+    "1.8\\pm 0.5",
+    "3.1\\pm 1.2",
+    "4.8\\pm 2.6"
+   ],
+   [
+    "VCC 1896",
+    "-17.29\\pm 0.09",
+    "24.6",
+    "10.6\\pm 4.2",
+    "7.2\\pm 0.8",
+    "4.2\\pm 0.6",
+    "2.7\\pm 0.5",
+    "1.5\\pm 0.6",
+    "2.5\\pm 1.1",
+    "3.9\\pm 2.0"
+   ],
+   [
+    "VCC 1993",
+    "-16.82\\pm 0.08",
+    "25.1",
+    "8.2\\pm 3.0",
+    "4.7\\pm 0.5",
+    "2.7\\pm 0.3",
+    "1.7\\pm 0.3",
+    "1.8\\pm 0.7",
+    "3.0\\pm 1.2",
+    "4.7\\pm 2.2"
+   ],
+   [
+    "CGW 38",
+    "-17.21\\pm 0.04",
+    "36.4",
+    "10.63\\pm 2.5",
+    "6.7\\pm 0.8",
+    "3.9\\pm 0.3",
+    "2.5\\pm 0.2",
+    "1.6\\pm 0.4",
+    "2.7\\pm 0.7",
+    "4.3\\pm 1.1"
+   ],
+   [
+    "CGW 39",
+    "-16.92\\pm 0.04",
+    "25.7",
+    "9.5\\pm 4.5",
+    "5.1\\pm 0.9",
+    "3.0\\pm 0.3",
+    "1.9\\pm 0.1",
+    "1.9\\pm 0.6",
+    "3.2\\pm 1.0",
+    "5.0\\pm 1.5"
+   ],
+   [
+    "SA426_002",
+    "-17.43\\pm 0.03",
+    "33.4",
+    "35.4\\pm 11.5",
+    "8.2\\pm 0.6",
+    "4.8\\pm 0.3",
+    "3.1\\pm 0.2",
+    "4.3\\pm 1.1",
+    "7.4\\pm 1.8",
+    "11.5\\pm 2.8"
+   ]
+  ]
+ }
+}

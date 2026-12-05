@@ -1,0 +1,1504 @@
+{
+ "primary (sigma_0, M* 5 Gyr)": {
+  "selection": {
+   "listed": 21,
+   "no_Re": [
+    "CGW 38",
+    "CGW 39",
+    "SA426_002"
+   ],
+   "no_dispersion": [
+    "NGC 1023_14",
+    "NGC 1407_43",
+    "NGC 1407_47",
+    "VCC 50",
+    "VCC 158",
+    "VCC 1151"
+   ],
+   "in_SMAKCED": [],
+   "above_mass_cut": [],
+   "compact_ellipticals_dropped": []
+  },
+  "n_D": 12,
+  "D alone": {
+   "n": 12,
+   "rms": {
+    "formula": 0.3606,
+    "SIDM 1 cm2/g": 0.4242,
+    "standard halos": 0.3726,
+    "MOND (no external field)": 0.3577
+   },
+   "mean": {
+    "formula": 0.2699,
+    "SIDM 1 cm2/g": 0.3452,
+    "standard halos": 0.2787,
+    "MOND (no external field)": 0.2865
+   },
+   "formula_minus_SIDM": {
+    "diff": -0.0637,
+    "ci95": [
+     -0.08,
+     -0.0463
+    ]
+   },
+   "verdict": "holds",
+   "flags": {
+    "ok": 12
+   },
+   "logMstar_range": [
+    7.845,
+    9.35
+   ],
+   "formula minus MOND (no external field)": {
+    "diff": 0.0029,
+    "ci95": [
+     -0.0458,
+     0.0334
+    ]
+   },
+   "formula minus standard halos": {
+    "diff": -0.012,
+    "ci95": [
+     -0.0212,
+     0.0016
+    ]
+   },
+   "fraction r inside r1": 1.0,
+   "galaxies": [
+    {
+     "name": "NGC 1023_11",
+     "sample": "D_Penny",
+     "sigma": 34.6,
+     "logMstar": 8.322,
+     "Re_kpc": 0.95,
+     "type": "dE",
+     "logM_halo": 10.742,
+     "c": 11.21,
+     "r1_kpc": 3.481,
+     "flag": "ok",
+     "e_formula": 0.3511,
+     "e_SIDM": 0.4433,
+     "e_standard": 0.3594,
+     "e_MOND": 0.3851
+    },
+    {
+     "name": "NGC 1023_18",
+     "sample": "D_Penny",
+     "sigma": 23.8,
+     "logMstar": 7.845,
+     "Re_kpc": 1.04,
+     "type": "dE/I",
+     "logM_halo": 10.323,
+     "c": 12.36,
+     "r1_kpc": 2.194,
+     "flag": "ok",
+     "e_formula": 0.1847,
+     "e_SIDM": 0.2137,
+     "e_standard": 0.1349,
+     "e_MOND": 0.326
+    },
+    {
+     "name": "NGC 1407_13",
+     "sample": "D_Penny",
+     "sigma": 65.9,
+     "logMstar": 9.35,
+     "Re_kpc": 1.93,
+     "type": "dE",
+     "logM_halo": 11.38,
+     "c": 9.66,
+     "r1_kpc": 6.882,
+     "flag": "ok",
+     "e_formula": 0.4034,
+     "e_SIDM": 0.4522,
+     "e_standard": 0.4435,
+     "e_MOND": 0.3965
+    },
+    {
+     "name": "NGC 1407_36",
+     "sample": "D_Penny",
+     "sigma": 26.1,
+     "logMstar": 8.431,
+     "Re_kpc": 1.11,
+     "type": "dE",
+     "logM_halo": 10.785,
+     "c": 11.1,
+     "r1_kpc": 3.651,
+     "flag": "ok",
+     "e_formula": 0.0462,
+     "e_SIDM": 0.1223,
+     "e_standard": 0.054,
+     "e_MOND": 0.0874
+    },
+    {
+     "name": "NGC 1407_37",
+     "sample": "D_Penny",
+     "sigma": 29.9,
+     "logMstar": 8.362,
+     "Re_kpc": 1.5,
+     "type": "dE",
+     "logM_halo": 10.638,
+     "c": 11.48,
+     "r1_kpc": 3.1,
+     "flag": "ok",
+     "e_formula": 0.156,
+     "e_SIDM": 0.1801,
+     "e_standard": 0.1331,
+     "e_MOND": 0.258
+    },
+    {
+     "name": "NGC 1407_48",
+     "sample": "D_Penny",
+     "sigma": 25.2,
+     "logMstar": 7.903,
+     "Re_kpc": 0.87,
+     "type": "dE",
+     "logM_halo": 10.425,
+     "c": 12.07,
+     "r1_kpc": 2.458,
+     "flag": "ok",
+     "e_formula": 0.241,
+     "e_SIDM": 0.3098,
+     "e_standard": 0.216,
+     "e_MOND": 0.3381
+    },
+    {
+     "name": "VCC 538",
+     "sample": "D_Penny",
+     "sigma": 33.7,
+     "logMstar": 8.462,
+     "Re_kpc": 0.54,
+     "type": "E0",
+     "logM_halo": 11.029,
+     "c": 10.49,
+     "r1_kpc": 4.675,
+     "flag": "ok",
+     "e_formula": 0.285,
+     "e_SIDM": 0.4035,
+     "e_standard": 0.3153,
+     "e_MOND": 0.2327
+    },
+    {
+     "name": "VCC 1199",
+     "sample": "D_Penny",
+     "sigma": 58.4,
+     "logMstar": 8.176,
+     "Re_kpc": 0.27,
+     "type": "E2",
+     "logM_halo": 11.005,
+     "c": 10.54,
+     "r1_kpc": 4.489,
+     "flag": "ok",
+     "e_formula": 0.8753,
+     "e_SIDM": 0.9847,
+     "e_standard": 0.9002,
+     "e_MOND": 0.8054
+    },
+    {
+     "name": "VCC 1440",
+     "sample": "D_Penny",
+     "sigma": 39.6,
+     "logMstar": 8.699,
+     "Re_kpc": 0.54,
+     "type": "E0",
+     "logM_halo": 11.223,
+     "c": 10.02,
+     "r1_kpc": 5.715,
+     "flag": "ok",
+     "e_formula": 0.2764,
+     "e_SIDM": 0.3627,
+     "e_standard": 0.307,
+     "e_MOND": 0.2201
+    },
+    {
+     "name": "VCC 1627",
+     "sample": "D_Penny",
+     "sigma": 49.2,
+     "logMstar": 8.519,
+     "Re_kpc": 0.28,
+     "type": "E0",
+     "logM_halo": 11.275,
+     "c": 9.9,
+     "r1_kpc": 5.923,
+     "flag": "ok",
+     "e_formula": 0.4717,
+     "e_SIDM": 0.5339,
+     "e_standard": 0.4925,
+     "e_MOND": 0.4212
+    },
+    {
+     "name": "VCC 1896",
+     "sample": "D_Penny",
+     "sigma": 24.6,
+     "logMstar": 8.623,
+     "Re_kpc": 1.16,
+     "type": "dSB0",
+     "logM_halo": 10.93,
+     "c": 10.73,
+     "r1_kpc": 4.27,
+     "flag": "ok",
+     "e_formula": -0.0884,
+     "e_SIDM": -0.0082,
+     "e_standard": -0.0686,
+     "e_MOND": -0.0707
+    },
+    {
+     "name": "VCC 1993",
+     "sample": "D_Penny",
+     "sigma": 25.1,
+     "logMstar": 8.431,
+     "Re_kpc": 0.86,
+     "type": "E0",
+     "logM_halo": 10.862,
+     "c": 10.9,
+     "r1_kpc": 3.957,
+     "flag": "ok",
+     "e_formula": 0.0359,
+     "e_SIDM": 0.144,
+     "e_standard": 0.0565,
+     "e_MOND": 0.0374
+    }
+   ]
+  },
+  "SUMMARY 1+ (103 + D)": {
+   "n": 115,
+   "rms": {
+    "formula": 0.3171,
+    "SIDM 1 cm2/g": 0.3367,
+    "standard halos": 0.3223,
+    "MOND (no external field)": 0.3105
+   },
+   "mean": {
+    "formula": 0.0286,
+    "SIDM 1 cm2/g": 0.0969,
+    "standard halos": 0.0518,
+    "MOND (no external field)": 0.0259
+   },
+   "formula_minus_SIDM": {
+    "diff": -0.0196,
+    "ci95": [
+     -0.0346,
+     -0.0059
+    ]
+   },
+   "verdict": "holds",
+   "flags": {
+    "ok": 115
+   },
+   "logMstar_range": [
+    7.521,
+    9.606
+   ],
+   "formula minus MOND (no external field)": {
+    "diff": 0.0066,
+    "ci95": [
+     -0.0028,
+     0.0164
+    ]
+   },
+   "formula minus standard halos": {
+    "diff": -0.0052,
+    "ci95": [
+     -0.0097,
+     -0.0004
+    ]
+   },
+   "fraction r inside r1": 0.991
+  }
+ },
+ "check M* 10 Gyr": {
+  "selection": {
+   "listed": 21,
+   "no_Re": [
+    "CGW 38",
+    "CGW 39",
+    "SA426_002"
+   ],
+   "no_dispersion": [
+    "NGC 1023_14",
+    "NGC 1407_43",
+    "NGC 1407_47",
+    "VCC 50",
+    "VCC 158",
+    "VCC 1151"
+   ],
+   "in_SMAKCED": [],
+   "above_mass_cut": [],
+   "compact_ellipticals_dropped": []
+  },
+  "n_D": 12,
+  "D alone": {
+   "n": 12,
+   "rms": {
+    "formula": 0.2636,
+    "SIDM 1 cm2/g": 0.306,
+    "standard halos": 0.2749,
+    "MOND (no external field)": 0.2548
+   },
+   "mean": {
+    "formula": 0.1468,
+    "SIDM 1 cm2/g": 0.2173,
+    "standard halos": 0.1657,
+    "MOND (no external field)": 0.1435
+   },
+   "formula_minus_SIDM": {
+    "diff": -0.0423,
+    "ci95": [
+     -0.062,
+     -0.0185
+    ]
+   },
+   "verdict": "holds",
+   "flags": {
+    "ok": 12
+   },
+   "logMstar_range": [
+    8.079,
+    9.584
+   ],
+   "formula minus MOND (no external field)": {
+    "diff": 0.0088,
+    "ci95": [
+     -0.0242,
+     0.0282
+    ]
+   },
+   "formula minus standard halos": {
+    "diff": -0.0112,
+    "ci95": [
+     -0.0207,
+     0.0015
+    ]
+   },
+   "fraction r inside r1": 1.0,
+   "galaxies": [
+    {
+     "name": "NGC 1023_11",
+     "sample": "D_Penny",
+     "sigma": 34.6,
+     "logMstar": 8.556,
+     "Re_kpc": 0.95,
+     "type": "dE",
+     "logM_halo": 10.935,
+     "c": 10.72,
+     "r1_kpc": 4.283,
+     "flag": "ok",
+     "e_formula": 0.2519,
+     "e_SIDM": 0.3511,
+     "e_standard": 0.2758,
+     "e_MOND": 0.2506
+    },
+    {
+     "name": "NGC 1023_18",
+     "sample": "D_Penny",
+     "sigma": 23.8,
+     "logMstar": 8.079,
+     "Re_kpc": 1.04,
+     "type": "dE/I",
+     "logM_halo": 10.515,
+     "c": 11.82,
+     "r1_kpc": 2.715,
+     "flag": "ok",
+     "e_formula": 0.1049,
+     "e_SIDM": 0.1595,
+     "e_standard": 0.0834,
+     "e_MOND": 0.1995
+    },
+    {
+     "name": "NGC 1407_13",
+     "sample": "D_Penny",
+     "sigma": 65.9,
+     "logMstar": 9.584,
+     "Re_kpc": 1.93,
+     "type": "dE",
+     "logM_halo": 11.574,
+     "c": 9.24,
+     "r1_kpc": 8.355,
+     "flag": "ok",
+     "e_formula": 0.2754,
+     "e_SIDM": 0.3161,
+     "e_standard": 0.3186,
+     "e_MOND": 0.2523
+    },
+    {
+     "name": "NGC 1407_36",
+     "sample": "D_Penny",
+     "sigma": 26.1,
+     "logMstar": 8.663,
+     "Re_kpc": 1.11,
+     "type": "dE",
+     "logM_halo": 10.976,
+     "c": 10.62,
+     "r1_kpc": 4.483,
+     "flag": "ok",
+     "e_formula": -0.0511,
+     "e_SIDM": 0.0347,
+     "e_standard": -0.027,
+     "e_MOND": -0.0451
+    },
+    {
+     "name": "NGC 1407_37",
+     "sample": "D_Penny",
+     "sigma": 29.9,
+     "logMstar": 8.591,
+     "Re_kpc": 1.5,
+     "type": "dE",
+     "logM_halo": 10.827,
+     "c": 10.99,
+     "r1_kpc": 3.819,
+     "flag": "ok",
+     "e_formula": 0.07,
+     "e_SIDM": 0.1138,
+     "e_standard": 0.072,
+     "e_MOND": 0.1318
+    },
+    {
+     "name": "NGC 1407_48",
+     "sample": "D_Penny",
+     "sigma": 25.2,
+     "logMstar": 8.114,
+     "Re_kpc": 0.87,
+     "type": "dE",
+     "logM_halo": 10.598,
+     "c": 11.59,
+     "r1_kpc": 2.972,
+     "flag": "ok",
+     "e_formula": 0.1661,
+     "e_SIDM": 0.2572,
+     "e_standard": 0.1623,
+     "e_MOND": 0.222
+    },
+    {
+     "name": "VCC 538",
+     "sample": "D_Penny",
+     "sigma": 33.7,
+     "logMstar": 8.708,
+     "Re_kpc": 0.54,
+     "type": "E0",
+     "logM_halo": 11.23,
+     "c": 10.01,
+     "r1_kpc": 5.757,
+     "flag": "ok",
+     "e_formula": 0.1304,
+     "e_SIDM": 0.2155,
+     "e_standard": 0.161,
+     "e_MOND": 0.0742
+    },
+    {
+     "name": "VCC 1199",
+     "sample": "D_Penny",
+     "sigma": 58.4,
+     "logMstar": 8.398,
+     "Re_kpc": 0.27,
+     "type": "E2",
+     "logM_halo": 11.187,
+     "c": 10.11,
+     "r1_kpc": 5.414,
+     "flag": "ok",
+     "e_formula": 0.7083,
+     "e_SIDM": 0.7835,
+     "e_standard": 0.7304,
+     "e_MOND": 0.6507
+    },
+    {
+     "name": "VCC 1440",
+     "sample": "D_Penny",
+     "sigma": 39.6,
+     "logMstar": 8.934,
+     "Re_kpc": 0.54,
+     "type": "E0",
+     "logM_halo": 11.416,
+     "c": 9.58,
+     "r1_kpc": 6.947,
+     "flag": "ok",
+     "e_formula": 0.1082,
+     "e_SIDM": 0.1621,
+     "e_standard": 0.1357,
+     "e_MOND": 0.0589
+    },
+    {
+     "name": "VCC 1627",
+     "sample": "D_Penny",
+     "sigma": 49.2,
+     "logMstar": 8.756,
+     "Re_kpc": 0.28,
+     "type": "E0",
+     "logM_halo": 11.469,
+     "c": 9.46,
+     "r1_kpc": 7.192,
+     "flag": "ok",
+     "e_formula": 0.2716,
+     "e_SIDM": 0.3069,
+     "e_standard": 0.2881,
+     "e_MOND": 0.2401
+    },
+    {
+     "name": "VCC 1896",
+     "sample": "D_Penny",
+     "sigma": 24.6,
+     "logMstar": 8.857,
+     "Re_kpc": 1.16,
+     "type": "dSB0",
+     "logM_halo": 11.123,
+     "c": 10.26,
+     "r1_kpc": 5.242,
+     "flag": "ok",
+     "e_formula": -0.1958,
+     "e_SIDM": -0.1145,
+     "e_standard": -0.1638,
+     "e_MOND": -0.2078
+    },
+    {
+     "name": "VCC 1993",
+     "sample": "D_Penny",
+     "sigma": 25.1,
+     "logMstar": 8.672,
+     "Re_kpc": 0.86,
+     "type": "E0",
+     "logM_halo": 11.06,
+     "c": 10.41,
+     "r1_kpc": 4.882,
+     "flag": "ok",
+     "e_formula": -0.0787,
+     "e_SIDM": 0.0223,
+     "e_standard": -0.0476,
+     "e_MOND": -0.1053
+    }
+   ]
+  },
+  "SUMMARY 1+ (103 + D)": {
+   "n": 115,
+   "rms": {
+    "formula": 0.307,
+    "SIDM 1 cm2/g": 0.323,
+    "standard halos": 0.3119,
+    "MOND (no external field)": 0.2997
+   },
+   "mean": {
+    "formula": 0.0157,
+    "SIDM 1 cm2/g": 0.0836,
+    "standard halos": 0.04,
+    "MOND (no external field)": 0.011
+   },
+   "formula_minus_SIDM": {
+    "diff": -0.016,
+    "ci95": [
+     -0.0311,
+     -0.0027
+    ]
+   },
+   "verdict": "holds",
+   "flags": {
+    "ok": 115
+   },
+   "logMstar_range": [
+    7.521,
+    9.606
+   ],
+   "formula minus MOND (no external field)": {
+    "diff": 0.0073,
+    "ci95": [
+     -0.0016,
+     0.0169
+    ]
+   },
+   "formula minus standard halos": {
+    "diff": -0.0049,
+    "ci95": [
+     -0.0095,
+     -0.0001
+    ]
+   },
+   "fraction r inside r1": 0.991
+  }
+ },
+ "check M* 3 Gyr": {
+  "selection": {
+   "listed": 21,
+   "no_Re": [
+    "CGW 38",
+    "CGW 39",
+    "SA426_002"
+   ],
+   "no_dispersion": [
+    "NGC 1023_14",
+    "NGC 1407_43",
+    "NGC 1407_47",
+    "VCC 50",
+    "VCC 158",
+    "VCC 1151"
+   ],
+   "in_SMAKCED": [],
+   "above_mass_cut": [],
+   "compact_ellipticals_dropped": []
+  },
+  "n_D": 12,
+  "D alone": {
+   "n": 12,
+   "rms": {
+    "formula": 0.448,
+    "SIDM 1 cm2/g": 0.5236,
+    "standard halos": 0.4543,
+    "MOND (no external field)": 0.4617
+   },
+   "mean": {
+    "formula": 0.3647,
+    "SIDM 1 cm2/g": 0.4398,
+    "standard halos": 0.3605,
+    "MOND (no external field)": 0.4046
+   },
+   "formula_minus_SIDM": {
+    "diff": -0.0757,
+    "ci95": [
+     -0.0994,
+     -0.049
+    ]
+   },
+   "verdict": "holds",
+   "flags": {
+    "ok": 12
+   },
+   "logMstar_range": [
+    7.602,
+    9.158
+   ],
+   "formula minus MOND (no external field)": {
+    "diff": -0.0137,
+    "ci95": [
+     -0.0765,
+     0.0281
+    ]
+   },
+   "formula minus standard halos": {
+    "diff": -0.0063,
+    "ci95": [
+     -0.0184,
+     0.0143
+    ]
+   },
+   "fraction r inside r1": 1.0,
+   "galaxies": [
+    {
+     "name": "NGC 1023_11",
+     "sample": "D_Penny",
+     "sigma": 34.6,
+     "logMstar": 8.114,
+     "Re_kpc": 0.95,
+     "type": "dE",
+     "logM_halo": 10.571,
+     "c": 11.66,
+     "r1_kpc": 2.888,
+     "flag": "ok",
+     "e_formula": 0.4299,
+     "e_SIDM": 0.5049,
+     "e_standard": 0.4195,
+     "e_MOND": 0.5015
+    },
+    {
+     "name": "NGC 1023_18",
+     "sample": "D_Penny",
+     "sigma": 23.8,
+     "logMstar": 7.602,
+     "Re_kpc": 1.04,
+     "type": "dE/I",
+     "logM_halo": 10.123,
+     "c": 12.94,
+     "r1_kpc": 1.757,
+     "flag": "ok",
+     "e_formula": 0.2646,
+     "e_SIDM": 0.273,
+     "e_standard": 0.1811,
+     "e_MOND": 0.4551
+    },
+    {
+     "name": "NGC 1407_13",
+     "sample": "D_Penny",
+     "sigma": 65.9,
+     "logMstar": 9.158,
+     "Re_kpc": 1.93,
+     "type": "dE",
+     "logM_halo": 11.221,
+     "c": 10.03,
+     "r1_kpc": 5.835,
+     "flag": "ok",
+     "e_formula": 0.4968,
+     "e_SIDM": 0.5438,
+     "e_standard": 0.5289,
+     "e_MOND": 0.5103
+    },
+    {
+     "name": "NGC 1407_36",
+     "sample": "D_Penny",
+     "sigma": 26.1,
+     "logMstar": 8.23,
+     "Re_kpc": 1.11,
+     "type": "dE",
+     "logM_halo": 10.62,
+     "c": 11.53,
+     "r1_kpc": 3.047,
+     "flag": "ok",
+     "e_formula": 0.1224,
+     "e_SIDM": 0.1811,
+     "e_standard": 0.1114,
+     "e_MOND": 0.1994
+    },
+    {
+     "name": "NGC 1407_37",
+     "sample": "D_Penny",
+     "sigma": 29.9,
+     "logMstar": 8.176,
+     "Re_kpc": 1.5,
+     "type": "dE",
+     "logM_halo": 10.485,
+     "c": 11.9,
+     "r1_kpc": 2.615,
+     "flag": "ok",
+     "e_formula": 0.2224,
+     "e_SIDM": 0.2323,
+     "e_standard": 0.1755,
+     "e_MOND": 0.3582
+    },
+    {
+     "name": "NGC 1407_48",
+     "sample": "D_Penny",
+     "sigma": 25.2,
+     "logMstar": 7.699,
+     "Re_kpc": 0.87,
+     "type": "dE",
+     "logM_halo": 10.257,
+     "c": 12.55,
+     "r1_kpc": 2.042,
+     "flag": "ok",
+     "e_formula": 0.3089,
+     "e_SIDM": 0.3528,
+     "e_standard": 0.2599,
+     "e_MOND": 0.4484
+    },
+    {
+     "name": "VCC 538",
+     "sample": "D_Penny",
+     "sigma": 33.7,
+     "logMstar": 8.279,
+     "Re_kpc": 0.54,
+     "type": "E0",
+     "logM_halo": 10.878,
+     "c": 10.86,
+     "r1_kpc": 3.99,
+     "flag": "ok",
+     "e_formula": 0.3863,
+     "e_SIDM": 0.5255,
+     "e_standard": 0.4129,
+     "e_MOND": 0.3461
+    },
+    {
+     "name": "VCC 1199",
+     "sample": "D_Penny",
+     "sigma": 58.4,
+     "logMstar": 7.954,
+     "Re_kpc": 0.27,
+     "type": "E2",
+     "logM_halo": 10.823,
+     "c": 11.0,
+     "r1_kpc": 3.712,
+     "flag": "ok",
+     "e_formula": 1.0251,
+     "e_SIDM": 1.1733,
+     "e_standard": 1.0503,
+     "e_MOND": 0.9517
+    },
+    {
+     "name": "VCC 1440",
+     "sample": "D_Penny",
+     "sigma": 39.6,
+     "logMstar": 8.505,
+     "Re_kpc": 0.54,
+     "type": "E0",
+     "logM_halo": 11.064,
+     "c": 10.4,
+     "r1_kpc": 4.85,
+     "flag": "ok",
+     "e_formula": 0.3998,
+     "e_SIDM": 0.5128,
+     "e_standard": 0.4305,
+     "e_MOND": 0.3459
+    },
+    {
+     "name": "VCC 1627",
+     "sample": "D_Penny",
+     "sigma": 49.2,
+     "logMstar": 8.342,
+     "Re_kpc": 0.28,
+     "type": "E0",
+     "logM_halo": 11.13,
+     "c": 10.24,
+     "r1_kpc": 5.113,
+     "flag": "ok",
+     "e_formula": 0.6104,
+     "e_SIDM": 0.697,
+     "e_standard": 0.634,
+     "e_MOND": 0.5479
+    },
+    {
+     "name": "VCC 1896",
+     "sample": "D_Penny",
+     "sigma": 24.6,
+     "logMstar": 8.431,
+     "Re_kpc": 1.16,
+     "type": "dSB0",
+     "logM_halo": 10.772,
+     "c": 11.13,
+     "r1_kpc": 3.599,
+     "flag": "ok",
+     "e_formula": -0.01,
+     "e_SIDM": 0.0594,
+     "e_standard": -0.0049,
+     "e_MOND": 0.0384
+    },
+    {
+     "name": "VCC 1993",
+     "sample": "D_Penny",
+     "sigma": 25.1,
+     "logMstar": 8.23,
+     "Re_kpc": 0.86,
+     "type": "E0",
+     "logM_halo": 10.697,
+     "c": 11.33,
+     "r1_kpc": 3.311,
+     "flag": "ok",
+     "e_formula": 0.1196,
+     "e_SIDM": 0.2213,
+     "e_standard": 0.1265,
+     "e_MOND": 0.1526
+    }
+   ]
+  },
+  "SUMMARY 1+ (103 + D)": {
+   "n": 115,
+   "rms": {
+    "formula": 0.3285,
+    "SIDM 1 cm2/g": 0.351,
+    "standard halos": 0.333,
+    "MOND (no external field)": 0.3245
+   },
+   "mean": {
+    "formula": 0.0385,
+    "SIDM 1 cm2/g": 0.1068,
+    "standard halos": 0.0603,
+    "MOND (no external field)": 0.0382
+   },
+   "formula_minus_SIDM": {
+    "diff": -0.0225,
+    "ci95": [
+     -0.0379,
+     -0.008
+    ]
+   },
+   "verdict": "holds",
+   "flags": {
+    "ok": 115
+   },
+   "logMstar_range": [
+    7.521,
+    9.606
+   ],
+   "formula minus MOND (no external field)": {
+    "diff": 0.004,
+    "ci95": [
+     -0.0069,
+     0.0148
+    ]
+   },
+   "formula minus standard halos": {
+    "diff": -0.0045,
+    "ci95": [
+     -0.0091,
+     0.0004
+    ]
+   },
+   "fraction r inside r1": 0.991
+  }
+ },
+ "check sigma_ap": {
+  "selection": {
+   "listed": 21,
+   "no_Re": [
+    "CGW 38",
+    "CGW 39",
+    "SA426_002"
+   ],
+   "no_dispersion": [
+    "NGC 1023_14",
+    "NGC 1407_43",
+    "NGC 1407_47",
+    "VCC 50",
+    "VCC 158",
+    "VCC 1151"
+   ],
+   "in_SMAKCED": [],
+   "above_mass_cut": [],
+   "compact_ellipticals_dropped": []
+  },
+  "n_D": 12,
+  "D alone": {
+   "n": 12,
+   "rms": {
+    "formula": 0.342,
+    "SIDM 1 cm2/g": 0.3995,
+    "standard halos": 0.3525,
+    "MOND (no external field)": 0.3377
+   },
+   "mean": {
+    "formula": 0.2241,
+    "SIDM 1 cm2/g": 0.2994,
+    "standard halos": 0.2329,
+    "MOND (no external field)": 0.2407
+   },
+   "formula_minus_SIDM": {
+    "diff": -0.0575,
+    "ci95": [
+     -0.0747,
+     -0.0363
+    ]
+   },
+   "verdict": "holds",
+   "flags": {
+    "ok": 12
+   },
+   "logMstar_range": [
+    7.845,
+    9.35
+   ],
+   "formula minus MOND (no external field)": {
+    "diff": 0.0043,
+    "ci95": [
+     -0.0458,
+     0.0338
+    ]
+   },
+   "formula minus standard halos": {
+    "diff": -0.0105,
+    "ci95": [
+     -0.0196,
+     0.0036
+    ]
+   },
+   "fraction r inside r1": 1.0,
+   "galaxies": [
+    {
+     "name": "NGC 1023_11",
+     "sample": "D_Penny",
+     "sigma": 31.6,
+     "logMstar": 8.322,
+     "Re_kpc": 0.95,
+     "type": "dE",
+     "logM_halo": 10.742,
+     "c": 11.21,
+     "r1_kpc": 3.481,
+     "flag": "ok",
+     "e_formula": 0.2723,
+     "e_SIDM": 0.3645,
+     "e_standard": 0.2806,
+     "e_MOND": 0.3064
+    },
+    {
+     "name": "NGC 1023_18",
+     "sample": "D_Penny",
+     "sigma": 22.5,
+     "logMstar": 7.845,
+     "Re_kpc": 1.04,
+     "type": "dE/I",
+     "logM_halo": 10.323,
+     "c": 12.36,
+     "r1_kpc": 2.194,
+     "flag": "ok",
+     "e_formula": 0.1359,
+     "e_SIDM": 0.1649,
+     "e_standard": 0.0861,
+     "e_MOND": 0.2772
+    },
+    {
+     "name": "NGC 1407_13",
+     "sample": "D_Penny",
+     "sigma": 60.8,
+     "logMstar": 9.35,
+     "Re_kpc": 1.93,
+     "type": "dE",
+     "logM_halo": 11.38,
+     "c": 9.66,
+     "r1_kpc": 6.882,
+     "flag": "ok",
+     "e_formula": 0.3334,
+     "e_SIDM": 0.3822,
+     "e_standard": 0.3736,
+     "e_MOND": 0.3266
+    },
+    {
+     "name": "NGC 1407_36",
+     "sample": "D_Penny",
+     "sigma": 25.0,
+     "logMstar": 8.431,
+     "Re_kpc": 1.11,
+     "type": "dE",
+     "logM_halo": 10.785,
+     "c": 11.1,
+     "r1_kpc": 3.651,
+     "flag": "ok",
+     "e_formula": 0.0088,
+     "e_SIDM": 0.0849,
+     "e_standard": 0.0166,
+     "e_MOND": 0.05
+    },
+    {
+     "name": "NGC 1407_37",
+     "sample": "D_Penny",
+     "sigma": 28.1,
+     "logMstar": 8.362,
+     "Re_kpc": 1.5,
+     "type": "dE",
+     "logM_halo": 10.638,
+     "c": 11.48,
+     "r1_kpc": 3.1,
+     "flag": "ok",
+     "e_formula": 0.1021,
+     "e_SIDM": 0.1261,
+     "e_standard": 0.0791,
+     "e_MOND": 0.2041
+    },
+    {
+     "name": "NGC 1407_48",
+     "sample": "D_Penny",
+     "sigma": 26.5,
+     "logMstar": 7.903,
+     "Re_kpc": 0.87,
+     "type": "dE",
+     "logM_halo": 10.425,
+     "c": 12.07,
+     "r1_kpc": 2.458,
+     "flag": "ok",
+     "e_formula": 0.2847,
+     "e_SIDM": 0.3535,
+     "e_standard": 0.2597,
+     "e_MOND": 0.3818
+    },
+    {
+     "name": "VCC 538",
+     "sample": "D_Penny",
+     "sigma": 29.2,
+     "logMstar": 8.462,
+     "Re_kpc": 0.54,
+     "type": "E0",
+     "logM_halo": 11.029,
+     "c": 10.49,
+     "r1_kpc": 4.675,
+     "flag": "ok",
+     "e_formula": 0.1605,
+     "e_SIDM": 0.279,
+     "e_standard": 0.1908,
+     "e_MOND": 0.1082
+    },
+    {
+     "name": "VCC 1199",
+     "sample": "D_Penny",
+     "sigma": 58.7,
+     "logMstar": 8.176,
+     "Re_kpc": 0.27,
+     "type": "E2",
+     "logM_halo": 11.005,
+     "c": 10.54,
+     "r1_kpc": 4.489,
+     "flag": "ok",
+     "e_formula": 0.8798,
+     "e_SIDM": 0.9891,
+     "e_standard": 0.9046,
+     "e_MOND": 0.8099
+    },
+    {
+     "name": "VCC 1440",
+     "sample": "D_Penny",
+     "sigma": 38.0,
+     "logMstar": 8.699,
+     "Re_kpc": 0.54,
+     "type": "E0",
+     "logM_halo": 11.223,
+     "c": 10.02,
+     "r1_kpc": 5.715,
+     "flag": "ok",
+     "e_formula": 0.2405,
+     "e_SIDM": 0.3269,
+     "e_standard": 0.2712,
+     "e_MOND": 0.1842
+    },
+    {
+     "name": "VCC 1627",
+     "sample": "D_Penny",
+     "sigma": 49.1,
+     "logMstar": 8.519,
+     "Re_kpc": 0.28,
+     "type": "E0",
+     "logM_halo": 11.275,
+     "c": 9.9,
+     "r1_kpc": 5.923,
+     "flag": "ok",
+     "e_formula": 0.47,
+     "e_SIDM": 0.5321,
+     "e_standard": 0.4908,
+     "e_MOND": 0.4195
+    },
+    {
+     "name": "VCC 1896",
+     "sample": "D_Penny",
+     "sigma": 22.4,
+     "logMstar": 8.623,
+     "Re_kpc": 1.16,
+     "type": "dSB0",
+     "logM_halo": 10.93,
+     "c": 10.73,
+     "r1_kpc": 4.27,
+     "flag": "ok",
+     "e_formula": -0.1698,
+     "e_SIDM": -0.0895,
+     "e_standard": -0.1499,
+     "e_MOND": -0.152
+    },
+    {
+     "name": "VCC 1993",
+     "sample": "D_Penny",
+     "sigma": 23.3,
+     "logMstar": 8.431,
+     "Re_kpc": 0.86,
+     "type": "E0",
+     "logM_halo": 10.862,
+     "c": 10.9,
+     "r1_kpc": 3.957,
+     "flag": "ok",
+     "e_formula": -0.0287,
+     "e_SIDM": 0.0794,
+     "e_standard": -0.0082,
+     "e_MOND": -0.0272
+    }
+   ]
+  },
+  "SUMMARY 1+ (103 + D)": {
+   "n": 115,
+   "rms": {
+    "formula": 0.3149,
+    "SIDM 1 cm2/g": 0.3335,
+    "standard halos": 0.3199,
+    "MOND (no external field)": 0.3081
+   },
+   "mean": {
+    "formula": 0.0238,
+    "SIDM 1 cm2/g": 0.0921,
+    "standard halos": 0.047,
+    "MOND (no external field)": 0.0211
+   },
+   "formula_minus_SIDM": {
+    "diff": -0.0186,
+    "ci95": [
+     -0.0337,
+     -0.0049
+    ]
+   },
+   "verdict": "holds",
+   "flags": {
+    "ok": 115
+   },
+   "logMstar_range": [
+    7.521,
+    9.606
+   ],
+   "formula minus MOND (no external field)": {
+    "diff": 0.0068,
+    "ci95": [
+     -0.0027,
+     0.0166
+    ]
+   },
+   "formula minus standard halos": {
+    "diff": -0.005,
+    "ci95": [
+     -0.0095,
+     -0.0002
+    ]
+   },
+   "fraction r inside r1": 0.991
+  }
+ },
+ "check without the two compact ellipticals": {
+  "selection": {
+   "listed": 21,
+   "no_Re": [
+    "CGW 38",
+    "CGW 39",
+    "SA426_002"
+   ],
+   "no_dispersion": [
+    "NGC 1023_14",
+    "NGC 1407_43",
+    "NGC 1407_47",
+    "VCC 50",
+    "VCC 158",
+    "VCC 1151"
+   ],
+   "in_SMAKCED": [],
+   "above_mass_cut": [],
+   "compact_ellipticals_dropped": [
+    "VCC 1199",
+    "VCC 1627"
+   ]
+  },
+  "n_D": 10,
+  "D alone": {
+   "n": 10,
+   "rms": {
+    "formula": 0.239,
+    "SIDM 1 cm2/g": 0.3009,
+    "standard halos": 0.2476,
+    "MOND (no external field)": 0.2663
+   },
+   "mean": {
+    "formula": 0.1891,
+    "SIDM 1 cm2/g": 0.2623,
+    "standard halos": 0.1951,
+    "MOND (no external field)": 0.2211
+   },
+   "formula_minus_SIDM": {
+    "diff": -0.0618,
+    "ci95": [
+     -0.0827,
+     -0.0395
+    ]
+   },
+   "verdict": "holds",
+   "flags": {
+    "ok": 10
+   },
+   "logMstar_range": [
+    7.845,
+    9.35
+   ],
+   "formula minus MOND (no external field)": {
+    "diff": -0.0273,
+    "ci95": [
+     -0.0699,
+     0.012
+    ]
+   },
+   "formula minus standard halos": {
+    "diff": -0.0085,
+    "ci95": [
+     -0.023,
+     0.0119
+    ]
+   },
+   "fraction r inside r1": 1.0,
+   "galaxies": [
+    {
+     "name": "NGC 1023_11",
+     "sample": "D_Penny",
+     "sigma": 34.6,
+     "logMstar": 8.322,
+     "Re_kpc": 0.95,
+     "type": "dE",
+     "logM_halo": 10.742,
+     "c": 11.21,
+     "r1_kpc": 3.481,
+     "flag": "ok",
+     "e_formula": 0.3511,
+     "e_SIDM": 0.4433,
+     "e_standard": 0.3594,
+     "e_MOND": 0.3851
+    },
+    {
+     "name": "NGC 1023_18",
+     "sample": "D_Penny",
+     "sigma": 23.8,
+     "logMstar": 7.845,
+     "Re_kpc": 1.04,
+     "type": "dE/I",
+     "logM_halo": 10.323,
+     "c": 12.36,
+     "r1_kpc": 2.194,
+     "flag": "ok",
+     "e_formula": 0.1847,
+     "e_SIDM": 0.2137,
+     "e_standard": 0.1349,
+     "e_MOND": 0.326
+    },
+    {
+     "name": "NGC 1407_13",
+     "sample": "D_Penny",
+     "sigma": 65.9,
+     "logMstar": 9.35,
+     "Re_kpc": 1.93,
+     "type": "dE",
+     "logM_halo": 11.38,
+     "c": 9.66,
+     "r1_kpc": 6.882,
+     "flag": "ok",
+     "e_formula": 0.4034,
+     "e_SIDM": 0.4522,
+     "e_standard": 0.4435,
+     "e_MOND": 0.3965
+    },
+    {
+     "name": "NGC 1407_36",
+     "sample": "D_Penny",
+     "sigma": 26.1,
+     "logMstar": 8.431,
+     "Re_kpc": 1.11,
+     "type": "dE",
+     "logM_halo": 10.785,
+     "c": 11.1,
+     "r1_kpc": 3.651,
+     "flag": "ok",
+     "e_formula": 0.0462,
+     "e_SIDM": 0.1223,
+     "e_standard": 0.054,
+     "e_MOND": 0.0874
+    },
+    {
+     "name": "NGC 1407_37",
+     "sample": "D_Penny",
+     "sigma": 29.9,
+     "logMstar": 8.362,
+     "Re_kpc": 1.5,
+     "type": "dE",
+     "logM_halo": 10.638,
+     "c": 11.48,
+     "r1_kpc": 3.1,
+     "flag": "ok",
+     "e_formula": 0.156,
+     "e_SIDM": 0.1801,
+     "e_standard": 0.1331,
+     "e_MOND": 0.258
+    },
+    {
+     "name": "NGC 1407_48",
+     "sample": "D_Penny",
+     "sigma": 25.2,
+     "logMstar": 7.903,
+     "Re_kpc": 0.87,
+     "type": "dE",
+     "logM_halo": 10.425,
+     "c": 12.07,
+     "r1_kpc": 2.458,
+     "flag": "ok",
+     "e_formula": 0.241,
+     "e_SIDM": 0.3098,
+     "e_standard": 0.216,
+     "e_MOND": 0.3381
+    },
+    {
+     "name": "VCC 538",
+     "sample": "D_Penny",
+     "sigma": 33.7,
+     "logMstar": 8.462,
+     "Re_kpc": 0.54,
+     "type": "E0",
+     "logM_halo": 11.029,
+     "c": 10.49,
+     "r1_kpc": 4.675,
+     "flag": "ok",
+     "e_formula": 0.285,
+     "e_SIDM": 0.4035,
+     "e_standard": 0.3153,
+     "e_MOND": 0.2327
+    },
+    {
+     "name": "VCC 1440",
+     "sample": "D_Penny",
+     "sigma": 39.6,
+     "logMstar": 8.699,
+     "Re_kpc": 0.54,
+     "type": "E0",
+     "logM_halo": 11.223,
+     "c": 10.02,
+     "r1_kpc": 5.715,
+     "flag": "ok",
+     "e_formula": 0.2764,
+     "e_SIDM": 0.3627,
+     "e_standard": 0.307,
+     "e_MOND": 0.2201
+    },
+    {
+     "name": "VCC 1896",
+     "sample": "D_Penny",
+     "sigma": 24.6,
+     "logMstar": 8.623,
+     "Re_kpc": 1.16,
+     "type": "dSB0",
+     "logM_halo": 10.93,
+     "c": 10.73,
+     "r1_kpc": 4.27,
+     "flag": "ok",
+     "e_formula": -0.0884,
+     "e_SIDM": -0.0082,
+     "e_standard": -0.0686,
+     "e_MOND": -0.0707
+    },
+    {
+     "name": "VCC 1993",
+     "sample": "D_Penny",
+     "sigma": 25.1,
+     "logMstar": 8.431,
+     "Re_kpc": 0.86,
+     "type": "E0",
+     "logM_halo": 10.862,
+     "c": 10.9,
+     "r1_kpc": 3.957,
+     "flag": "ok",
+     "e_formula": 0.0359,
+     "e_SIDM": 0.144,
+     "e_standard": 0.0565,
+     "e_MOND": 0.0374
+    }
+   ]
+  },
+  "SUMMARY 1+ (103 + D)": {
+   "n": 113,
+   "rms": {
+    "formula": 0.3059,
+    "SIDM 1 cm2/g": 0.3229,
+    "standard halos": 0.3105,
+    "MOND (no external field)": 0.3013
+   },
+   "mean": {
+    "formula": 0.0172,
+    "SIDM 1 cm2/g": 0.0852,
+    "standard halos": 0.0404,
+    "MOND (no external field)": 0.0155
+   },
+   "formula_minus_SIDM": {
+    "diff": -0.017,
+    "ci95": [
+     -0.0324,
+     -0.0034
+    ]
+   },
+   "verdict": "holds",
+   "flags": {
+    "ok": 113
+   },
+   "logMstar_range": [
+    7.521,
+    9.606
+   ],
+   "formula minus MOND (no external field)": {
+    "diff": 0.0046,
+    "ci95": [
+     -0.0049,
+     0.0145
+    ]
+   },
+   "formula minus standard halos": {
+    "diff": -0.0046,
+    "ci95": [
+     -0.0092,
+     0.0005
+    ]
+   },
+   "fraction r inside r1": 0.991
+  }
+ },
+ "SUMMARY 1 reproduced (103)": null
+}

@@ -1,0 +1,79 @@
+{
+ "selection": {
+  "listed": 21,
+  "no_Re": [
+   "CGW 38",
+   "CGW 39",
+   "SA426_002"
+  ],
+  "no_dispersion": [
+   "NGC 1023_14",
+   "NGC 1407_43",
+   "VCC 1151"
+  ],
+  "in_SMAKCED": [],
+  "above_mass_cut": [],
+  "compact_ellipticals_dropped": []
+ },
+ "n_D": 15,
+ "D_alone": {
+  "n": 15,
+  "rms": {
+   "formula": 0.3469,
+   "SIDM 1 cm2/g": 0.3996,
+   "standard halos": 0.3584,
+   "MOND (no external field)": 0.3409
+  },
+  "mean": {
+   "formula": 0.1915,
+   "SIDM 1 cm2/g": 0.2626,
+   "standard halos": 0.1941,
+   "MOND (no external field)": 0.2233
+  },
+  "formula_minus_SIDM": {
+   "diff": -0.0527,
+   "ci95": [
+    -0.0727,
+    -0.0253
+   ]
+  },
+  "verdict": "holds",
+  "flags": {
+   "ok": 15
+  },
+  "logMstar_range": [
+   7.845,
+   9.35
+  ]
+ },
+ "summary": {
+  "n": 118,
+  "rms": {
+   "formula": 0.3163,
+   "SIDM 1 cm2/g": 0.3354,
+   "standard halos": 0.3216,
+   "MOND (no external field)": 0.3094
+  },
+  "mean": {
+   "formula": 0.0247,
+   "SIDM 1 cm2/g": 0.0927,
+   "standard halos": 0.0468,
+   "MOND (no external field)": 0.0245
+  },
+  "formula_minus_SIDM": {
+   "diff": -0.019,
+   "ci95": [
+    -0.0333,
+    -0.0055
+   ]
+  },
+  "verdict": "holds",
+  "flags": {
+   "ok": 118
+  },
+  "logMstar_range": [
+   7.521,
+   9.606
+  ]
+ }
+}

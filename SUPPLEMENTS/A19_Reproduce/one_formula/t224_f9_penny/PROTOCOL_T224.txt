@@ -1,0 +1,20 @@
+PROTOCOL T224 (session SA73, 4 December 2026, written at 21:42 PST, after reading the table captions, column headers and
+method text of Penny et al. (2015, MNRAS; arXiv:1508.04379) and before reading any row of its tables or making any score;
+two numbers were seen in the abstract text: the central dispersions of VCC 1199 and VCC 1627, which the authors call
+compact ellipticals). The paper's ninth forecast extended: T183 left it undecided on 103 compact gas-poor dwarfs (formula
+minus self-interaction -0.013, range -0.029 to +0.001) and estimated about 130 would decide it.
+
+Sample D: Penny et al. (2015) Tables 1 (distance, R_e in kpc, Sersic n), 3 (aperture dispersion sigma_ap) and 5 (M_R,
+central dispersion sigma_0, stellar masses for ages 10, 5 and 3 Gyr from Maraston 2005, Kroupa IMF): dwarf early types
+in the NGC 1023 and NGC 1407 groups, the Virgo cluster and the Perseus cluster (three from Penny et al. 2014b). Kept: a
+measured dispersion, log M* at most 9.7 (as T183), and not in the SMAKCED sample of T181 (matched by VCC number) or the
+paper's samples. Primary: sigma_0 and M* for 5 Gyr. Checks: M* for 10 and 3 Gyr; sigma_ap where tabulated; without the
+two compact ellipticals.
+
+Construction, models and score exactly as T183 (t182_f9_more/score182.py: r = 4/3 R_e, g_obs = 3 sigma^2 / r, g_bar =
+G (M*/2) / r^2; the frozen formula with M_p = M*, z = 0; self-interaction 1 / (1 + (v/344 km/s)^2) cm^2/g, t_age 10 Gyr,
+Plummer baryons of scale R_e on the formula's halo without its core; rms of log g_obs/g_pred; paired bootstrap of
+rms(formula) - rms(SIDM), 20,000 draws, seed 20261204). Sets: D alone, and Summary 1+ = T183's Summary 1 (103) plus D,
+each galaxy counted once (declared primary). Marks (the forecast's own): holds if the formula's error is lower with the
+range below zero; fails if the self-interacting halos have the lower error; otherwise undecided. MOND's relation and
+standard halos reported, not marked. All counts reported.

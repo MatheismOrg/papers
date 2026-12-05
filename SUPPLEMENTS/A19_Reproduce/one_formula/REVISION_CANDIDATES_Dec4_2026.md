@@ -193,3 +193,7 @@ the ranking is robust. Revision: candidate for the cluster branch, reported sepa
 - Forecast 3 mass scale (T220): on NSA Sersic masses (7 X-COP brightest galaxies in SDSS) the 2MASS masses come down 0.10
   dex (M/L_K 0.635): error 0.1303 against the 0.13 mark (not decided by 0.0003); on NSA Petrosian masses 0.1293 (holds).
   The forecast sits on its line on every scale; offsets -0.01 to -0.04. 5/10.
+- FORECAST 9 HOLDS (T224): adding Penny et al. (2015) group and Virgo dwarfs (12, none in SMAKCED) to T183's 103: formula
+  minus self-interaction -0.020 (95 percent -0.035 to -0.006) on 115: holds as worded; every check holds (M* at 10 and 3
+  Gyr, sigma_ap, without the two cEs; a look with the three upper limits: -0.019). The 12 alone: -0.064. T181's formal
+  failure on Virgo alone stays on record; the formula ties MOND on the pooled set. 9/10.
