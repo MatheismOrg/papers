@@ -166,3 +166,7 @@ the ranking is robust. Revision: candidate for the cluster branch, reported sepa
   images, 44 of the 50 MaNGA central galaxies) give an error of 0.089 dex and a correlation with size of 0.13: the
   forecast HOLDS on its marks (bootstrap ranges reach them). The deep photometry carries 0.84 of NSA's light with R_e
   0.175 dex smaller. Formula = standard halos here; MOND 0.18. 8/10.
+- QUALIFICATION of the T210 line (T211, preset rule): the pass is FRAGILE: it holds in r and g with the cumulative
+  profiles (0.085 to 0.089 dex), fails in z on the error mark (0.1162; the z fits carry 0.65 of NSA's z light) and with
+  the outer isophotes alone (0.174). In every band the size trend is gone (correlation 0.13 to 0.15). Wording: the size
+  trend disappears; the error meets the forecast in r and g, not in z. 8/10.

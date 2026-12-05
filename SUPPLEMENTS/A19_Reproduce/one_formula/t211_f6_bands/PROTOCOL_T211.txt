@@ -1,0 +1,17 @@
+PROTOCOL T211 (session SA73, 4 December 2026, written at 18:52 PST, before any g- or z-band ellipse value of these
+galaxies was read and before any score). Robustness looks for T210 (forecast 6 holds on the r-band single-Sersic fits
+to the Siena Galaxy Atlas 2020 ellipse photometry: error 0.0887, correlation with log R_e 0.128). Not a new test of the
+forecast: T210's primary stands whatever these give; they show whether its verdict depends on the band or the fit.
+
+Variants (each with T210's fit210.py method and T176's rebuild, run/f6_sga.py, unchanged apart from the inputs):
+  G: the g-band magnitudes inside the atlas's isophotal ellipses (G_MAG_SBxx; the semi-major axes SMA_SBxx are set on
+     the r-band isophotes, so in g and z there are no isophotal points and the fit uses the cumulative profile only);
+     M* = NSA Sersic mass times the fit's g flux (with MW_TRANSMISSION_G) over NSA's sersic_nmgy_g.
+  Z: the same in z (MW_TRANSMISSION_Z, NSA sersic_nmgy_z).
+  R-cog: r band with the magnitudes only (no isophotal points), for a like-for-like comparison with G and Z.
+  R-iso: r band with the isophotal points only; the total flux from the fitted profile.
+NSA g and z Sersic fluxes from SDSS DR17 nsatlas (sersic_nmgy_g, sersic_nmgy_z), joined on nsa_nsaid as in T176.
+Reported for each: number fitted, median n, R_e and flux against NSA, the formula's error and correlation (bootstrap
+ranges as T53), standard halos and MOND, and the forecast's marks applied (holds, undecided, fails) as a look.
+Reading rule, set now: T210's verdict is called robust if at least three of the four variants also hold; fragile if two
+or more fail; otherwise mixed.

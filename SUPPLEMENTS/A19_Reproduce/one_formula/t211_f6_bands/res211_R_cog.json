@@ -1,0 +1,99 @@
+{
+ "primary: SGA ellipse single-Sersic fits only": {
+  "n": 44,
+  "n_sga_free": 44,
+  "formula": {
+   "rms": 0.0876,
+   "rms_boot95": [
+    0.0685,
+    0.1059
+   ],
+   "mean": 0.05,
+   "corr_logRe": 0.128,
+   "corr_boot95": [
+    -0.194,
+    0.458
+   ]
+  },
+  "standard halos": {
+   "rms": 0.0881,
+   "rms_boot95": [
+    0.0689,
+    0.1064
+   ],
+   "mean": 0.05,
+   "corr_logRe": 0.129,
+   "corr_boot95": [
+    -0.193,
+    0.459
+   ]
+  },
+  "MOND": {
+   "rms": 0.1767,
+   "rms_boot95": [
+    0.1513,
+    0.2024
+   ],
+   "mean": 0.152,
+   "corr_logRe": 0.399,
+   "corr_boot95": [
+    0.134,
+    0.643
+   ]
+  },
+  "flux_ratio_sga_over_nsa": {
+   "median": 0.872
+  },
+  "log_re_ratio_sga_over_nsa": -0.133,
+  "n_sga_minus_nsa": -2.17
+ },
+ "secondary: all 50, NSA values where no SGA fit": {
+  "n": 50,
+  "n_sga_free": 44,
+  "formula": {
+   "rms": 0.088,
+   "rms_boot95": [
+    0.0713,
+    0.1044
+   ],
+   "mean": 0.046,
+   "corr_logRe": 0.001,
+   "corr_boot95": [
+    -0.324,
+    0.354
+   ]
+  },
+  "standard halos": {
+   "rms": 0.0885,
+   "rms_boot95": [
+    0.0717,
+    0.105
+   ],
+   "mean": 0.046,
+   "corr_logRe": 0.002,
+   "corr_boot95": [
+    -0.323,
+    0.355
+   ]
+  },
+  "MOND": {
+   "rms": 0.1737,
+   "rms_boot95": [
+    0.1506,
+    0.1971
+   ],
+   "mean": 0.148,
+   "corr_logRe": 0.339,
+   "corr_boot95": [
+    0.087,
+    0.58
+   ]
+  },
+  "flux_ratio_sga_over_nsa": {
+   "median": 0.872
+  },
+  "log_re_ratio_sga_over_nsa": -0.133,
+  "n_sga_minus_nsa": -2.17
+ },
+ "verdict_primary": "holds"
+}
