@@ -1,0 +1,14 @@
+PROTOCOL T196 (session SA73, 4 December 2026, written at 16:48 PST, before any score). Does a core that scales with the
+galaxy's size remove the size pattern of T195? The history recipe's form (Read, Agertz and Collins 2016: coreNFW in the
+formula's halo, core radius 1.75 times the 3D half-light radius, n = tanh(0.04 t_SF / t_dyn)) gives larger cores to
+larger galaxies, so it should lower the predicted accelerations of extended dwarfs more than of compact ones.
+Known before writing: T195's slopes (formula -0.44 on 118); T186's per-galaxy errors on 27 of the paper's dwarfs.
+
+Readings (t65_history/lib65.py, unchanged): G the formula; C_full the recipe with t_SF = 13.8 Gyr for every dwarf (the
+largest core the recipe gives; the new dwarfs have no star-formation times); on the 27 paper dwarfs also H1 (own times).
+Data: the 118 new gas-poor dwarfs of T181-T183 (rows rebuilt exactly as score182.py / score183.py, through the same
+functions), and T186's 27 dwarfs (the paper's inputs).
+Fit as T195: e = a + b log R_e + c log M*, least squares, 10,000 bootstrap resamples (seed 20261204). Also rms per reading.
+Marks (118, primary): CORE REMOVES THE PATTERN if C_full's slope b has a range that includes zero while G's excludes it,
+and C_full's rms is not above G's by more than 0.02 dex; PARTLY if b moves toward zero by at least 0.15 dex per dex but
+its range still excludes zero; NO otherwise.

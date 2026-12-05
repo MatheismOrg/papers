@@ -127,3 +127,6 @@ the ranking is robust. Revision: candidate for the cluster branch, reported sepa
   (-0.75 to -0.16) on 118 gas-poor dwarfs outside the paper's samples, as in its Milky Way satellites; standard and
   self-interacting halos show it as strongly (-0.56, -0.55), MOND's relation half as much (-0.22, range includes zero).
   The pattern belongs to halo models generally. 8/10.
+- Size pattern and cores (T196): a core that grows with the galaxy (history recipe at its largest) moves the size slope
+  only from -0.44 to -0.36 on the 118 new dwarfs (range still excludes zero); on the paper's 27 dwarfs with times, -0.75
+  to -0.68 with own histories. The size pattern is not a cusp-core matter. 7/10 (one sentence beside T195's).
