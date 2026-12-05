@@ -224,3 +224,9 @@ favors cusps over cores, forecast 9 is also checked on the dwarfs whose dispersi
 On the 93 dwarfs whose dispersions come from spectra with instrumental dispersions of 27 km/s or less (all sources but
 SMAKCED, whose instruments give 44 to 69 km/s), the cusps lead the cores by 0.026 dex (95 percent range 0.010 to
 0.042); the SMAKCED sample alone ties (0.002 the other way). The lead does not come from low-resolution dispersions.
+
+# Added at 01:14 PST, 5 December 2026 (T234)
+
+Nor does it rest on any one team: resampling the six teams that measured the dwarfs, as well as the dwarfs, keeps the
+cusps ahead (0.020 dex, 95 percent range 0.003 to 0.046), and leaving out any one team keeps the lead with its whole
+range on the cusps' side.

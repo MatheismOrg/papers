@@ -21,6 +21,7 @@ for drafted wording see REVISION_DRAFT_TEXT_Dec4_2026.md.
 | 9 (update) | HOLDS on 115 compact gas-poor dwarfs with Penny et al. (2015) group and Virgo dwarfs added: formula minus self-interaction -0.020 (95 percent -0.035 to -0.006); every check holds; T181's narrow Virgo-only failure stays on record | T224 |
 | 9 (confirmed) | Confirmed on 128 compact dwarfs with Geha et al. (2003) Virgo and Penny et al. (2014) Perseus dwarfs added: -0.020 (-0.035 to -0.007), every check holds | T225 |
 | 9 (resolution) | HOLDS without the one low-resolution source (SMAKCED, instrumental dispersions 44 to 69 km/s): 93 dwarfs measured at 27 km/s or sharper, -0.026 (-0.042 to -0.010); SMAKCED alone ties (+0.002); with Geha's sharper values for seven SMAKCED galaxies, -0.026 (-0.043 to -0.012) | T233 |
+| 9 (teams) | HOLDS when the six teams are resampled as well as the galaxies: -0.020 (-0.046 to -0.003; 1.1 percent of draws above zero); every leave-one-team-out holds; four of six teams favor the cusps | T234 |
 | 10. Central densities of four gas-free dwarfs that formed stars for 9 Gyr | Not testable (the new Andromeda densities come from dwarfs that formed stars for 6.5 to 8.3 Gyr), but its failure mode appears: 8 of 11 Andromeda dwarfs lie 0.2 dex or more below the formula's cusps | T185 |
 | 10 (look) | Nine Virgo dEs with orbit models (VIRUS-dE): dark matter inside 1 r_e 0.29 dex below the formula's cusps, but the total mass inside r_e agrees within 0.06 to 0.09 dex; the gap is in the star/dark-matter split (the models' IMF factor runs 0.5 to 2.8), so star-dominated dEs cannot decide forecast 10 as worded | T229, T231 |
 
@@ -58,3 +59,7 @@ Main findings since submission, by weight for a revision (0 to 10):
   forecast 9: low-resolution dispersions run high, and a high pull favors cusps; next check (T233 plan).
 - 6 (T233): that systematic does not drive forecast 9: without SMAKCED (the only low-resolution source) the cusps lead
   by 0.026 dex on 93 dwarfs (range -0.042 to -0.010, holds); SMAKCED alone is where cusps and cores tie.
+- 6 (T234): nor do differences between teams: resampling the six teams as well as the galaxies keeps the lead
+  (-0.020, range -0.046 to -0.003), and so does leaving out any one team.
+- Census, 5 December 2026 (T234 round): BIG-SPARC still not public (forecasts 7 and 8 untestable); CHEX-MATE per-cluster
+  hydrostatic mass profiles still not public (forecast 3 stays on its line).

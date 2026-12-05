@@ -235,3 +235,7 @@ the ranking is robust. Revision: candidate for the cluster branch, reported sepa
   (-0.042, -0.010): holds; SMAKCED alone +0.0018 (tie); Geha's sharper values for seven SMAKCED galaxies (dispersions
   squared 0.07 dex lower) keep it at -0.026. The blur does not manufacture the cusps' lead. One sentence beside
   forecast 9. 6/10.
+- Forecast 9 across teams (T234, a look; not blind): a two-level bootstrap (six teams, then galaxies) gives -0.0204
+  (-0.0458, -0.0029), 1.1 percent of draws above zero: holds; five teams (Geha with Perseus) the same; leave-one-team-
+  out: all six hold (-0.015 to -0.026); teams weighted equally -0.022, four of six favor the cusps. Join with T233 in
+  one sentence. 6/10.

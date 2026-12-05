@@ -1,0 +1,110 @@
+{
+ "n": 128,
+ "sources": {
+  "B_Fornax": 30,
+  "C_Coma": 38,
+  "D_Penny": 12,
+  "E_Geha": 10,
+  "E_Perseus": 3,
+  "V_SMAKCED": 35
+ },
+ "galaxy-level paired bootstrap (reproduces T225)": {
+  "n": 128,
+  "difference": -0.0204,
+  "ci95": [
+   -0.0346,
+   -0.0073
+  ],
+  "marks": "holds"
+ },
+ "PRIMARY: two-level bootstrap, six sources": {
+  "n_sources": 6,
+  "difference": -0.0204,
+  "median_draw": -0.0207,
+  "ci95": [
+   -0.0458,
+   -0.0029
+  ],
+  "fraction_draws_above_zero": 0.011,
+  "marks": "holds"
+ },
+ "check 1: two-level bootstrap, five sources": {
+  "n_sources": 5,
+  "difference": -0.0204,
+  "median_draw": -0.0207,
+  "ci95": [
+   -0.0457,
+   -0.0036
+  ],
+  "fraction_draws_above_zero": 0.007,
+  "marks": "holds"
+ },
+ "check 2: leave one source out": {
+  "B_Fornax": {
+   "n": 98,
+   "difference": -0.0187,
+   "ci95": [
+    -0.0326,
+    -0.0058
+   ],
+   "marks": "holds"
+  },
+  "C_Coma": {
+   "n": 90,
+   "difference": -0.0255,
+   "ci95": [
+    -0.0418,
+    -0.0085
+   ],
+   "marks": "holds"
+  },
+  "D_Penny": {
+   "n": 116,
+   "difference": -0.0147,
+   "ci95": [
+    -0.0296,
+    -0.0014
+   ],
+   "marks": "holds"
+  },
+  "E_Geha": {
+   "n": 118,
+   "difference": -0.0189,
+   "ci95": [
+    -0.0331,
+    -0.0053
+   ],
+   "marks": "holds"
+  },
+  "E_Perseus": {
+   "n": 125,
+   "difference": -0.0211,
+   "ci95": [
+    -0.035,
+    -0.0078
+   ],
+   "marks": "holds"
+  },
+  "V_SMAKCED": {
+   "n": 93,
+   "difference": -0.0255,
+   "ci95": [
+    -0.042,
+    -0.0101
+   ],
+   "marks": "holds"
+  }
+ },
+ "check 3: sources weighted equally": {
+  "per_source": {
+   "B_Fornax": -0.026,
+   "C_Coma": -0.0135,
+   "D_Penny": -0.0637,
+   "E_Geha": -0.0505,
+   "E_Perseus": 0.0187,
+   "V_SMAKCED": 0.0018
+  },
+  "mean": -0.0222,
+  "n_sources_favoring_cusps": 4
+ }
+}

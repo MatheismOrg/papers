@@ -1,0 +1,16 @@
+PROTOCOL T234 (session SA73, 5 December 2026, written at 01:12 PST). A LOOK at forecast 9's robustness to differences
+between the teams that measured the dwarfs (T232 found team-to-team gaps up to 0.15 dex on the same galaxies; T233
+showed the lead survives without the low-resolution source). Not blind: the per-source results are known (T233: SMAKCED
++0.002, Fornax -0.026, Coma -0.014, Penny 2015 -0.064, Geha -0.051, Perseus +0.019; all 128: -0.020).
+
+Pool: forecast 9's 128 compact dwarfs exactly as T230 and T233 build them, with each galaxy's formula and
+self-interaction (1 cm^2/g) errors (score182.errors); saved per galaxy this time.
+Statistic: the formula's rms minus the self-interaction rms over the drawn galaxies.
+Primary: a two-level bootstrap, 20,000 draws, seed 20261204: each draw takes the six sources (SMAKCED, SAMI-Fornax,
+Coma, Penny 2015, Geha 2003, Penny 2014 Perseus) with replacement, then the galaxies within each drawn source with
+replacement. Read with forecast 9's marks: holds if the full-sample difference is below zero and the whole 95 percent
+range is below zero; fails if the difference is above zero; otherwise undecided.
+Checks: (1) the same with five sources (Geha and Perseus together, as T225 added them); (2) leave one source out, six
+values with the ordinary paired bootstrap; (3) each source weighted equally: the mean of the six per-source differences.
+Reading: the lead is robust to the teams if the primary holds; it rests on the galaxy-level count if the primary is
+undecided; it fails at the team level if the full-sample difference is above zero (it is not, -0.020).
