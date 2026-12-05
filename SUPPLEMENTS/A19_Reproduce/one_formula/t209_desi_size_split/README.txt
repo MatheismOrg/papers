@@ -44,3 +44,9 @@ Digitizing error is about 0.01 to 0.02 dex per point, small beside the error bar
 Revision candidate (only when the referee reports arrive), 5/10: one sentence beside the size pattern: the DESI size
 split of dwarf lensing (Treiber et al. 2025) is consistent with the size term within 1.4 errors and leans against it
 (about 2 errors) with the DES surface-brightness split; a forecast for LSST.
+
+CONTEXT ADDED (18:59 PST, same day): T132 and T135 (3 December) already found, from Charlton et al. (2017) lensing of
+blue galaxies at log M* 9.3 to 10.6 split by size, that whole halos do not grow heavier for compact galaxies (measured
+size slope +0.28 +- 0.18 against the size term's -0.71, read as a whole-halo trend: chi^2 31 for four bins). T209's
+dwarfs lean the same way at lower weight. The size term works near the disk (rotation curves) and not, so far, on whole
+lensing halos.
