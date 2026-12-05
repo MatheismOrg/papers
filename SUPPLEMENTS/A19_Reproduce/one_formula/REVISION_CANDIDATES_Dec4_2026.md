@@ -225,3 +225,8 @@ the ranking is robust. Revision: candidate for the cluster branch, reported sepa
   Note: VW-I's stellar masses are the dynamical ones (alpha_IMF times Kroupa), which the formula was fed in T229 and
   here; with Kroupa masses the result stands (total -0.07, dark matter -0.30). T229's "contrast with forecast 9" is a
   split, not a different total.
+- Rys et al. (2014) dEs (T232, a look): JAM masses from low-resolution SAURON data put the formula 0.11 dex low (rule:
+  formula low, at the line; 0.098 with m_r luminosities); cores fare worse (rms 0.202 against 0.167); dark-matter share
+  0.64 (population stars) against the formula's 0.54. Their dispersions squared run 0.15 dex above forecast 9's for the
+  seven shared galaxies, as VIRUS-dE (App. B) warns for low-resolution data. Methods sentence: forecast-9 dispersions
+  should come from spectra whose instrumental dispersion lies well below the galaxies'. 4/10.

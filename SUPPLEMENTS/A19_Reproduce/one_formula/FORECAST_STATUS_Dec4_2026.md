@@ -50,3 +50,8 @@ Main findings since submission, by weight for a revision (0 to 10):
   T229's reading (the split decides). VW-I's stellar masses are the dynamical ones (alpha_IMF times Kroupa), which the
   formula was fed in T229 and here; with Kroupa masses the result stands (total -0.07, dark matter -0.30). It leaves
   Andromeda's dark-matter-dominated dSphs (T185) unexplained.
+- 4 (T232): Rys et al. (2014) JAM masses of nine Virgo dEs (SAURON, low spectral resolution) put the formula 0.11 dex
+  low (cores 0.16 low; the formula's rms still lower, 0.167 against 0.202); three teams bracket the formula's total pull
+  (SMAKCED -0.05, VIRUS-dE -0.06, Rys +0.11), with team-to-team gaps up to 0.15 dex from the dispersions; the split
+  swings far more (VCC 2048: dark-matter share 7 percent in VIRUS-dE, 64 percent here). Raises a systematic for
+  forecast 9: low-resolution dispersions run high, and a high pull favors cusps; next check (T233 plan).

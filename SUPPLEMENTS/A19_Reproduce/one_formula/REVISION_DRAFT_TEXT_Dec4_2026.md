@@ -207,3 +207,14 @@ and the galaxies whose stars they weigh heaviest show the least dark matter. Whe
 is the small difference of two large numbers. Forecast 10 is therefore stated on dark-matter-dominated dwarfs, or on
 the total mass inside r_e with stars weighed at one fixed IMF; Andromeda's dwarf spheroidals, where stars weigh little,
 keep the gap of Section 6.5.
+
+# Added at 00:36 PST, 5 December 2026 (T232)
+
+## Section 6.5, methods: spectral resolution of the dispersions (T232)
+
+Three dynamical studies of Virgo dwarf ellipticals bracket the formula's total pull within about 0.1 dex (SMAKCED, Toloba
+et al. 2014: 0.05 dex above the measured pull; VIRUS-dE: 0.06 dex above, inside r_e; Rys et al. 2014: 0.11 dex below),
+and their differences for the same galaxies come mostly from the measured dispersions: spectra whose instrumental
+dispersion approaches the galaxies' own give dispersions biased high (Lipka et al. 2024, App. B). Since a higher pull
+favors cusps over cores, forecast 9 is also checked on the dwarfs whose dispersions come from higher-resolution spectra
+[pending: the check is queued as T233; this sentence is completed with its result].

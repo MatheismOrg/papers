@@ -1,0 +1,808 @@
+{
+ "primary (Virgo, (M/L)_pop as given)": {
+  "a_JAM": {
+   "n": 9,
+   "mean": {
+    "formula": 0.11,
+    "SIDM": 0.158,
+    "standard": 0.149
+   },
+   "rms": {
+    "formula": 0.167,
+    "SIDM": 0.202,
+    "standard": 0.195
+   },
+   "median": {
+    "formula": 0.159,
+    "SIDM": 0.204,
+    "standard": 0.202
+   },
+   "formula_rms_minus_SIDM_rms": -0.0346,
+   "ci95_info_only": [
+    -0.0448,
+    -0.0187
+   ],
+   "per_galaxy": {
+    "VCC 0308": {
+     "formula": 0.053,
+     "SIDM": 0.115,
+     "standard": 0.092
+    },
+    "VCC 0523": {
+     "formula": 0.031,
+     "SIDM": 0.073,
+     "standard": 0.073
+    },
+    "VCC 0929": {
+     "formula": 0.188,
+     "SIDM": 0.235,
+     "standard": 0.229
+    },
+    "VCC 1036": {
+     "formula": 0.302,
+     "SIDM": 0.354,
+     "standard": 0.342
+    },
+    "VCC 1087": {
+     "formula": -0.083,
+     "SIDM": -0.043,
+     "standard": -0.042
+    },
+    "VCC 1261": {
+     "formula": 0.159,
+     "SIDM": 0.204,
+     "standard": 0.202
+    },
+    "VCC 1431": {
+     "formula": 0.222,
+     "SIDM": 0.261,
+     "standard": 0.252
+    },
+    "VCC 1861": {
+     "formula": -0.068,
+     "SIDM": -0.009,
+     "standard": -0.029
+    },
+    "VCC 2048": {
+     "formula": 0.187,
+     "SIDM": 0.235,
+     "standard": 0.224
+    }
+   }
+  },
+  "b_dispersion": {
+   "n": 9,
+   "mean": {
+    "formula": 0.097,
+    "SIDM": 0.145,
+    "standard": 0.136
+   },
+   "rms": {
+    "formula": 0.17,
+    "SIDM": 0.201,
+    "standard": 0.194
+   },
+   "median": {
+    "formula": 0.113,
+    "SIDM": 0.158,
+    "standard": 0.155
+   },
+   "formula_rms_minus_SIDM_rms": -0.0308,
+   "ci95_info_only": [
+    -0.0415,
+    -0.0141
+   ],
+   "per_galaxy": {
+    "VCC 0308": {
+     "formula": -0.027,
+     "SIDM": 0.034,
+     "standard": 0.011
+    },
+    "VCC 0523": {
+     "formula": 0.049,
+     "SIDM": 0.09,
+     "standard": 0.091
+    },
+    "VCC 0929": {
+     "formula": 0.171,
+     "SIDM": 0.218,
+     "standard": 0.213
+    },
+    "VCC 1036": {
+     "formula": 0.366,
+     "SIDM": 0.418,
+     "standard": 0.406
+    },
+    "VCC 1087": {
+     "formula": -0.097,
+     "SIDM": -0.058,
+     "standard": -0.057
+    },
+    "VCC 1261": {
+     "formula": 0.113,
+     "SIDM": 0.158,
+     "standard": 0.155
+    },
+    "VCC 1431": {
+     "formula": 0.231,
+     "SIDM": 0.27,
+     "standard": 0.262
+    },
+    "VCC 1861": {
+     "formula": -0.052,
+     "SIDM": 0.007,
+     "standard": -0.013
+    },
+    "VCC 2048": {
+     "formula": 0.123,
+     "SIDM": 0.171,
+     "standard": 0.161
+    }
+   }
+  },
+  "dm_fraction": {
+   "obs_mean": 0.643,
+   "formula_mean": 0.536,
+   "sidm_mean": 0.482,
+   "mean_obs_minus_formula": 0.107,
+   "per_galaxy": {
+    "VCC 0308": {
+     "obs": 0.656,
+     "formula": 0.611
+    },
+    "VCC 0523": {
+     "obs": 0.658,
+     "formula": 0.632
+    },
+    "VCC 0929": {
+     "obs": 0.688,
+     "formula": 0.519
+    },
+    "VCC 1036": {
+     "obs": 0.751,
+     "formula": 0.501
+    },
+    "VCC 1087": {
+     "obs": 0.585,
+     "formula": 0.657
+    },
+    "VCC 1261": {
+     "obs": 0.676,
+     "formula": 0.532
+    },
+    "VCC 1431": {
+     "obs": 0.59,
+     "formula": 0.316
+    },
+    "VCC 1861": {
+     "obs": 0.549,
+     "formula": 0.615
+    },
+    "VCC 2048": {
+     "obs": 0.637,
+     "formula": 0.441
+    }
+   }
+  },
+  "jam_over_dispersion_mean_dex": 0.013,
+  "flags": {
+   "ok": 9
+  }
+ },
+ "check Kroupa ((M/L)_pop - 0.15 dex)": {
+  "a_JAM": {
+   "n": 9,
+   "mean": {
+    "formula": 0.194,
+    "SIDM": 0.249,
+    "standard": 0.23
+   },
+   "rms": {
+    "formula": 0.236,
+    "SIDM": 0.285,
+    "standard": 0.267
+   },
+   "median": {
+    "formula": 0.243,
+    "SIDM": 0.296,
+    "standard": 0.284
+   },
+   "formula_rms_minus_SIDM_rms": -0.0495,
+   "ci95_info_only": [
+    -0.0571,
+    -0.0401
+   ],
+   "per_galaxy": {
+    "VCC 0308": {
+     "formula": 0.129,
+     "SIDM": 0.193,
+     "standard": 0.162
+    },
+    "VCC 0523": {
+     "formula": 0.106,
+     "SIDM": 0.146,
+     "standard": 0.143
+    },
+    "VCC 0929": {
+     "formula": 0.273,
+     "SIDM": 0.329,
+     "standard": 0.313
+    },
+    "VCC 1036": {
+     "formula": 0.388,
+     "SIDM": 0.452,
+     "standard": 0.427
+    },
+    "VCC 1087": {
+     "formula": -0.01,
+     "SIDM": 0.027,
+     "standard": 0.024
+    },
+    "VCC 1261": {
+     "formula": 0.243,
+     "SIDM": 0.296,
+     "standard": 0.284
+    },
+    "VCC 1431": {
+     "formula": 0.33,
+     "SIDM": 0.388,
+     "standard": 0.362
+    },
+    "VCC 1861": {
+     "formula": 0.007,
+     "SIDM": 0.068,
+     "standard": 0.041
+    },
+    "VCC 2048": {
+     "formula": 0.28,
+     "SIDM": 0.342,
+     "standard": 0.318
+    }
+   }
+  },
+  "b_dispersion": {
+   "n": 9,
+   "mean": {
+    "formula": 0.181,
+    "SIDM": 0.236,
+    "standard": 0.218
+   },
+   "rms": {
+    "formula": 0.233,
+    "SIDM": 0.28,
+    "standard": 0.263
+   },
+   "median": {
+    "formula": 0.197,
+    "SIDM": 0.249,
+    "standard": 0.238
+   },
+   "formula_rms_minus_SIDM_rms": -0.0472,
+   "ci95_info_only": [
+    -0.055,
+    -0.0385
+   ],
+   "per_galaxy": {
+    "VCC 0308": {
+     "formula": 0.048,
+     "SIDM": 0.112,
+     "standard": 0.081
+    },
+    "VCC 0523": {
+     "formula": 0.123,
+     "SIDM": 0.164,
+     "standard": 0.16
+    },
+    "VCC 0929": {
+     "formula": 0.256,
+     "SIDM": 0.312,
+     "standard": 0.297
+    },
+    "VCC 1036": {
+     "formula": 0.452,
+     "SIDM": 0.516,
+     "standard": 0.491
+    },
+    "VCC 1087": {
+     "formula": -0.025,
+     "SIDM": 0.012,
+     "standard": 0.009
+    },
+    "VCC 1261": {
+     "formula": 0.197,
+     "SIDM": 0.249,
+     "standard": 0.238
+    },
+    "VCC 1431": {
+     "formula": 0.339,
+     "SIDM": 0.397,
+     "standard": 0.372
+    },
+    "VCC 1861": {
+     "formula": 0.023,
+     "SIDM": 0.084,
+     "standard": 0.057
+    },
+    "VCC 2048": {
+     "formula": 0.216,
+     "SIDM": 0.279,
+     "standard": 0.255
+    }
+   }
+  },
+  "dm_fraction": {
+   "obs_mean": 0.747,
+   "formula_mean": 0.599,
+   "sidm_mean": 0.544,
+   "mean_obs_minus_formula": 0.148,
+   "per_galaxy": {
+    "VCC 0308": {
+     "obs": 0.756,
+     "formula": 0.672
+    },
+    "VCC 0523": {
+     "obs": 0.758,
+     "formula": 0.691
+    },
+    "VCC 0929": {
+     "obs": 0.779,
+     "formula": 0.586
+    },
+    "VCC 1036": {
+     "obs": 0.824,
+     "formula": 0.569
+    },
+    "VCC 1087": {
+     "obs": 0.706,
+     "formula": 0.713
+    },
+    "VCC 1261": {
+     "obs": 0.77,
+     "formula": 0.598
+    },
+    "VCC 1431": {
+     "obs": 0.71,
+     "formula": 0.38
+    },
+    "VCC 1861": {
+     "obs": 0.681,
+     "formula": 0.676
+    },
+    "VCC 2048": {
+     "obs": 0.743,
+     "formula": 0.51
+    }
+   }
+  },
+  "jam_over_dispersion_mean_dex": 0.013,
+  "flags": {
+   "ok": 9
+  }
+ },
+ "check all (field objects at the median (M/L)_pop)": {
+  "a_JAM": {
+   "n": 11,
+   "mean": {
+    "formula": 0.112,
+    "SIDM": 0.157,
+    "standard": 0.149
+   },
+   "rms": {
+    "formula": 0.203,
+    "SIDM": 0.23,
+    "standard": 0.223
+   },
+   "median": {
+    "formula": 0.159,
+    "SIDM": 0.204,
+    "standard": 0.202
+   },
+   "formula_rms_minus_SIDM_rms": -0.0269,
+   "ci95_info_only": [
+    -0.04,
+    -0.0105
+   ],
+   "per_galaxy": {
+    "VCC 0308": {
+     "formula": 0.053,
+     "SIDM": 0.115,
+     "standard": 0.092
+    },
+    "VCC 0523": {
+     "formula": 0.031,
+     "SIDM": 0.073,
+     "standard": 0.073
+    },
+    "VCC 0929": {
+     "formula": 0.188,
+     "SIDM": 0.235,
+     "standard": 0.229
+    },
+    "VCC 1036": {
+     "formula": 0.302,
+     "SIDM": 0.354,
+     "standard": 0.342
+    },
+    "VCC 1087": {
+     "formula": -0.083,
+     "SIDM": -0.043,
+     "standard": -0.042
+    },
+    "VCC 1261": {
+     "formula": 0.159,
+     "SIDM": 0.204,
+     "standard": 0.202
+    },
+    "VCC 1431": {
+     "formula": 0.222,
+     "SIDM": 0.261,
+     "standard": 0.252
+    },
+    "VCC 1861": {
+     "formula": -0.068,
+     "SIDM": -0.009,
+     "standard": -0.029
+    },
+    "VCC 2048": {
+     "formula": 0.187,
+     "SIDM": 0.235,
+     "standard": 0.224
+    },
+    "ID 0650": {
+     "formula": -0.175,
+     "SIDM": -0.14,
+     "standard": -0.135
+    },
+    "ID 0918": {
+     "formula": 0.413,
+     "SIDM": 0.442,
+     "standard": 0.436
+    }
+   }
+  },
+  "b_dispersion": {
+   "n": 11,
+   "mean": {
+    "formula": 0.126,
+    "SIDM": 0.171,
+    "standard": 0.164
+   },
+   "rms": {
+    "formula": 0.225,
+    "SIDM": 0.25,
+    "standard": 0.245
+   },
+   "median": {
+    "formula": 0.113,
+    "SIDM": 0.158,
+    "standard": 0.155
+   },
+   "formula_rms_minus_SIDM_rms": -0.0255,
+   "ci95_info_only": [
+    -0.0376,
+    -0.0138
+   ],
+   "per_galaxy": {
+    "VCC 0308": {
+     "formula": -0.027,
+     "SIDM": 0.034,
+     "standard": 0.011
+    },
+    "VCC 0523": {
+     "formula": 0.049,
+     "SIDM": 0.09,
+     "standard": 0.091
+    },
+    "VCC 0929": {
+     "formula": 0.171,
+     "SIDM": 0.218,
+     "standard": 0.213
+    },
+    "VCC 1036": {
+     "formula": 0.366,
+     "SIDM": 0.418,
+     "standard": 0.406
+    },
+    "VCC 1087": {
+     "formula": -0.097,
+     "SIDM": -0.058,
+     "standard": -0.057
+    },
+    "VCC 1261": {
+     "formula": 0.113,
+     "SIDM": 0.158,
+     "standard": 0.155
+    },
+    "VCC 1431": {
+     "formula": 0.231,
+     "SIDM": 0.27,
+     "standard": 0.262
+    },
+    "VCC 1861": {
+     "formula": -0.052,
+     "SIDM": 0.007,
+     "standard": -0.013
+    },
+    "VCC 2048": {
+     "formula": 0.123,
+     "SIDM": 0.171,
+     "standard": 0.161
+    },
+    "ID 0650": {
+     "formula": -0.034,
+     "SIDM": 0.002,
+     "standard": 0.007
+    },
+    "ID 0918": {
+     "formula": 0.543,
+     "SIDM": 0.571,
+     "standard": 0.565
+    }
+   }
+  },
+  "dm_fraction": {
+   "obs_mean": 0.636,
+   "formula_mean": 0.519,
+   "sidm_mean": 0.468,
+   "mean_obs_minus_formula": 0.117,
+   "per_galaxy": {
+    "VCC 0308": {
+     "obs": 0.656,
+     "formula": 0.611
+    },
+    "VCC 0523": {
+     "obs": 0.658,
+     "formula": 0.632
+    },
+    "VCC 0929": {
+     "obs": 0.688,
+     "formula": 0.519
+    },
+    "VCC 1036": {
+     "obs": 0.751,
+     "formula": 0.501
+    },
+    "VCC 1087": {
+     "obs": 0.585,
+     "formula": 0.657
+    },
+    "VCC 1261": {
+     "obs": 0.676,
+     "formula": 0.532
+    },
+    "VCC 1431": {
+     "obs": 0.59,
+     "formula": 0.316
+    },
+    "VCC 1861": {
+     "obs": 0.549,
+     "formula": 0.615
+    },
+    "VCC 2048": {
+     "obs": 0.637,
+     "formula": 0.441
+    },
+    "ID 0650": {
+     "obs": 0.507,
+     "formula": 0.67
+    },
+    "ID 0918": {
+     "obs": 0.697,
+     "formula": 0.216
+    }
+   }
+  },
+  "jam_over_dispersion_mean_dex": -0.014,
+  "flags": {
+   "ok": 11
+  }
+ },
+ "added check: luminosity from m_r and distance, halved": {
+  "a_JAM": {
+   "n": 9,
+   "mean": {
+    "formula": 0.098,
+    "SIDM": 0.149,
+    "standard": 0.137
+   },
+   "rms": {
+    "formula": 0.156,
+    "SIDM": 0.192,
+    "standard": 0.183
+   },
+   "median": {
+    "formula": 0.136,
+    "SIDM": 0.198,
+    "standard": 0.175
+   },
+   "formula_rms_minus_SIDM_rms": -0.0361,
+   "ci95_info_only": [
+    -0.048,
+    -0.0181
+   ],
+   "per_galaxy": {
+    "VCC 0308": {
+     "formula": 0.047,
+     "SIDM": 0.109,
+     "standard": 0.085
+    },
+    "VCC 0523": {
+     "formula": 0.023,
+     "SIDM": 0.065,
+     "standard": 0.065
+    },
+    "VCC 0929": {
+     "formula": 0.177,
+     "SIDM": 0.225,
+     "standard": 0.218
+    },
+    "VCC 1036": {
+     "formula": 0.289,
+     "SIDM": 0.344,
+     "standard": 0.329
+    },
+    "VCC 1087": {
+     "formula": -0.082,
+     "SIDM": -0.042,
+     "standard": -0.041
+    },
+    "VCC 1261": {
+     "formula": 0.154,
+     "SIDM": 0.199,
+     "standard": 0.196
+    },
+    "VCC 1431": {
+     "formula": 0.218,
+     "SIDM": 0.259,
+     "standard": 0.249
+    },
+    "VCC 1861": {
+     "formula": -0.077,
+     "SIDM": -0.018,
+     "standard": -0.039
+    },
+    "VCC 2048": {
+     "formula": 0.136,
+     "SIDM": 0.198,
+     "standard": 0.175
+    }
+   }
+  },
+  "b_dispersion": {
+   "n": 9,
+   "mean": {
+    "formula": 0.115,
+    "SIDM": 0.166,
+    "standard": 0.154
+   },
+   "rms": {
+    "formula": 0.187,
+    "SIDM": 0.222,
+    "standard": 0.213
+   },
+   "median": {
+    "formula": 0.12,
+    "SIDM": 0.166,
+    "standard": 0.163
+   },
+   "formula_rms_minus_SIDM_rms": -0.0353,
+   "ci95_info_only": [
+    -0.0468,
+    -0.0188
+   ],
+   "per_galaxy": {
+    "VCC 0308": {
+     "formula": -0.02,
+     "SIDM": 0.042,
+     "standard": 0.018
+    },
+    "VCC 0523": {
+     "formula": 0.057,
+     "SIDM": 0.099,
+     "standard": 0.099
+    },
+    "VCC 0929": {
+     "formula": 0.187,
+     "SIDM": 0.236,
+     "standard": 0.229
+    },
+    "VCC 1036": {
+     "formula": 0.384,
+     "SIDM": 0.439,
+     "standard": 0.424
+    },
+    "VCC 1087": {
+     "formula": -0.099,
+     "SIDM": -0.059,
+     "standard": -0.058
+    },
+    "VCC 1261": {
+     "formula": 0.12,
+     "SIDM": 0.166,
+     "standard": 0.163
+    },
+    "VCC 1431": {
+     "formula": 0.243,
+     "SIDM": 0.283,
+     "standard": 0.273
+    },
+    "VCC 1861": {
+     "formula": -0.042,
+     "SIDM": 0.018,
+     "standard": -0.003
+    },
+    "VCC 2048": {
+     "formula": 0.206,
+     "SIDM": 0.268,
+     "standard": 0.245
+    }
+   }
+  },
+  "dm_fraction": {
+   "obs_mean": 0.643,
+   "formula_mean": 0.549,
+   "sidm_mean": 0.494,
+   "mean_obs_minus_formula": 0.094,
+   "per_galaxy": {
+    "VCC 0308": {
+     "obs": 0.656,
+     "formula": 0.617
+    },
+    "VCC 0523": {
+     "obs": 0.658,
+     "formula": 0.639
+    },
+    "VCC 0929": {
+     "obs": 0.688,
+     "formula": 0.531
+    },
+    "VCC 1036": {
+     "obs": 0.751,
+     "formula": 0.515
+    },
+    "VCC 1087": {
+     "obs": 0.585,
+     "formula": 0.656
+    },
+    "VCC 1261": {
+     "obs": 0.676,
+     "formula": 0.538
+    },
+    "VCC 1431": {
+     "obs": 0.59,
+     "formula": 0.323
+    },
+    "VCC 1861": {
+     "obs": 0.549,
+     "formula": 0.623
+    },
+    "VCC 2048": {
+     "obs": 0.637,
+     "formula": 0.502
+    }
+   }
+  },
+  "jam_over_dispersion_mean_dex": -0.017,
+  "flags": {
+   "ok": 9
+  }
+ },
+ "overlap": {
+  "forecast9_128": [
+   "VCC 0308",
+   "VCC 0523",
+   "VCC 1036",
+   "VCC 1087",
+   "VCC 1261",
+   "VCC 1431",
+   "VCC 1861"
+  ],
+  "virus_de": [
+   "VCC 0308",
+   "VCC 1261",
+   "VCC 1861",
+   "VCC 2048"
+  ],
+  "n_forecast9": 128
+ }
+}

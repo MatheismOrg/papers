@@ -1,0 +1,20 @@
+PROTOCOL T232 (session SA73, 5 December 2026, written at 00:30 PST). A LOOK (queue item 47), after T231. Data: Rys et
+al. 2014 (MNRAS 439, 284; arXiv:1312.4546) Table 1: distance, circularized r-band R_e, sigma_e, (M/L)_dyn from JAM
+mass-follows-light models within 1 R_e, total r-band luminosity, and (M/L)_pop for the Virgo objects (Bell et al. 2003
+colors, diet Salpeter IMF). Seen so far: the table captions and the two header rows of each table; no values.
+
+Construction (as forecast 9, score182.row): r = 4/3 R_e; stars M* = (M/L)_pop x L, g_bar = G (M*/2) / r^2. Observed:
+ (a) JAM: g_obs = G (M/L)_dyn (L/2) / r^2 (mass follows light: half the mass inside the 3D half-light radius, 4/3 R_e);
+ (b) dispersion: g_obs = 3 sigma_e^2 / r (forecast 9's estimator), for comparison with (a).
+Predictions: the frozen formula (MOGF0IESBC, log M_t 11.339), self-interaction 1 cm^2/g (score182.sidm_g), standard
+halos (score182.g_std).
+Report per galaxy and as mean, rms, median of e = log10(g_obs / g_pred) for (a) and (b); the formula's rms minus the
+self-interaction rms with the 20,000-draw paired bootstrap (seed 20261204), as information only (about nine galaxies,
+too few for forecast 9's marks); the dark-matter fraction inside 4/3 R_e implied by (a), 1 - (M/L)_pop / (M/L)_dyn,
+against the formula's 1 - g_bar / g_pred; the overlap with VIRUS-dE's nine and with forecast 9's 128 dwarfs.
+Primary sample: the objects with (M/L)_pop. Checks: (M/L)_pop lowered by 0.15 dex (a Kroupa IMF; Bernardi et al. 2010,
+Table 2: diet Salpeter 0.15 dex and Kroupa 0.30 dex below Salpeter); all objects, the field ones given the primary
+sample's median (M/L)_pop.
+Reading rules set now: totals agree if the mean e of the formula under (a) is within 0.1 dex; formula high if it is
+-0.1 or lower; formula low if +0.1 or higher. Split: the dark-matter fractions agree if their mean difference is within
+0.1, and differ otherwise. The formula leads self-interaction here if its rms under (a) is lower; no significance claim.
