@@ -109,3 +109,11 @@ trend is gone in g and z
 too (0.13 to 0.15), but the error meets the forecast in g and r and not in z (0.116), where the atlas finds only 0.65 of
 the NASA-Sloan Atlas light, and fits to the outer isophotes alone fail, so the pass depends on the band. The formula
 and standard halos are tied on these galaxies; MOND's relation stays at 0.18 dex.
+
+# Added at 20:39 PST (T219)
+
+## Table 11 and Note S11, forecast 6, the z band (T219)
+
+The z-band miss is not in the NASA-Sloan Atlas fluxes, whose r - z colors agree with the SDSS model photometry of the same
+galaxies within 0.03 mag; inside the same isophote the atlas's own r - z is 0.19 mag bluer than SDSS's, while its g - r
+agrees, which points to the deep images' z band for these galaxies rather than to the forecast.
