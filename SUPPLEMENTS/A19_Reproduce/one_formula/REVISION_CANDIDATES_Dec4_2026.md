@@ -153,3 +153,7 @@ the ranking is robust. Revision: candidate for the cluster branch, reported sepa
 - Dwarf lensing halos (T207, Treiber et al. 2025, DESI and DES, log M* 8.0-10.1): the formula's halos are heavier than
   measured by 0.24 dex on SPARC's scale (chi2 4.0 per bin; MIXED) or 0.15 on the DESI masses as they are (1.8); the
   excess grows with mass toward forecast 4's range. Standard halos -0.10 (1.4; AGREES). Beside forecast 4. 8/10.
+- CORRECTION to the T207 line (T208): T207 left out the frozen formula's gas term 10^(t w) for gas-rich dwarfs. With it
+  the formula's halos are heavier than measured by 0.29 dex on SPARC's scale (chi2 4.7 per bin; MIXED) or 0.20 on the
+  DESI masses (2.25; MIXED), already 0.1 to 0.2 dex at log M* 8.0-8.3 (inside those bins' errors). Standard halos -0.10
+  (AGREES). These numbers replace T207's. 8/10.

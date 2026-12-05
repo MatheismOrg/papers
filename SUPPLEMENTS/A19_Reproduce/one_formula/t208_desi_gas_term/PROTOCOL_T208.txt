@@ -1,0 +1,16 @@
+PROTOCOL T208 (session SA73, 4 December 2026, written at 18:14 PST, before computing any corrected number): a correction
+of T207's implementation, not a new test.
+
+Finding (reading the code after T207): T207 took the formula's halo from harness_T64.halo, which returns the halo mass
+of the formula WITHOUT its gas term. The paper's frozen formula (MOGF0IESBC, harness_T61) multiplies the halo mass of
+diffuse gas-rich galaxies by 10^(t w), t = 0.1501, w = g L, g = M_gas/M_p, L = -log10 min(Sigma*/Sigma_p, 1),
+Sigma* = M*/(2 pi R_e^2), Sigma_p = 1e10/(2 pi 3^2) Msun/kpc^2; the paper's own lensing prediction (harness_T61.esd)
+includes that factor (threshold 0). T207's protocol named "the halo mass M200c of the frozen MOGF0IESBC", so T207 as
+run did not follow its own protocol for star-forming dwarfs (w > 0). Gas-free systems (w = 0) are unaffected, so the
+other tests that used harness_T64.halo (T181, T182 dwarfs with M_p = M*, T200 Milky Way, T201 and T203 clusters) are
+checked by printing w for their inputs where it is not obviously zero.
+
+Corrected run: exactly T207's data, bins, stellar-mass scales (+0.14 dex primary, none as check), SPARC population
+relations for size and gas, z = 0.1, scores (mean d, chi^2 per bin) and marks, with each bin's formula halo multiplied
+by 10^(t w) computed from that bin's M*, M_p and R_e (harness_T61.gl with threshold 0). Moster unchanged. Both runs
+reported side by side (T207 as run, T208 corrected); the corrected run replaces T207's formula numbers in what is told.
