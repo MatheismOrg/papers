@@ -1,0 +1,29 @@
+PROTOCOL T209 (session SA73, 4 December 2026, written at 18:17 PST). Honest order: written after reading Treiber et al.
+(2025, arXiv:2509.20434v2) Section VI.5 text and after viewing their Figure 9 by eye (the points were seen, not
+measured); before digitizing any number or computing any prediction.
+
+Question: the formula's size term (R_e/3 kpc)^C, C = -0.7119, says that at fixed stellar mass and color a compact dwarf
+has a heavier halo than an extended one. Treiber et al. split their DESI dwarfs by physical size at matched stellar mass
+and matched g-r (Figure 9, bottom right: "DESI large" and "DESI small", NFW halo masses in six stellar-mass bins) and
+report "insufficient evidence" that size correlates with the halo. Is that a test of the size term, and which way does
+it lean?
+
+Data, digitized from the arXiv HTML figure (fiber_color_sb_size_splits.png, 1889 x 1650 pixels), with a script that
+only reads pixels: in the bottom-right panel, each marker's center (centroid of the marker color) and the two ends of
+its horizontal error bar (same color, same row); the x axis calibrated on the major tick marks at 1e10, 1e11 and 1e12
+Msun found in the panel frame. Points are paired by row (stellar-mass bin). The bottom-left panel gives the two halves'
+r-band surface-brightness distributions; their medians (from the histogram steps) give Delta mu, and at matched stellar
+mass and color (matched luminosity) the halves' sizes differ by Delta log R_e = Delta mu / 5, applied to every bin.
+If the digitizing cannot separate the two colors or the bars reliably, the test is stopped and reported as such.
+
+Prediction (formula, frozen MOGF0IESBC with the gas term as T208): at each DESI-fiducial bin's median M* (Treiber Table
+1, +0.14 dex to SPARC's scale; check without), size from the SPARC relation R_rel and gas from the SPARC relation for
+both halves; R_small = R_rel 10^(-Delta/2), R_large = R_rel 10^(+Delta/2); d_pred = log M(R_small) - log M(R_large).
+Standard halos (Moster): d_pred = 0 (no size dependence).
+
+Measured: d_obs = log M_small - log M_large per bin, error = quadrature sum of each point's half-width (mean of its two
+bar halves, in dex). Score: inverse-variance weighted mean of d_obs and its error E; weighted mean of d_pred with the
+same weights (D_pred). Marks: SUPPORTS the size term if |mean d_obs - D_pred| at most E and mean d_obs above 0 by more
+than 2E; AGAINST if mean d_obs is below D_pred by more than 2E; otherwise NOT DECIDED.
+Looks (not scored): the DES surface-brightness split (middle right, high minus low) against the same d_pred, and the
+DES color split (top right, blue minus red), measured difference only (the halves' sizes are not given).

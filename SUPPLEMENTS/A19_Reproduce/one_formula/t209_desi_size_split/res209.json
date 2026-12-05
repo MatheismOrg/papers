@@ -1,0 +1,256 @@
+{
+ "delta_logRe": 0.333,
+ "delta_mu": 1.665,
+ "primary (+0.14 dex to SPARC scale)": {
+  "rows": [
+   {
+    "row": 1,
+    "bin": "9.95 - 10.3",
+    "logMstar": 10.14,
+    "logM_small": 11.017,
+    "logM_large": 11.585,
+    "d_obs": -0.568,
+    "err": 0.341,
+    "err_with_hidden": 0.341,
+    "Re_rel": 4.43,
+    "w_small": -0.0,
+    "w_large": 0.095,
+    "d_pred": 0.179
+   },
+   {
+    "row": 2,
+    "bin": "9.6 - 9.95",
+    "logMstar": 9.79,
+    "logM_small": 11.22,
+    "logM_large": 11.342,
+    "d_obs": -0.122,
+    "err": 0.277,
+    "err_with_hidden": 0.28,
+    "Re_rel": 3.69,
+    "w_small": -0.0,
+    "w_large": 0.185,
+    "d_pred": 0.171
+   },
+   {
+    "row": 3,
+    "bin": "9.25 - 9.6",
+    "logMstar": 9.45,
+    "logM_small": 10.808,
+    "logM_large": 10.692,
+    "d_obs": 0.116,
+    "err": 0.605,
+    "err_with_hidden": 0.605,
+    "Re_rel": 3.09,
+    "w_small": 0.041,
+    "w_large": 0.307,
+    "d_pred": 0.163
+   },
+   {
+    "row": 4,
+    "bin": "8.9 - 9.25",
+    "logMstar": 9.1,
+    "logM_small": 11.359,
+    "logM_large": 11.265,
+    "d_obs": 0.094,
+    "err": 0.269,
+    "err_with_hidden": 0.273,
+    "Re_rel": 2.58,
+    "w_small": 0.145,
+    "w_large": 0.47,
+    "d_pred": 0.157
+   },
+   {
+    "row": 5,
+    "bin": "8.55 - 8.9",
+    "logMstar": 8.75,
+    "logM_small": 11.047,
+    "logM_large": 10.342,
+    "d_obs": 0.705,
+    "err": 0.619,
+    "err_with_hidden": 0.619,
+    "Re_rel": 2.15,
+    "w_small": 0.283,
+    "w_large": 0.669,
+    "d_pred": 0.15
+   },
+   {
+    "row": 6,
+    "bin": "< 8.55",
+    "logMstar": 8.28,
+    "logM_small": 11.231,
+    "logM_large": 10.346,
+    "d_obs": 0.885,
+    "err": 0.85,
+    "err_with_hidden": 0.85,
+    "Re_rel": 1.69,
+    "w_small": 0.517,
+    "w_large": 0.979,
+    "d_pred": 0.14
+   }
+  ],
+  "scores": {
+   "all 6 | err": {
+    "n": 6,
+    "mean_d_obs": -0.043,
+    "E": 0.154,
+    "D_pred": 0.165,
+    "chi2_formula": 7.55,
+    "chi2_zero": 5.51,
+    "mark": "NOT DECIDED"
+   },
+   "dwarfs (3 bins below 9.25) | err": {
+    "n": 3,
+    "mean_d_obs": 0.245,
+    "E": 0.237,
+    "D_pred": 0.155,
+    "chi2_formula": 1.63,
+    "chi2_zero": 2.5,
+    "mark": "NOT DECIDED"
+   },
+   "all 6 | err_with_hidden": {
+    "n": 6,
+    "mean_d_obs": -0.043,
+    "E": 0.155,
+    "D_pred": 0.165,
+    "chi2_formula": 7.53,
+    "chi2_zero": 5.5,
+    "mark": "NOT DECIDED"
+   },
+   "dwarfs (3 bins below 9.25) | err_with_hidden": {
+    "n": 3,
+    "mean_d_obs": 0.248,
+    "E": 0.24,
+    "D_pred": 0.155,
+    "chi2_formula": 1.63,
+    "chi2_zero": 2.5,
+    "mark": "NOT DECIDED"
+   }
+  }
+ },
+ "check (no shift)": {
+  "rows": [
+   {
+    "row": 1,
+    "bin": "9.95 - 10.3",
+    "logMstar": 10.14,
+    "logM_small": 11.017,
+    "logM_large": 11.585,
+    "d_obs": -0.568,
+    "err": 0.341,
+    "err_with_hidden": 0.341,
+    "Re_rel": 4.12,
+    "w_small": -0.0,
+    "w_large": 0.127,
+    "d_pred": 0.176
+   },
+   {
+    "row": 2,
+    "bin": "9.6 - 9.95",
+    "logMstar": 9.79,
+    "logM_small": 11.22,
+    "logM_large": 11.342,
+    "d_obs": -0.122,
+    "err": 0.277,
+    "err_with_hidden": 0.28,
+    "Re_rel": 3.43,
+    "w_small": -0.0,
+    "w_large": 0.231,
+    "d_pred": 0.166
+   },
+   {
+    "row": 3,
+    "bin": "9.25 - 9.6",
+    "logMstar": 9.45,
+    "logM_small": 10.808,
+    "logM_large": 10.692,
+    "d_obs": 0.116,
+    "err": 0.605,
+    "err_with_hidden": 0.605,
+    "Re_rel": 2.88,
+    "w_small": 0.078,
+    "w_large": 0.368,
+    "d_pred": 0.161
+   },
+   {
+    "row": 4,
+    "bin": "8.9 - 9.25",
+    "logMstar": 9.1,
+    "logM_small": 11.359,
+    "logM_large": 11.265,
+    "d_obs": 0.094,
+    "err": 0.269,
+    "err_with_hidden": 0.273,
+    "Re_rel": 2.4,
+    "w_small": 0.196,
+    "w_large": 0.546,
+    "d_pred": 0.155
+   },
+   {
+    "row": 5,
+    "bin": "8.55 - 8.9",
+    "logMstar": 8.75,
+    "logM_small": 11.047,
+    "logM_large": 10.342,
+    "d_obs": 0.705,
+    "err": 0.619,
+    "err_with_hidden": 0.619,
+    "Re_rel": 2.0,
+    "w_small": 0.348,
+    "w_large": 0.757,
+    "d_pred": 0.147
+   },
+   {
+    "row": 6,
+    "bin": "< 8.55",
+    "logMstar": 8.28,
+    "logM_small": 11.231,
+    "logM_large": 10.346,
+    "d_obs": 0.885,
+    "err": 0.85,
+    "err_with_hidden": 0.85,
+    "Re_rel": 1.57,
+    "w_small": 0.596,
+    "w_large": 1.078,
+    "d_pred": 0.138
+   }
+  ],
+  "scores": {
+   "all 6 | err": {
+    "n": 6,
+    "mean_d_obs": -0.043,
+    "E": 0.154,
+    "D_pred": 0.162,
+    "chi2_formula": 7.48,
+    "chi2_zero": 5.51,
+    "mark": "NOT DECIDED"
+   },
+   "dwarfs (3 bins below 9.25) | err": {
+    "n": 3,
+    "mean_d_obs": 0.245,
+    "E": 0.237,
+    "D_pred": 0.153,
+    "chi2_formula": 1.64,
+    "chi2_zero": 2.5,
+    "mark": "NOT DECIDED"
+   },
+   "all 6 | err_with_hidden": {
+    "n": 6,
+    "mean_d_obs": -0.043,
+    "E": 0.155,
+    "D_pred": 0.162,
+    "chi2_formula": 7.46,
+    "chi2_zero": 5.5,
+    "mark": "NOT DECIDED"
+   },
+   "dwarfs (3 bins below 9.25) | err_with_hidden": {
+    "n": 3,
+    "mean_d_obs": 0.248,
+    "E": 0.24,
+    "D_pred": 0.152,
+    "chi2_formula": 1.63,
+    "chi2_zero": 2.5,
+    "mark": "NOT DECIDED"
+   }
+  }
+ }
+}

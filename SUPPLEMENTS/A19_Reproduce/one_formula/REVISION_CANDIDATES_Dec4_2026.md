@@ -157,3 +157,8 @@ the ranking is robust. Revision: candidate for the cluster branch, reported sepa
   the formula's halos are heavier than measured by 0.29 dex on SPARC's scale (chi2 4.7 per bin; MIXED) or 0.20 on the
   DESI masses (2.25; MIXED), already 0.1 to 0.2 dex at log M* 8.0-8.3 (inside those bins' errors). Standard halos -0.10
   (AGREES). These numbers replace T207's. 8/10.
+- Size split of dwarf lensing (T209, Treiber et al. 2025 Figure 9, digitized): DESI dwarfs split by size (a factor 2.15)
+  at matched stellar mass and color: small minus large -0.04 +- 0.15 dex against the formula's +0.17 (1.4 errors; not
+  decided); with the DES surface-brightness split (+0.05 +- 0.07, halves' sizes assumed like DESI's) about 2 errors
+  below. Color split: no difference at matched stellar mass (not a test without sizes). One sentence beside the size
+  pattern, and an LSST forecast. 5/10.

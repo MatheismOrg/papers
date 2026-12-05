@@ -1,0 +1,26 @@
+{
+ "ticks_px": [
+  248.5,
+  372.5,
+  496.5
+ ],
+ "mag_per_px": 0.016129032258064484,
+ "large": {
+  "baseline_px": 1523.5,
+  "n_cols": 233,
+  "median_mu": 23.079,
+  "q16": 22.199,
+  "q84": 23.925,
+  "peak_mu": 23.347
+ },
+ "small": {
+  "baseline_px": 1525.0,
+  "n_cols": 181,
+  "median_mu": 21.414,
+  "q16": 20.534,
+  "q84": 22.224,
+  "peak_mu": 21.54
+ },
+ "delta_mu_large_minus_small": 1.665,
+ "delta_logRe": 0.333
+}
