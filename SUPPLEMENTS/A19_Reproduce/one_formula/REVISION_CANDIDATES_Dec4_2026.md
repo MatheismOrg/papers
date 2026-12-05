@@ -270,3 +270,8 @@ the ranking is robust. Revision: candidate for the cluster branch, reported sepa
   +0.049): STASH-2 -0.254 MIXED, STASH -0.410 DISAGREES, Moster -0.162 AGREES (T237's -0.30 to -0.33 withdrawn).
   Wording for the revision: STASH-2 agrees with Treiber et al.'s dwarf lensing and is 0.25 dex heavy on Shao et al.'s;
   it removes 0.15 to 0.16 dex of the published formula's excess in every bin. 7/10.
+- Forecast 4 on the direct ladder (T241; CORRECTS T173's 0.37): Mandelbaum et al. (2016) blue centrals at 3 to 10 x
+  10^10 suns with the VAGC masses moved by the direct method step (+0.062 elpetro route, +0.068 Sersic route; T240 with
+  T238's same-photometry offset) instead of T173's +0.177: STASH +0.282 / +0.286 (inside the forecast's 0.1 to 0.3),
+  STASH-2 +0.126 / +0.130. Wording: forecast 4's predicted failure is confirmed at 0.28 to 0.29 dex on the measured
+  ladder (0.24 on the published inputs), as forecast. 7/10.

@@ -1,0 +1,13 @@
+PROTOCOL T241 (session SA73, 5 December 2026, written at 03:18 PST), queue item 57: T173's Mandelbaum et al. (2016)
+blue-central comparison (forecast 4) on the direct stellar-mass ladder. T173 moved the VAGC lens masses to SPARC's
+scale with +0.177 (SPARC minus NSA, measured on large nearby disks) and found the published formula 0.37 dex heavy at
+3 to 10 x 10^10 suns (0.24 on the VAGC inputs), against forecast 4's predicted miss of 0.1 to 0.3. T240 measured the
+base directly (SPARC minus the SAGA recipe on deep photometry, +0.143); with T238's same-photometry SAGA-minus-NSA
+(-0.081 elliptical Petrosian, -0.075 Sersic), the method step from NSA/VAGC kcorrect masses to SPARC's is +0.062 or
++0.068.
+
+Run: T173's mb_dev exactly (its code, re-entered in mb241.py without the KiDS host profiles; T173's files untouched) at
+steps 0 and +0.177 (reproducing T173) and at +0.062 and +0.068; STASH and frozen STASH-2; deviations per bin (log
+predicted minus log measured, M200m) and the mean of the two bins at 3 to 10 x 10^10 suns, as T173 reported.
+Reading: forecast 4's miss on the direct ladder is STASH's two-bin mean at +0.062 and +0.068: "as forecast" if within
+0.1 to 0.3, "larger than forecast" if above 0.3, "smaller" if below 0.1. KiDS (T173's other part) is not rerun here.

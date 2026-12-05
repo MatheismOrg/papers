@@ -263,3 +263,12 @@ NASA-Sloan Atlas overstate this step, because its photometry misses light in lar
 ladder the revised formula agrees with the DESI and DES dwarf lensing of Treiber et al. (0.14 dex heavy) and is 0.25
 dex heavy against Shao et al. (MPA/JHU-calibrated masses, step about 0.19), while the published formula is 0.29 and
 0.41 dex heavy and standard halos 0.10 and 0.16.
+
+# Added at 03:18 PST, 5 December 2026 (T241)
+
+## Section 7 and Table 11, forecast 4: the size of the predicted failure (T241)
+
+On the same direct ladder, the stellar masses of the SDSS lensing centrals (Mandelbaum et al. 2016) sit 0.06 to 0.07
+dex below SPARC's scale, and the formula's halos for star-forming centrals of 3 to 10 x 10^10 suns come out 0.28 to 0.29
+dex heavier than measured (0.24 on the published inputs): the failure forecast 4 predicted, at the top of its 0.1 to 0.3
+range. The revised formula leaves 0.13 dex.
