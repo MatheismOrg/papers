@@ -1,0 +1,14 @@
+PROTOCOL T212 (session SA73, 4 December 2026, written at 18:56 PST, before computing any STASH-2 number for these data).
+The frozen STASH-2 candidate (t162_freeze/FREEZE_STASH2.txt, written at 13:58 PST today, sha256 in FREEZE_STASH2.sha256)
+on the DESI and DES dwarf lensing masses (Treiber et al. 2025, Table 1), data not used for STASH-2: the freeze lists
+the data already used or seen for it, and these are not among them. Honest order: the data were read at 17:51 PST for
+STASH (T207, corrected in T208), after the freeze; STASH-2's numbers for them have not been computed.
+
+STASH-2 (as frozen): published STASH exactly (MOGF0IESBC with its gas term, as T208), except for galaxies holding cold
+gas: the reference halo mass times 10^(-0.1495 g), concentration times 1.15^g, g = (1 - (M*/M_p)^50)(1 - q), q the
+switch; implemented as t149_pick/pick149.py does (the mass factor applied to G43.mass, then the gas term 10^(t w)).
+Inputs exactly as T208 (each bin's median M*, +0.14 dex to SPARC's scale primary, none as check; size and gas from the
+SPARC relations; z = 0.1). Scores and marks exactly as T207 (mean d, chi^2 per bin; AGREES if |mean d| at most 0.20 and
+chi^2 per bin at most 2; DISAGREES if |mean d| above 0.30; otherwise MIXED), with STASH (T208) and Moster alongside.
+Also stated: STASH-2 leaves the size term unchanged, so T209's size split predicts the same for it as for STASH (both
+halves hold gas); that is recorded, not scored.

@@ -170,3 +170,7 @@ the ranking is robust. Revision: candidate for the cluster branch, reported sepa
   profiles (0.085 to 0.089 dex), fails in z on the error mark (0.1162; the z fits carry 0.65 of NSA's z light) and with
   the outer isophotes alone (0.174). In every band the size trend is gone (correlation 0.13 to 0.15). Wording: the size
   trend disappears; the error meets the forecast in r and g, not in z. 8/10.
+- STASH-2 on new data (T212): the frozen STASH-2 candidate (gas-holding galaxies' halos 0.1495 dex lighter, set at
+  higher masses) on the DESI and DES dwarf lensing masses, not used for it: -0.14 (chi2 1.4 per bin) on SPARC's scale and
+  -0.06 (1.1) on DESI masses: AGREES on both, like standard halos (-0.10, 1.4); STASH MIXED (-0.29, -0.20). First
+  independent support for STASH-2. 8/10 (if STASH-2 is offered in the revision).
