@@ -1,0 +1,87 @@
+{
+ "n": 128,
+ "Coma": {
+  "n": 38,
+  "mean_formula": 0.039,
+  "mean_sidm": 0.105,
+  "rms_formula": 0.4017,
+  "rms_sidm": 0.4152,
+  "formula_minus_SIDM": -0.0135,
+  "ci95": [
+   -0.036,
+   0.0067
+  ]
+ },
+ "Fornax": {
+  "n": 30,
+  "mean_formula": 0.015,
+  "mean_sidm": 0.1,
+  "rms_formula": 0.2945,
+  "rms_sidm": 0.3205,
+  "formula_minus_SIDM": -0.026,
+  "ci95": [
+   -0.0624,
+   0.0091
+  ]
+ },
+ "Perseus": {
+  "n": 3,
+  "mean_formula": -0.218,
+  "mean_sidm": -0.192,
+  "rms_formula": 0.2473,
+  "rms_sidm": 0.2286,
+  "formula_minus_SIDM": 0.0187,
+  "ci95": [
+   0.0144,
+   0.0434
+  ]
+ },
+ "Virgo": {
+  "n": 51,
+  "mean_formula": 0.012,
+  "mean_sidm": 0.076,
+  "rms_formula": 0.2321,
+  "rms_sidm": 0.2561,
+  "formula_minus_SIDM": -0.024,
+  "ci95": [
+   -0.0398,
+   -0.0051
+  ]
+ },
+ "groups (NGC 1023, NGC 1407)": {
+  "n": 6,
+  "mean_formula": 0.23,
+  "mean_sidm": 0.287,
+  "rms_formula": 0.2597,
+  "rms_sidm": 0.3136,
+  "formula_minus_SIDM": -0.0539,
+  "ci95": [
+   -0.0728,
+   -0.0348
+  ]
+ },
+ "clusters (Virgo, Fornax, Coma, Perseus)": {
+  "n": 122,
+  "mean_formula": 0.015,
+  "mean_sidm": 0.085,
+  "rms_formula": 0.3092,
+  "rms_sidm": 0.3281,
+  "formula_minus_SIDM": -0.0189,
+  "ci95": [
+   -0.0333,
+   -0.0057
+  ]
+ },
+ "all": {
+  "n": 128,
+  "mean_formula": 0.025,
+  "mean_sidm": 0.094,
+  "rms_formula": 0.3071,
+  "rms_sidm": 0.3275,
+  "formula_minus_SIDM": -0.0204,
+  "ci95": [
+   -0.0346,
+   -0.0073
+  ]
+ }
+}

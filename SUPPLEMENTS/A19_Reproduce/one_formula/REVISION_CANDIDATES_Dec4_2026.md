@@ -213,3 +213,6 @@ the ranking is robust. Revision: candidate for the cluster branch, reported sepa
   give twice the measured dark matter inside 1 r_e (mean -0.29 dex; -0.47 at 0.8 kpc); self-interaction 1 cm^2/g -0.10;
   Moster -0.23. Forecast 10's failure mode in Virgo dEs, beside Andromeda's dSphs (T185); contrasts with forecast 9's
   total accelerations (stars/DM split differs). 8/10.
+- Forecast 9 by environment (T230, a look): the cusps' lead is broad: clusters alone (122) -0.019 (-0.033, -0.006);
+  Virgo (51) -0.024 (range below zero); Fornax -0.026, Coma -0.014 lean the same way; groups (6) -0.054; Perseus (3)
+  +0.019. The formula's total pull is right within 0.04 dex on average; cores fall short by 0.08-0.10. 6/10.

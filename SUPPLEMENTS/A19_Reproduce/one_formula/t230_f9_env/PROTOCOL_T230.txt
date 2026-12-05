@@ -1,0 +1,6 @@
+PROTOCOL T230 (session SA73, 4 December 2026, written at 23:48 PST). A LOOK after forecast 9 was decided and after T229:
+where does the cusps' lead come from? T225's 128 compact dwarfs (primary choices, models and errors unchanged) split by
+environment: Virgo (SMAKCED, Penny et al. 2015 Virgo, Geha et al. 2003), Fornax (SAMI), Coma (Kourkchi), Perseus (Penny
+et al. 2014), and the NGC 1023 and NGC 1407 groups (Penny et al. 2015); also clusters (Virgo, Fornax, Coma, Perseus)
+against groups. For each: n, mean log g_obs/g_pred for the formula and for self-interaction 1 cm^2/g, the rms of each,
+and rms(formula) - rms(SIDM) with a paired bootstrap (20,000 draws, seed 20261204). Description only; no mark.
