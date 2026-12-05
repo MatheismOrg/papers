@@ -190,3 +190,6 @@ the ranking is robust. Revision: candidate for the cluster branch, reported sepa
 - Forecast 6, why z fails (T219): not NSA's z fluxes (NSA r - z agrees with SDSS cModel within 0.03 mag); the atlas's own
   z band is the outlier (r - z 0.19 mag bluer than SDSS's inside the same isophote; g - r agrees). Wording: the error
   meets the forecast in g and r; the z-band miss points to the deep images' z photometry. 6/10.
+- Forecast 3 mass scale (T220): on NSA Sersic masses (7 X-COP brightest galaxies in SDSS) the 2MASS masses come down 0.10
+  dex (M/L_K 0.635): error 0.1303 against the 0.13 mark (not decided by 0.0003); on NSA Petrosian masses 0.1293 (holds).
+  The forecast sits on its line on every scale; offsets -0.01 to -0.04. 5/10.

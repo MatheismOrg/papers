@@ -1,0 +1,12 @@
+PROTOCOL T220 (session SA73, 4 December 2026, written at 20:59 PST, before any NSA value of these galaxies is read). A
+check of the mass scale behind T198 (forecast 3 on X-COP: offset -0.039, error 0.133 with the brightest galaxies' masses
+from 2MASS K at M/L_K 0.8; 0.130 at M/L_K 0.6, 0.138 at 1.0), not a new test: which M/L_K puts those masses on the
+scale of the NASA-Sloan Atlas, the source of the paper's MaNGA central-galaxy inputs (Chabrier-IMF Sersic masses)?
+
+Data: for each X-COP brightest galaxy as chosen in T198 (xsc198.json, first source), the NSA galaxy (SDSS DR17 nsatlas)
+nearest within 10 arcsec, from a box query (fetch220.py): sersic_mass, elpetro_mass, z (masses divided by 0.7^2 for
+h = 0.7 as T176). Measure: delta = median over matches of log10(M_NSA,Sersic / M_2MASS(M/L_K 0.8)), T198's K luminosity
+and distances; implied M/L_K = 0.8 x 10^delta (also with elpetro_mass). Fewer than 4 matches: reported, no rerun.
+Rerun: T198's score198.py rows() and scoring at the implied M/L_K (Sersic primary), gas counted; marks as forecast 3 (holds:
+|offset| at most 0.05 and error below 0.13; fails: |offset| above 0.10 or error above 0.16; otherwise not decided).
+T198's recorded verdict (not decided) stands; this reports where the NSA mass scale puts it.

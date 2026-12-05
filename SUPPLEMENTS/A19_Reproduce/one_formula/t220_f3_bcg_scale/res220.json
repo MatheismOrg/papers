@@ -1,0 +1,137 @@
+{
+ "n_matches": 7,
+ "rows": [
+  {
+   "cluster": "A1795",
+   "sep_arcsec": 0.36,
+   "z_nsa": 0.06204706,
+   "z_cluster": 0.0622,
+   "logM_2MASS_ML08": 11.865,
+   "logM_NSA_sersic": 11.763,
+   "logM_NSA_elpetro": 11.603,
+   "d_sersic": -0.102,
+   "d_elpetro": -0.262
+  },
+  {
+   "cluster": "A2029",
+   "sep_arcsec": 0.43,
+   "z_nsa": 0.02148823,
+   "z_cluster": 0.0773,
+   "logM_2MASS_ML08": 12.259,
+   "logM_NSA_sersic": 10.827,
+   "logM_NSA_elpetro": 10.636,
+   "d_sersic": -1.432,
+   "d_elpetro": -1.623
+  },
+  {
+   "cluster": "A2142",
+   "sep_arcsec": 0.45,
+   "z_nsa": 0.09080672,
+   "z_cluster": 0.0909,
+   "logM_2MASS_ML08": 11.775,
+   "logM_NSA_sersic": 11.685,
+   "logM_NSA_elpetro": 11.578,
+   "d_sersic": -0.09,
+   "d_elpetro": -0.197
+  },
+  {
+   "cluster": "A2255",
+   "sep_arcsec": 0.47,
+   "z_nsa": 0.07399382,
+   "z_cluster": 0.0809,
+   "logM_2MASS_ML08": 11.199,
+   "logM_NSA_sersic": 11.099,
+   "logM_NSA_elpetro": 10.909,
+   "d_sersic": -0.1,
+   "d_elpetro": -0.29
+  },
+  {
+   "cluster": "A644",
+   "sep_arcsec": 0.28,
+   "z_nsa": 0.07039881,
+   "z_cluster": 0.0704,
+   "logM_2MASS_ML08": 11.776,
+   "logM_NSA_sersic": 11.756,
+   "logM_NSA_elpetro": 11.625,
+   "d_sersic": -0.02,
+   "d_elpetro": -0.151
+  },
+  {
+   "cluster": "A85",
+   "sep_arcsec": 2.01,
+   "z_nsa": 0.05001801,
+   "z_cluster": 0.0555,
+   "logM_2MASS_ML08": 11.966,
+   "logM_NSA_sersic": 11.766,
+   "logM_NSA_elpetro": 11.724,
+   "d_sersic": -0.2,
+   "d_elpetro": -0.242
+  },
+  {
+   "cluster": "ZW1215",
+   "sep_arcsec": 0.27,
+   "z_nsa": 0.07676803,
+   "z_cluster": 0.0766,
+   "logM_2MASS_ML08": 11.88,
+   "logM_NSA_sersic": 11.988,
+   "logM_NSA_elpetro": 11.831,
+   "d_sersic": 0.108,
+   "d_elpetro": -0.049
+  }
+ ],
+ "T198_primary": {
+  "formula": {
+   "offset": -0.039,
+   "error": 0.133
+  },
+  "MOND's relation": {
+   "offset": 0.4463,
+   "error": 0.4669
+  },
+  "standard halos": {
+   "offset": -0.037,
+   "error": 0.1325
+  }
+ },
+ "T198_mark": "NOT DECIDED",
+ "delta_sersic": -0.1,
+ "delta_elpetro": -0.242,
+ "implied_ML_sersic": 0.635,
+ "implied_ML_elpetro": 0.458,
+ "rerun at implied M/L_K (NSA Sersic, primary)": {
+  "ML_K": 0.635,
+  "scores": {
+   "formula": {
+    "offset": -0.0257,
+    "error": 0.1303
+   },
+   "MOND's relation": {
+    "offset": 0.4548,
+    "error": 0.4763
+   },
+   "standard halos": {
+    "offset": -0.024,
+    "error": 0.1301
+   }
+  },
+  "mark": "NOT DECIDED"
+ },
+ "rerun at implied M/L_K (NSA elpetro, check)": {
+  "ML_K": 0.458,
+  "scores": {
+   "formula": {
+    "offset": -0.0104,
+    "error": 0.1293
+   },
+   "MOND's relation": {
+    "offset": 0.4647,
+    "error": 0.4875
+   },
+   "standard halos": {
+    "offset": -0.009,
+    "error": 0.1293
+   }
+  },
+  "mark": "HOLDS"
+ }
+}
