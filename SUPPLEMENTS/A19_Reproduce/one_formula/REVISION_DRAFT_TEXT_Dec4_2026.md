@@ -166,3 +166,11 @@ without deciding.
 Built on the formula's own halos, cores from velocity-dependent self-interaction lose to the cusps on these 128 dwarfs from
 0.3 cm^2/g upward (by 0.004 dex at 0.3, 0.020 at 1 and 0.045 at 3, each range clear of zero), while at 0.1 cm^2/g cores
 and cusps cannot be told apart; at these dwarfs' speeds self-interaction must stay below about 0.3 cm^2/g.
+
+# Added at 22:45 PST (T227)
+
+## With the self-interaction limit (T227)
+
+Fuzzy dark matter, with the soliton of Schive et al. (2014) on the formula's halos, is disfavored on these dwarfs only at
+m22 = 0.5, where its dense central soliton predicts too much pull; from m22 = 5 to 20 it fits them as well as the cusps,
+so the compact dwarfs do not repeat the case against fuzzy dark matter made here from gas-rich disks.
