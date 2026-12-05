@@ -1,0 +1,20 @@
+T197 census (session SA73, 4 December 2026, written at 16:49 PST): can forecast 3 be tested on X-COP? No score made.
+
+Forecast 3 (Table 11): clusters chosen by a stated threshold in mass, with their hot gas and brightest galaxies measured;
+holds if the accelerations at 100 to 600 kpc come out within 0.05 dex of the formula on average, with an error below
+0.13 dex; fails if the offset is beyond 0.10 or the error above 0.16.
+
+X-COP (12 clusters; Eckert et al. 2017, 2019, 2022; Ettori et al. 2019), read at the source:
+  - Selection: Planck PSZ1 signal-to-noise above 12, apparent size above 10 arcmin, 0.04 < z < 0.1, low absorption
+    (Eckert et al. 2022, arXiv:2205.01110, Section 2.1). An SZ-signal threshold, which at fixed redshift stands for a
+    mass threshold; the size and redshift cuts are also stated.
+  - Total mass: hydrostatic profiles; NFW fits to the total field per cluster (Eckert et al. 2022 Table 2: R500, M500,
+    M200, c200); backward-NFW masses inside 0.5, 1 and 1.5 Mpc (Ettori et al. 2019, arXiv:1805.00035, Table 1).
+  - Hot gas: gas fractions at R500 and R200 for all twelve (Eckert et al. 2019, arXiv:1805.00034, Table 2); gas profiles
+    inside 600 kpc are in the collaboration's data products, not in the papers' tables.
+  - Brightest galaxies: stellar mass profiles for five only (A644, A1795, A2029, A2142, A2319; dynamical mass-to-light
+    ratios from Loubser et al. 2020), on a scale unlike the paper's (Moster-relation masses).
+Status: testable only after two builds: (1) gas mass inside 100-600 kpc for each cluster (from the X-COP density
+profiles, or a stated universal profile scaled to each cluster's gas fraction), and (2) BCG stellar masses for all twelve
+on the paper's scale (SDSS-based for the northern BCGs, as in T172; the southern ones need another survey). Both are
+substantial; queued as T198 with a plan to hash before any score.
