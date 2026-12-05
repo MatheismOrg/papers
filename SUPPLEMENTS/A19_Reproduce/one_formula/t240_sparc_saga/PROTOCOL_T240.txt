@@ -1,0 +1,17 @@
+PROTOCOL T240 (session SA73, 5 December 2026, written at 02:57 PST), queue item 55. A calibration: the base of the stellar-
+mass ladder without the NSA. SPARC's masses (0.5 L[3.6], the scale the formula was set on) against SAGA-recipe masses
+(Mao et al. 2021: log M* = 1.254 + 1.098 (g - r) - 0.4 M_r, Kroupa, the recipe of Treiber et al.'s DESI masses) from the
+deep Siena Galaxy Atlas 2020 photometry, for the same galaxies at SPARC's distances.
+
+Data: SPARC table 1 (dl173/sparc_table1.tsv, VizieR J/AJ/152/157: Dist, L3.6, Qual, and SIMBAD positions _RA, _DE);
+SGA-2020 ELLIPSE (RA, DEC, D26, G_COG_PARAMS_MTOT, R_COG_PARAMS_MTOT, ELLIPSEBIT) and TRACTOR (MW_TRANSMISSION_G, _R,
+row-aligned) from dl176/SGA-2020.fits. Nothing of the match or of these magnitudes for SPARC galaxies has been read.
+Match: the nearest SGA ellipse within 30 arcsec of each SPARC position; kept if ELLIPSEBIT is 0 and both totals are
+finite. Magnitudes corrected with the transmissions; M_r = r - 5 log10(D / 10 pc) at SPARC's distance; no
+k-correction (z below 0.03).
+Delta = log10(0.5 L[3.6] 1e9) - log10(M*_SAGA): median with bootstrap 95 percent range (2,000 draws, seed 20261205),
+all matched and rotation-curve quality 1 and 2; by SPARC mass below and above 10^9.5.
+Expected from T173 plus T238: about +0.26 (elliptical Petrosian route) or +0.18 (Sersic route); this measures it
+directly with deep photometry.
+Use: Delta is the step for SAGA-recipe masses (Treiber et al., T212); T212 is rerun at Delta as an added check (its
+primary stays as recorded), with its marks.

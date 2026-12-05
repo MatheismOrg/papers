@@ -254,3 +254,12 @@ On the same measured ladder for Treiber et al.'s masses (the SAGA recipe sits 0.
 formula's dwarf halos are 0.16 to 0.21 dex heavier than they measure, and the published formula's 0.31 to 0.36. Across
 the two dwarf lensing studies, the revised formula roughly halves the published formula's excess for star-forming
 dwarfs (0.16 to 0.33 dex left, against 0.31 to 0.48), while standard halos agree within 0.10 to 0.16 dex.
+
+# Added at 02:59 PST, 5 December 2026 (T240; supersedes the two T237 and T238 paragraphs above, which stay on record)
+
+Measured directly on 123 SPARC galaxies with the deep Siena Galaxy Atlas photometry, the SAGA-recipe stellar masses
+used for the DESI dwarfs sit 0.14 dex below SPARC's 3.6 micron masses (0.11 below 10^9.5 suns); routes through the
+NASA-Sloan Atlas overstate this step, because its photometry misses light in large nearby disks. On this direct
+ladder the revised formula agrees with the DESI and DES dwarf lensing of Treiber et al. (0.14 dex heavy) and is 0.25
+dex heavy against Shao et al. (MPA/JHU-calibrated masses, step about 0.19), while the published formula is 0.29 and
+0.41 dex heavy and standard halos 0.10 and 0.16.

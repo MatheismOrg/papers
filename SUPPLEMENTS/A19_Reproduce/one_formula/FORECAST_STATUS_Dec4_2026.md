@@ -15,6 +15,7 @@ for drafted wording see REVISION_DRAFT_TEXT_Dec4_2026.md.
 | 4 (independent shear) | DESI DR1 dwarfs with SDSS shear (Shao et al. 2026, centrals, M200m): STASH 0.29 to 0.38 dex too heavy (MIXED to DISAGREES); frozen STASH-2 0.14 to 0.22 (AGREES on the survey masses, MIXED at the line on SPARC's scale); standard halos 0.16 | T235 |
 | 4 (mass ladder) | MPA/JHU masses sit 0.13 to 0.16 dex below the NSA's at log M* 8 to 10 (60,844 SDSS galaxies), so Shao et al.'s masses need +0.26 to +0.31 dex to reach SPARC's scale, not +0.14; there STASH-2 is 0.30 to 0.33 dex too heavy (MIXED at the line to DISAGREES), STASH 0.45 to 0.48 | T237 |
 | 4 (mass ladder, Treiber) | SAGA-recipe masses sit 0.08 dex below the NSA's, so Treiber et al.'s step is +0.18 to +0.26, not +0.14; T212 there: STASH-2 0.16 (AGREES) to 0.21 (MIXED, chi2 2.6) too heavy, STASH 0.31 to 0.36 (DISAGREES), standard halos 0.10 (AGREES). STASH-2 roughly halves the dwarf excess (0.16 to 0.33 left, against 0.31 to 0.48) | T238 |
+| 4 (mass ladder, direct) | CORRECTS T237 and T238: measured directly on 123 SPARC galaxies with deep Siena Galaxy Atlas photometry, SPARC minus the SAGA recipe is +0.143 (+0.11 below 10^9.5 suns), the step T212 assumed; the NSA routes overstated it by about 0.11 (NSA photometry misses light in large nearby disks). T212 stands (STASH-2 -0.14, AGREES); Shao et al. at the implied +0.19: STASH-2 -0.25 (MIXED), STASH -0.41 | T240 |
 | 5. Deeper sizes and masses for the 50 MaNGA galaxies | Failed as worded (in the paper) | paper |
 | 6. MaNGA accelerations from deeper single-Sersic fits | Siena Galaxy Atlas 2020 fits: undecided, and not a clean test (the fits keep 66 to 77 percent of the light) | T176 |
 | 6 (update) | Single-Sersic fits to the Siena Galaxy Atlas ellipse photometry (44 of 50): HOLDS, error 0.089 dex, correlation with size 0.13 (bootstrap ranges reach the marks); the deep photometry carries 0.84 of NSA's light | T210 |
@@ -74,3 +75,6 @@ Main findings since submission, by weight for a revision (0 to 10):
   its CFHTLenS pass (T217) holds only for steps up to about +0.18 (2 of 3 at +0.26 to +0.31). STASH-2 is about 0.15 dex
   better than STASH everywhere; whether it agrees with lensing of star-forming galaxies depends on the stellar-mass
   ladder, which favors steps of +0.18 to +0.31 for optical masses.
+- 7 (T240, CORRECTION to the two lines above and to T237/T238): the direct ladder (SPARC against the SAGA recipe on
+  deep photometry, 123 galaxies) gives +0.14, not +0.18 to +0.31; the NSA routes overstated it. STASH-2: AGREES with
+  Treiber et al. (-0.14), MIXED on Shao et al. (-0.25 at the implied +0.19); T217's CFHTLenS pass holds to +0.18.

@@ -262,3 +262,11 @@ the ranking is robust. Revision: candidate for the cluster branch, reported sepa
   chi2 150 to 188. So STASH-2's lensing record for star-forming galaxies (T163, T212, T217, T235) rests on the
   stellar-mass ladder: always about 0.15 dex better than STASH, and agreeing only if the optical-to-SPARC step is
   small (below about 0.18). 7/10, with T237 and T238.
+- Direct stellar-mass ladder (T240, a calibration; CORRECTS T237 and T238): SPARC (0.5 L[3.6]) minus SAGA-recipe masses
+  from the deep SGA-2020 photometry of 123 SPARC galaxies = +0.143 (+0.108, +0.164); +0.114 below 10^9.5 suns, +0.145
+  above. The routes through the NSA (+0.26 to +0.31) overstated the step by about 0.11 dex (T173's SPARC-minus-NSA was
+  taken on large nearby disks whose NSA photometry misses light). T212 at +0.143: STASH-2 -0.142 AGREES (T212 stands;
+  T238's "borderline" withdrawn). Shao et al. at +0.192 (direct step plus the same-sample SAGA-minus-MPA/JHU offset,
+  +0.049): STASH-2 -0.254 MIXED, STASH -0.410 DISAGREES, Moster -0.162 AGREES (T237's -0.30 to -0.33 withdrawn).
+  Wording for the revision: STASH-2 agrees with Treiber et al.'s dwarf lensing and is 0.25 dex heavy on Shao et al.'s;
+  it removes 0.15 to 0.16 dex of the published formula's excess in every bin. 7/10.

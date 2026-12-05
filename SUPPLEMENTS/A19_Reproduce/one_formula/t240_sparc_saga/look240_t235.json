@@ -1,0 +1,25 @@
+{
+ "step": 0.192,
+ "parts": {
+  "sparc_minus_saga": 0.143,
+  "saga_minus_nsa": -0.081,
+  "mpa_minus_nsa": -0.13
+ },
+ "scores": {
+  "stash": {
+   "mean_d": -0.41,
+   "chi2_per_bin": 2.36,
+   "mark": "DISAGREES"
+  },
+  "stash2": {
+   "mean_d": -0.254,
+   "chi2_per_bin": 1.05,
+   "mark": "MIXED"
+  },
+  "moster": {
+   "mean_d": -0.162,
+   "chi2_per_bin": 0.38,
+   "mark": "AGREES"
+  }
+ }
+}
