@@ -19,6 +19,7 @@ for drafted wording see REVISION_DRAFT_TEXT_Dec4_2026.md.
 | 7 and 8. Ten gas-rich dwarf disks outside SPARC and Iorio et al. | Not testable: nine LITTLE THINGS dwarfs qualify; BIG-SPARC, which would, is not public | T192 |
 | 9. Cusps against self-interaction cores in ten new gas-poor dwarfs | First test (35 Virgo dwarfs) failed as worded by 0.002 dex; on 103 compact dwarfs (Virgo, Fornax, Coma) cusps lead by 0.013 dex, range -0.029 to +0.001: not decided; about 130 needed; ultra-diffuse galaxies cannot test it | T181 to T183 |
 | 9 (update) | HOLDS on 115 compact gas-poor dwarfs with Penny et al. (2015) group and Virgo dwarfs added: formula minus self-interaction -0.020 (95 percent -0.035 to -0.006); every check holds; T181's narrow Virgo-only failure stays on record | T224 |
+| 9 (confirmed) | Confirmed on 128 compact dwarfs with Geha et al. (2003) Virgo and Penny et al. (2014) Perseus dwarfs added: -0.020 (-0.035 to -0.007), every check holds | T225 |
 | 10. Central densities of four gas-free dwarfs that formed stars for 9 Gyr | Not testable (the new Andromeda densities come from dwarfs that formed stars for 6.5 to 8.3 Gyr), but its failure mode appears: 8 of 11 Andromeda dwarfs lie 0.2 dex or more below the formula's cusps | T185 |
 
 Main findings since submission, by weight for a revision (0 to 10):
@@ -39,3 +40,4 @@ Main findings since submission, by weight for a revision (0 to 10):
   STASH-2 agrees with those data (its second test on unused data); the DESI size split leans against the size term in
   whole halos (T209), as Charlton et al. (2017) did.
 - 9 (T224): forecast 9 holds on 115 compact dwarfs (cusps ahead by 0.020 dex, range clear of zero, every check).
+- 9 (T225): confirmed on 128 compact dwarfs; the 13 added alone lean to the cusps without deciding.

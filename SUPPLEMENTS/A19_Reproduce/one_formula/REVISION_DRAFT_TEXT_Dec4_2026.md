@@ -149,3 +149,12 @@ beat self-interaction cores of 1 cm^2/g by 0.020 dex on 115 compact gas-poor dwa
 and by 0.064 dex on the twelve alone: forecast 9 holds as worded, with every stellar-mass and dispersion choice and
 without the two compact ellipticals; on the Virgo sample alone it had failed by 0.002 dex. Both halo models predict too
 little acceleration for the twelve, the cored ones more; the formula ties MOND's relation on the pooled set.
+
+# Added at 22:04 PST (T225)
+
+## Table 11 and Note S11, forecast 9 confirmed (T225; with T224)
+
+The result survives thirteen further dwarfs not used before, ten Virgo dwarf ellipticals of Geha, Guhathakurta and van der
+Marel (2003) and three Perseus dwarfs of Penny et al. (2014): on all 128 the cusps lead by 0.020 dex (95 percent range
+-0.035 to -0.007), with every stellar-mass choice and without the rotating dwarf; the thirteen alone lean the same way
+without deciding.
