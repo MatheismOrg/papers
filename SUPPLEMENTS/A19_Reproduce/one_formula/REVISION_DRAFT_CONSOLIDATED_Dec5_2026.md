@@ -152,3 +152,17 @@ dwarfs with tilted-ring curves lie outside SPARC and Iorio et al. (2017); the BI
 
 Asadi et al. (2026, arXiv:2611.15852) propose nuclear atomic dark matter; the halos the formula infers could test such
 a particle model.
+
+## Numbers checked (T247, 05:03 PST, 5 December 2026)
+
+Every number above from T198 onward was checked against the result files of its step: forecast 3 (res220.json:
+offsets -0.010 to -0.039, errors 0.1293 to 0.133; T203: gas step 0.173 at +0.017, the formula's route 0.183), the
+Milky Way (T200 README: 8 percent inside 15 kpc, 2 percent beyond), the ladder (res240.json: +0.143, +0.114 below
+10^9.5; look240_t235.json: +0.192), forecast 4 (res241.json: 0.282 and 0.286, 0.237 published; STASH-2 0.126 and
+0.130), the dwarfs (res240.json and look240_t235.json: STASH -0.292 and -0.410, STASH-2 -0.142 and -0.254, Moster
+-0.102 and -0.162), CFHTLenS (sens239.json: 3 of 3 to +0.175, 2 of 3 from +0.258), Iorio (T216: 0.3220 against
+0.3079), forecast 9 (res233.json, res234.json, res230.json: -0.0204 (-0.0346, -0.0073); -0.0255 (-0.042, -0.0101);
+-0.0204 (-0.0458, -0.0029); clusters -0.0189), the limits (res226.json: 0.0042, 0.0204, 0.0452), forecast 10
+(res231.json: -0.055, -0.294; res232.json), and the earlier paragraphs by their READMEs (T183: standard halos 0.353
+against 0.340; T185: -0.471, 8 of 11; T195: -0.44 (-0.75, -0.16), -0.56, -0.55, -0.22; T193: 0.305 against 0.312;
+T205: -0.43). No mismatch found; nothing above was changed by this check.
