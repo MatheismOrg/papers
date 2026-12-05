@@ -1,0 +1,110 @@
+{
+ "Eilers 2019": {
+  "n": 38,
+  "gate": 0.99995,
+  "stash2_halo_logM": 12.114,
+  "STASH": {
+   "inside 15 kpc": {
+    "n": 20,
+    "mean_vmodel_over_vobs": 0.935,
+    "rms_log_g": 0.059,
+    "mean_log_g": 0.059
+   },
+   "beyond 15 kpc": {
+    "n": 18,
+    "mean_vmodel_over_vobs": 0.989,
+    "rms_log_g": 0.051,
+    "mean_log_g": 0.011
+   },
+   "all": {
+    "n": 38,
+    "mean_vmodel_over_vobs": 0.96,
+    "rms_log_g": 0.0554,
+    "mean_log_g": 0.036
+   },
+   "v_model_first_last": [
+    210.8,
+    199.2
+   ]
+  },
+  "STASH-2": {
+   "inside 15 kpc": {
+    "n": 20,
+    "mean_vmodel_over_vobs": 0.939,
+    "rms_log_g": 0.0548,
+    "mean_log_g": 0.055
+   },
+   "beyond 15 kpc": {
+    "n": 18,
+    "mean_vmodel_over_vobs": 0.979,
+    "rms_log_g": 0.0505,
+    "mean_log_g": 0.019
+   },
+   "all": {
+    "n": 38,
+    "mean_vmodel_over_vobs": 0.958,
+    "rms_log_g": 0.0528,
+    "mean_log_g": 0.038
+   },
+   "v_model_first_last": [
+    212.5,
+    195.4
+   ]
+  },
+  "mark": "tied"
+ },
+ "Ou 2023": {
+  "n": 37,
+  "gate": 0.99995,
+  "stash2_halo_logM": 12.114,
+  "STASH": {
+   "inside 15 kpc": {
+    "n": 18,
+    "mean_vmodel_over_vobs": 0.921,
+    "rms_log_g": 0.0714,
+    "mean_log_g": 0.071
+   },
+   "beyond 15 kpc": {
+    "n": 19,
+    "mean_vmodel_over_vobs": 0.977,
+    "rms_log_g": 0.0539,
+    "mean_log_g": 0.022
+   },
+   "all": {
+    "n": 37,
+    "mean_vmodel_over_vobs": 0.95,
+    "rms_log_g": 0.063,
+    "mean_log_g": 0.046
+   },
+   "v_model_first_last": [
+    213.4,
+    198.9
+   ]
+  },
+  "STASH-2": {
+   "inside 15 kpc": {
+    "n": 18,
+    "mean_vmodel_over_vobs": 0.925,
+    "rms_log_g": 0.0676,
+    "mean_log_g": 0.068
+   },
+   "beyond 15 kpc": {
+    "n": 19,
+    "mean_vmodel_over_vobs": 0.966,
+    "rms_log_g": 0.0547,
+    "mean_log_g": 0.031
+   },
+   "all": {
+    "n": 37,
+    "mean_vmodel_over_vobs": 0.946,
+    "rms_log_g": 0.0613,
+    "mean_log_g": 0.049
+   },
+   "v_model_first_last": [
+    215.2,
+    194.2
+   ]
+  },
+  "mark": "tied"
+ }
+}

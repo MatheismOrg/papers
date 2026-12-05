@@ -176,3 +176,5 @@ the ranking is robust. Revision: candidate for the cluster branch, reported sepa
   independent support for STASH-2. 8/10 (if STASH-2 is offered in the revision).
 - CORRECTION to the T212 line: it is STASH-2's second test on unused data, not the first (T163, Velander blue bins:
   chi2 8.85 vs STASH 9.91, standard 6.94; 2 of 3 marks). T212 is the clearer support.
+- STASH-2 on the Milky Way (T215, unused for it): halo 1.3e12 (30 percent lighter, 15 percent more concentrated) fits the
+  Eilers and Ou curves as well as STASH (rms 0.053 vs 0.055; 0.061 vs 0.063): tied. 4/10 (if STASH-2 is offered).

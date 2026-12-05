@@ -1,0 +1,12 @@
+PROTOCOL T215 (session SA73, 4 December 2026, written at 19:16 PST, before any STASH-2 number for the Milky Way). The
+frozen STASH-2 candidate (t162_freeze/FREEZE_STASH2.txt, 13:58 PST) on the Milky Way's rotation curve, which is not
+among the data its freeze lists as used or seen. Honest order: the curves were read at 17:09 PST for STASH (T200), after
+the freeze; STASH-2's curve for them has not been computed.
+
+Exactly T200 (McMillan 2017 baryons as diag_milkyway.py; M* 5.43e10, M_p = M* plus McMillan's gas, R_e 5.75 kpc, z 0;
+Eilers et al. 2019 and Ou, Eilers and Frebel 2023 curves), with STASH-2's two changes for a galaxy holding cold gas:
+the reference halo mass (G43.mass) times 10^(-0.1495 g) and the concentration times 1.15^g, g = (1 - (M*/M_p)^50)(1 - q),
+q the switch; the core and gas term as published. Reported as T200: mean v_model/v_obs inside and beyond 15 kpc and
+overall, rms of log g_obs/g_model, the halo mass and concentration; STASH (T200) alongside.
+Mark per curve (all points): STASH-2 better if its rms is lower than STASH's by more than 0.005 dex, worse if higher by
+more than 0.005, otherwise tied.
