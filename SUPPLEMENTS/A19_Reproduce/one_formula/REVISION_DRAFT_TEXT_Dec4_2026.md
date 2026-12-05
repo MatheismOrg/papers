@@ -1,0 +1,46 @@
+# A19 revision: drafted text for the dwarf findings of 4 December 2026 (T181-T193)
+
+Drafted by session SA73 on 4 December 2026 at 16:40 PST, for use only when the referee reports arrive. Nothing here has
+been sent to the journal; the submitted paper is unchanged. Each paragraph cites the step that supports it (folders in
+this directory). Style as the paper: plain words, no new symbols.
+
+## Section 6.5, after the paragraph on Read, Walker and Steger's eight (T185-T190)
+
+Central densities published after this paper's data now test the formula's cusps in gas-free dwarfs more widely.
+GravSphere models of eleven Andromeda dwarf spheroidals (Collins et al. 2021; Charles et al. 2023; Pickett et al. 2025,
+2026) give dark-matter densities at 150 pc that lie below the formula's by 0.47 dex on average, a factor of three, with
+8 of the 11 lower by 0.2 dex or more. The published history recipe of Read, Agertz and Collins (2016), with nothing
+fitted, matches them (0.22 dex, mean -0.06), and applied to the 27 of the 75 dwarfs with a star-formation time it keeps
+their dispersion scores (0.290 against 0.311 dex). What lowers these densities is not settled. With the same recipe the
+Milky Way's classical dwarfs favor each dwarf's own history over one shared value with Read, Walker and Steger's
+densities but not with those of Hayashi, Chiba and Ishiyama (2020); and Antlia 2 and Crater 2, which formed their stars
+early, lie more than 1 dex below any cusp. Their orbits pass closest to the Milky Way (Pace, Erkal and Li 2022), but
+among the other Milky Way dwarfs the pericenter does not track the central density. The gas gate leaves gas-free
+satellites cusped, and many of them are not; whether star formation or tides make the difference is left open.
+
+## Table 11 and Note S11, forecast 9 (T181-T183)
+
+Tested on 35 Virgo dwarf early types (Toloba et al. 2014), 30 Fornax early-type dwarfs (Eftekhari et al. 2022) and 38
+Coma dwarfs (Kourkchi et al. 2012). The first sample failed it as worded, by 0.002 dex. On all 103 the cusps lead the
+self-interacting cores by 0.013 dex, with a 95 percent range of -0.029 to +0.001: not decided. About 130 such dwarfs
+would decide a gap of this size. Ultra-diffuse galaxies cannot test it: their measured radius lies near or beyond the
+edge of the self-interaction core, where the cored and cusped halos enclose the same mass.
+
+## Table 11 and Note S11, forecast 10 (T185)
+
+Not yet testable: the eleven Andromeda dwarfs with measured central densities formed stars for 6.5 to 8.3 Gyr, not the
+9 Gyr the forecast asks for. The failure it names, densities 0.2 dex or more below the formula's, appears in 8 of them.
+
+## Section 6.6 or Note S11, the new dwarfs and MOND (T182, T183, T193)
+
+On 118 gas-poor dwarfs outside this paper's samples, MOND's relation ties the formula on the 103 compact dwarf early
+types (0.305 against 0.312 dex) and leads overall only through 15 ultra-diffuse galaxies, whose accelerations every
+model overshoots (the formula by 0.28 dex on average); the isolated MOND estimate trails the formula on the compact
+dwarfs (0.342). Standard halos trail the formula on all 118 (0.353 against 0.340).
+
+## Forecasts still waiting for data (T191, T192)
+
+Forecast 2: the current Local Volume Database (December 2026) has the same five qualifying Milky Way dwarfs.
+Forecasts 7 and 8: only nine gas-rich dwarfs with tilted-ring curves lie outside SPARC and Iorio et al. (2017); the
+BIG-SPARC compilation (Haubner et al. 2024) will test them when public. Forecast 1 still needs a stack of spectroscopic
+isolated lenses.
