@@ -1,0 +1,25 @@
+PROTOCOL T210 (session SA73, 4 December 2026, written at 18:34 PST, before any value of the SGA ellipse table was read
+for these galaxies and before any score). The paper's sixth forecast (FORECASTS_T53.txt, 96c0e2e4...) tested again,
+with fits that keep the outer light (T176's Tractor fits lost 23 to 34 percent of it).
+
+Census (done): only 1 of the 50 MaNGA central galaxies is in the deep BCG photometry of Kluge et al. (2020); the Siena
+Galaxy Atlas 2020 (Moustakas et al. 2023) has ellipse photometry on DESI Legacy Imaging Surveys DR9 images (about one
+magnitude or more deeper than SDSS in r) for the 44 matched in T176: isophotal semi-major axes at r = 22 to 26 mag per
+square arcsec in steps of 0.5 (SMA_SBxx, with errors), the r magnitude inside each (R_MAG_SBxx, with errors), the
+curve-of-growth total (R_COG_PARAMS_MTOT), the half-light semi-major axis (R_SMA50) and the axis ratio (BA).
+
+Fit (fit210.py, one single-Sersic profile per galaxy, r band): parameters n (0.5 to 12), R_e (semi-major axis, arcsec)
+and mu_e; data: the isophotal points (mu = xx at a = SMA_SBxx: residual in a, a_model = R_e [1 + (xx - mu_e) ln10 /
+(2.5 b_n)]^n, error SMA_SBxx_ERR with a floor of 2 percent) and the magnitudes inside them (residual m_model - R_MAG_SBxx,
+m_model = m_tot - 2.5 log10 P(2n, b_n (a/R_e)^(1/n)), m_tot = mu_e - 5 log10 R_e - 2.5 log10[2 pi BA n e^b_n Gamma(2n) /
+b_n^(2n)], error R_MAG_SBxx_ERR with a floor of 0.02 mag); least squares from several starting n, the lowest chi^2 kept.
+A galaxy enters the primary set if it has at least 5 isophotal points with a > 0 and magnitudes inside them; the others
+are reported and, in the secondary set, take their NSA values.
+
+Rebuild: T176's f6_full.py (T53's full rebuild) with n and R_e from this fit (R_e in kpc as T176) and M* = NSA Sersic
+mass times the fit's total flux (corrected with the Tractor MW_TRANSMISSION_R of the same SGA galaxy) over NSA's
+sersic_nmgy_r. Scores: the formula's error and the correlation of its residuals with log R_e, bootstrap ranges as T53;
+standard halos and MOND alongside. Marks (the forecast's own): holds if the error is below 0.10 and the correlation
+below 0.3; fails if the error is above 0.116 or the correlation above 0.45; otherwise undecided.
+Also reported: the fit's total flux over NSA's and over the curve-of-growth total, its R_e over NSA's and over R_SMA50,
+its n minus NSA's. Look (not scored): the same rebuild with R_SMA50 and the curve-of-growth total and NSA's n.

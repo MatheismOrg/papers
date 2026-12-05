@@ -162,3 +162,7 @@ the ranking is robust. Revision: candidate for the cluster branch, reported sepa
   decided); with the DES surface-brightness split (+0.05 +- 0.07, halves' sizes assumed like DESI's) about 2 errors
   below. Color split: no difference at matched stellar mass (not a test without sizes). One sentence beside the size
   pattern, and an LSST forecast. 5/10.
+- Forecast 6 tested (T210): single-Sersic fits to the Siena Galaxy Atlas 2020 ellipse photometry (DESI Legacy Surveys DR9
+  images, 44 of the 50 MaNGA central galaxies) give an error of 0.089 dex and a correlation with size of 0.13: the
+  forecast HOLDS on its marks (bootstrap ranges reach them). The deep photometry carries 0.84 of NSA's light with R_e
+  0.175 dex smaller. Formula = standard halos here; MOND 0.18. 8/10.

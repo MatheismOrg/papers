@@ -13,6 +13,7 @@ for drafted wording see REVISION_DRAFT_TEXT_Dec4_2026.md.
 | 4. Star-forming centrals of 3 to 10 x 10^10 suns (a predicted failure) | Failure confirmed; on the rule's SPARC scale the miss is 0.37 dex, larger than the forecast's 0.1 to 0.3 | T173 |
 | 5. Deeper sizes and masses for the 50 MaNGA galaxies | Failed as worded (in the paper) | paper |
 | 6. MaNGA accelerations from deeper single-Sersic fits | Siena Galaxy Atlas 2020 fits: undecided, and not a clean test (the fits keep 66 to 77 percent of the light) | T176 |
+| 6 (update) | Single-Sersic fits to the Siena Galaxy Atlas ellipse photometry (44 of 50): HOLDS, error 0.089 dex, correlation with size 0.13 (bootstrap ranges reach the marks); the deep photometry carries 0.84 of NSA's light | T210 |
 | 7 and 8. Ten gas-rich dwarf disks outside SPARC and Iorio et al. | Not testable: nine LITTLE THINGS dwarfs qualify; BIG-SPARC, which would, is not public | T192 |
 | 9. Cusps against self-interaction cores in ten new gas-poor dwarfs | First test (35 Virgo dwarfs) failed as worded by 0.002 dex; on 103 compact dwarfs (Virgo, Fornax, Coma) cusps lead by 0.013 dex, range -0.029 to +0.001: not decided; about 130 needed; ultra-diffuse galaxies cannot test it | T181 to T183 |
 | 10. Central densities of four gas-free dwarfs that formed stars for 9 Gyr | Not testable (the new Andromeda densities come from dwarfs that formed stars for 6.5 to 8.3 Gyr), but its failure mode appears: 8 of 11 Andromeda dwarfs lie 0.2 dex or more below the formula's cusps | T185 |
@@ -28,4 +29,5 @@ Main findings since submission, by weight for a revision (0 to 10):
 - 7: MOND on the new dwarfs, with both of the paper's MOND answers (T193); size-scaled cores do not remove the size
   pattern (T196).
 - 6: forecast 6 needs fits that keep the outer light (T176).
+- 6 (T210): with the atlas's ellipse photometry the forecast holds on its marks; one sentence in the revision, with the light caveat. 8/10.
 - 5: Asadi et al. (2026) as a particle model to test (T154).
