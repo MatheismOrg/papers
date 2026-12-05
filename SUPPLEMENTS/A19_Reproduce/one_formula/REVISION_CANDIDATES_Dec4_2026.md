@@ -178,3 +178,6 @@ the ranking is robust. Revision: candidate for the cluster branch, reported sepa
   chi2 8.85 vs STASH 9.91, standard 6.94; 2 of 3 marks). T212 is the clearer support.
 - STASH-2 on the Milky Way (T215, unused for it): halo 1.3e12 (30 percent lighter, 15 percent more concentrated) fits the
   Eilers and Ou curves as well as STASH (rms 0.053 vs 0.055; 0.061 vs 0.063): tied. 4/10 (if STASH-2 is offered).
+- STASH-2 on Iorio et al.'s eight gas-rich dwarfs outside SPARC (T216, unused for it): 0.322 against STASH 0.308 dex
+  (+0.014, range +0.001 to +0.023; 6 of 8 worse): STASH-2 WORSE on inner rotation curves (its 1.15 concentration factor),
+  while better on dwarf lensing (T212). 6/10 (if STASH-2 is offered).

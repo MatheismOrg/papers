@@ -1,0 +1,14 @@
+PROTOCOL T216 (session SA73, 4 December 2026, written at 19:35 PST, before any STASH-2 number for these galaxies). The
+frozen STASH-2 candidate (t162_freeze/FREEZE_STASH2.txt, 13:58 PST) on the rotation curves of the eight gas-rich dwarf
+irregulars of Iorio et al. (2017) outside SPARC: not among the data the freeze lists as used or seen. Honest order: the
+published STASH (its core term) was checked on them in November (T61 outside check (d): 0.3079 dex, every point); the
+STASH-2 change (the reference halo mass of a gas-holding galaxy times 10^(-0.1495 g), the concentration times 1.15^g) has
+never been computed for them.
+
+Exactly T61's outside check (d) (t61_core/outside61.py: inputs as FORECAST_T59, every point, inclination at least 30
+degrees, galaxy-weighted rms of log g_obs/g_pred, bootstrap over galaxies with 10000 draws), with STASH-2 beside STASH
+(MOGF0IESBC, frozen) and MOND's relation. STASH-2 implemented as in T212 and T215 (G43.mass times 10^(DM g), the
+concentration factor 'fac' = 1.15^g; core and gas term as published).
+Mark: STASH-2 minus STASH (galaxy-weighted rms, paired bootstrap 95 percent range): better if the range lies below zero,
+worse if above zero, otherwise tied. Looks (not scored): the same with the benchmark's 10 percent cut (three galaxies),
+and the Iorio galaxies shared with SPARC (seen for STASH-2 through SPARC).

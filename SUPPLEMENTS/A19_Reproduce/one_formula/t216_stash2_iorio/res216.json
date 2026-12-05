@@ -1,0 +1,173 @@
+{
+ "frozen": {
+  "t": 0.1501,
+  "kappa": 0.6229,
+  "DM": -0.1495,
+  "FC": 1.15
+ },
+ "d_iorio_outside_all_points (primary)": {
+  "galaxies": 8,
+  "points": 86,
+  "gate_min": 1.0,
+  "STASH": 0.3079,
+  "STASH2": 0.322,
+  "MOND": 0.414,
+  "mean": {
+   "STASH": -0.139,
+   "STASH2": -0.16,
+   "MOND": -0.237
+  },
+  "per_galaxy": {
+   "CVnIdwA": {
+    "STASH": 0.2457,
+    "STASH2": 0.2562,
+    "MOND": 0.4981
+   },
+   "DDO 101": {
+    "STASH": 0.2726,
+    "STASH2": 0.2504,
+    "MOND": 0.247
+   },
+   "DDO 133": {
+    "STASH": 0.0919,
+    "STASH2": 0.0772,
+    "MOND": 0.0635
+   },
+   "DDO 210": {
+    "STASH": 0.3025,
+    "STASH2": 0.3236,
+    "MOND": 0.435
+   },
+   "DDO 216": {
+    "STASH": 0.5318,
+    "STASH2": 0.5613,
+    "MOND": 0.5568
+   },
+   "DDO 52": {
+    "STASH": 0.2229,
+    "STASH2": 0.2355,
+    "MOND": 0.2629
+   },
+   "DDO 53": {
+    "STASH": 0.3768,
+    "STASH2": 0.4036,
+    "MOND": 0.6281
+   },
+   "UGC 8508": {
+    "STASH": 0.2223,
+    "STASH2": 0.2394,
+    "MOND": 0.3086
+   }
+  },
+  "STASH2_minus_STASH": {
+   "diff": 0.0141,
+   "boot95": [
+    0.001,
+    0.0227
+   ],
+   "n_lower": 2,
+   "n_higher": 6
+  },
+  "mark": "STASH-2 worse"
+ },
+ "look: iorio_outside_benchmark_cut": {
+  "galaxies": 3,
+  "points": 26,
+  "gate_min": 1.0,
+  "STASH": 0.1959,
+  "STASH2": 0.1842,
+  "MOND": 0.169,
+  "mean": {
+   "STASH": 0.084,
+   "STASH2": 0.072,
+   "MOND": 0.069
+  },
+  "per_galaxy": {
+   "DDO 101": {
+    "STASH": 0.297,
+    "STASH2": 0.2749,
+    "MOND": 0.2748
+   },
+   "DDO 133": {
+    "STASH": 0.0892,
+    "STASH2": 0.0786,
+    "MOND": 0.0347
+   },
+   "DDO 52": {
+    "STASH": 0.1376,
+    "STASH2": 0.1413,
+    "MOND": 0.095
+   }
+  },
+  "STASH2_minus_STASH": {
+   "diff": -0.0117,
+   "boot95": [
+    -0.0221,
+    0.0036
+   ],
+   "n_lower": 2,
+   "n_higher": 1
+  },
+  "mark": "tied"
+ },
+ "look: iorio_shared_all_points": {
+  "galaxies": 7,
+  "points": 139,
+  "gate_min": 1.0,
+  "STASH": 0.2574,
+  "STASH2": 0.2667,
+  "MOND": 0.3164,
+  "mean": {
+   "STASH": -0.15,
+   "STASH2": -0.154,
+   "MOND": -0.203
+  },
+  "per_galaxy": {
+   "DDO 126": {
+    "STASH": 0.334,
+    "STASH2": 0.3498,
+    "MOND": 0.4047
+   },
+   "DDO 154": {
+    "STASH": 0.0809,
+    "STASH2": 0.0998,
+    "MOND": 0.1077
+   },
+   "DDO 168": {
+    "STASH": 0.2051,
+    "STASH2": 0.2185,
+    "MOND": 0.2844
+   },
+   "DDO 50": {
+    "STASH": 0.4085,
+    "STASH2": 0.4127,
+    "MOND": 0.4544
+   },
+   "DDO 87": {
+    "STASH": 0.0297,
+    "STASH2": 0.0391,
+    "MOND": 0.0851
+   },
+   "NGC 2366": {
+    "STASH": 0.3627,
+    "STASH2": 0.3734,
+    "MOND": 0.4491
+   },
+   "WLM": {
+    "STASH": 0.0648,
+    "STASH2": 0.0805,
+    "MOND": 0.1705
+   }
+  },
+  "STASH2_minus_STASH": {
+   "diff": 0.0093,
+   "boot95": [
+    0.0059,
+    0.0132
+   ],
+   "n_lower": 0,
+   "n_higher": 7
+  },
+  "mark": "STASH-2 worse"
+ }
+}
