@@ -1,0 +1,331 @@
+{
+ "galaxies": {
+  "And I": {
+   "lvdb": "andromeda_01",
+   "rho150_obs": 30000000.0,
+   "sig_dex": 0.477,
+   "source": "Pickett+2026 Table 2",
+   "tau90_Gyr_ago": 5.5,
+   "tau_source": "Pickett+2026: quenched ~5-6 Gyr ago (Savino+2025)",
+   "t_SF": 8.3,
+   "Re_kpc": 0.747,
+   "logMstar": 6.773,
+   "r150_over_Re": 0.201,
+   "qualifies_f10": false,
+   "pred": {
+    "N": 254200000.0,
+    "G": 254200000.0,
+    "H1": 66740000.0,
+    "P": 99600000.0
+   },
+   "err": {
+    "N": -0.928,
+    "G": -0.928,
+    "H1": -0.347,
+    "P": -0.521
+   },
+   "sidm_flag": "ok",
+   "sidm_r1": 1.207
+  },
+  "And III": {
+   "lvdb": "andromeda_03",
+   "rho150_obs": 140000000.0,
+   "sig_dex": 0.21,
+   "source": "Pickett+2026 Table 2",
+   "tau90_Gyr_ago": 5.5,
+   "tau_source": "same",
+   "t_SF": 8.3,
+   "Re_kpc": 0.268,
+   "logMstar": 6.029,
+   "r150_over_Re": 0.56,
+   "qualifies_f10": false,
+   "pred": {
+    "N": 182000000.0,
+    "G": 182000000.0,
+    "H1": 104100000.0,
+    "P": 104500000.0
+   },
+   "err": {
+    "N": -0.114,
+    "G": -0.114,
+    "H1": 0.129,
+    "P": 0.127
+   },
+   "sidm_flag": "ok",
+   "sidm_r1": 0.817
+  },
+  "And V": {
+   "lvdb": "andromeda_05",
+   "rho150_obs": 170000000.0,
+   "sig_dex": 0.122,
+   "source": "Pickett+2026 Table 2",
+   "tau90_Gyr_ago": 5.5,
+   "tau_source": "same",
+   "t_SF": 8.3,
+   "Re_kpc": 0.302,
+   "logMstar": 5.953,
+   "r150_over_Re": 0.496,
+   "qualifies_f10": false,
+   "pred": {
+    "N": 160500000.0,
+    "G": 160500000.0,
+    "H1": 85690000.0,
+    "P": 103100000.0
+   },
+   "err": {
+    "N": 0.025,
+    "G": 0.025,
+    "H1": 0.297,
+    "P": 0.217
+   },
+   "sidm_flag": "ok",
+   "sidm_r1": 0.708
+  },
+  "And VII": {
+   "lvdb": "andromeda_07",
+   "rho150_obs": 50000000.0,
+   "sig_dex": 0.37,
+   "source": "Pickett+2026 Table 2",
+   "tau90_Gyr_ago": 5.5,
+   "tau_source": "same",
+   "t_SF": 8.3,
+   "Re_kpc": 0.775,
+   "logMstar": 7.345,
+   "r150_over_Re": 0.194,
+   "qualifies_f10": false,
+   "pred": {
+    "N": 205800000.0,
+    "G": 205800000.0,
+    "H1": 80400000.0,
+    "P": 61810000.0
+   },
+   "err": {
+    "N": -0.614,
+    "G": -0.614,
+    "H1": -0.206,
+    "P": -0.092
+   },
+   "sidm_flag": "ok",
+   "sidm_r1": 1.557
+  },
+  "And IX": {
+   "lvdb": "andromeda_09",
+   "rho150_obs": 80000000.0,
+   "sig_dex": 0.272,
+   "source": "Pickett+2026 Table 2",
+   "tau90_Gyr_ago": 5.5,
+   "tau_source": "same",
+   "t_SF": 8.3,
+   "Re_kpc": 0.393,
+   "logMstar": 5.685,
+   "r150_over_Re": 0.381,
+   "qualifies_f10": false,
+   "pred": {
+    "N": 141400000.0,
+    "G": 141400000.0,
+    "H1": 58940000.0,
+    "P": 114500000.0
+   },
+   "err": {
+    "N": -0.247,
+    "G": -0.247,
+    "H1": 0.133,
+    "P": -0.156
+   },
+   "sidm_flag": "ok",
+   "sidm_r1": 0.536
+  },
+  "And XXXI": {
+   "lvdb": "lacerta_1",
+   "rho150_obs": 50000000.0,
+   "sig_dex": 0.213,
+   "source": "Pickett+2026 Table 2",
+   "tau90_Gyr_ago": 5.5,
+   "tau_source": "same",
+   "t_SF": 8.3,
+   "Re_kpc": 0.52,
+   "logMstar": 6.717,
+   "r150_over_Re": 0.288,
+   "qualifies_f10": false,
+   "pred": {
+    "N": 164900000.0,
+    "G": 164900000.0,
+    "H1": 74900000.0,
+    "P": 75340000.0
+   },
+   "err": {
+    "N": -0.518,
+    "G": -0.518,
+    "H1": -0.175,
+    "P": -0.178
+   },
+   "sidm_flag": "ok",
+   "sidm_r1": 1.0
+  },
+  "And XXXII": {
+   "lvdb": "cassiopeia_3",
+   "rho150_obs": 30000000.0,
+   "sig_dex": 0.199,
+   "source": "Pickett+2026 Table 2",
+   "tau90_Gyr_ago": 5.5,
+   "tau_source": "same",
+   "t_SF": 8.3,
+   "Re_kpc": 0.922,
+   "logMstar": 7.193,
+   "r150_over_Re": 0.163,
+   "qualifies_f10": false,
+   "pred": {
+    "N": 217100000.0,
+    "G": 217100000.0,
+    "H1": 66310000.0,
+    "P": 71180000.0
+   },
+   "err": {
+    "N": -0.86,
+    "G": -0.86,
+    "H1": -0.344,
+    "P": -0.375
+   },
+   "sidm_flag": "ok",
+   "sidm_r1": 1.393
+  },
+  "And VI": {
+   "lvdb": "andromeda_06",
+   "rho150_obs": 140000000.0,
+   "sig_dex": 0.162,
+   "source": "Pickett+2025 abstract",
+   "tau90_Gyr_ago": 6.8,
+   "tau_source": "Pickett+2025: 90% formed ~6.8 Gyr ago (Savino+2025)",
+   "t_SF": 7.0,
+   "Re_kpc": 0.399,
+   "logMstar": 6.753,
+   "r150_over_Re": 0.376,
+   "qualifies_f10": false,
+   "pred": {
+    "N": 174900000.0,
+    "G": 174900000.0,
+    "H1": 101600000.0,
+    "P": 73560000.0
+   },
+   "err": {
+    "N": -0.097,
+    "G": -0.097,
+    "H1": 0.139,
+    "P": 0.28
+   },
+   "sidm_flag": "ok",
+   "sidm_r1": 1.13
+  },
+  "And XXIII": {
+   "lvdb": "andromeda_23",
+   "rho150_obs": 50000000.0,
+   "sig_dex": 0.327,
+   "source": "Pickett+2025 abstract",
+   "tau90_Gyr_ago": 7.3,
+   "tau_source": "Pickett+2025: ~7.3 Gyr ago",
+   "t_SF": 6.5,
+   "Re_kpc": 0.896,
+   "logMstar": 6.137,
+   "r150_over_Re": 0.167,
+   "qualifies_f10": false,
+   "pred": {
+    "N": 137200000.0,
+    "G": 137200000.0,
+    "H1": 41570000.0,
+    "P": 104600000.0
+   },
+   "err": {
+    "N": -0.438,
+    "G": -0.438,
+    "H1": 0.08,
+    "P": -0.321
+   },
+   "sidm_flag": "ok",
+   "sidm_r1": 0.565
+  },
+  "And XXI": {
+   "lvdb": "andromeda_21",
+   "rho150_obs": 26000000.0,
+   "sig_dex": 0.329,
+   "source": "Collins+2021 abstract",
+   "tau90_Gyr_ago": 5.5,
+   "tau_source": "not stated in Collins+2021; Pickett+2026: M31 satellites quenched ~5-6 Gyr ago",
+   "t_SF": 8.3,
+   "Re_kpc": 0.73,
+   "logMstar": 5.809,
+   "r150_over_Re": 0.205,
+   "qualifies_f10": false,
+   "pred": {
+    "N": 120700000.0,
+    "G": 120700000.0,
+    "H1": 32760000.0,
+    "P": 107900000.0
+   },
+   "err": {
+    "N": -0.667,
+    "G": -0.667,
+    "H1": -0.1,
+    "P": -0.618
+   },
+   "sidm_flag": "ok",
+   "sidm_r1": 0.457
+  },
+  "And XXV": {
+   "lvdb": "andromeda_25",
+   "rho150_obs": 27000000.0,
+   "sig_dex": 0.306,
+   "source": "Charles+2023 abstract",
+   "tau90_Gyr_ago": 5.8,
+   "tau_source": "Charles+2023: 90% formed 5.8 Gyr ago (Weisz+2019)",
+   "t_SF": 8.0,
+   "Re_kpc": 0.562,
+   "logMstar": 5.865,
+   "r150_over_Re": 0.267,
+   "qualifies_f10": false,
+   "pred": {
+    "N": 144500000.0,
+    "G": 144500000.0,
+    "H1": 47230000.0,
+    "P": 113400000.0
+   },
+   "err": {
+    "N": -0.728,
+    "G": -0.728,
+    "H1": -0.243,
+    "P": -0.623
+   },
+   "sidm_flag": "ok",
+   "sidm_r1": 0.556
+  }
+ },
+ "forecast10": {
+  "n_qualifying": 0,
+  "qualifying": [],
+  "n_SF_9Gyr": 0,
+  "n_inside_0p3Re": 7,
+  "verdict": "not decided: fewer than four qualify"
+ },
+ "look_all_eleven": {
+  "n": 11,
+  "rms": {
+   "N": 0.564,
+   "G": 0.564,
+   "H1": 0.219,
+   "P": 0.368
+  },
+  "mean": {
+   "N": -0.471,
+   "G": -0.471,
+   "H1": -0.058,
+   "P": -0.205
+  },
+  "G_minus_H1": {
+   "diff": 0.345,
+   "ci95": [
+    0.2,
+    0.451
+   ]
+  },
+  "n_below_formula_by_0p2": 8
+ }
+}

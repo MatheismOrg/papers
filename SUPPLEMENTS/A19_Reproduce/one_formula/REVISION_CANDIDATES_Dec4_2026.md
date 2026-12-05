@@ -102,3 +102,8 @@ the ranking is robust. Revision: candidate for the cluster branch, reported sepa
 - Forecast 9 on 103 compact dwarf early types (T183: Virgo 35, Fornax 30, Coma 38): cusps ahead of the self-interaction
   cores by 0.013 dex, range -0.029 to +0.001, undecided on the edge; about 130 such dwarfs would settle it if the gap
   holds. Formula, MOND's relation and standard halos tie within 0.01 dex there; the cores are worst. 8/10.
+- Forecast 10 and the Andromeda dwarfs (T185): not testable yet (the 11 Andromeda dwarf spheroidals with 2021-2026
+  GravSphere densities formed stars for 6.5 to 8.3 Gyr, not 9). But on all 11 the formula's cusps are about three times
+  too dense at 150 pc (mean -0.47 dex, rms 0.56; 8 of 11 lower by 0.2 dex or more), while the published history recipe
+  fits with nothing fitted (rms 0.22; difference +0.35, range +0.20 to +0.45). The gas gate misses something in gas-free
+  dwarfs (history or tides); say so in Section 6.5 and at forecast 10. 9/10.

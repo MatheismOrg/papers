@@ -1,0 +1,29 @@
+PROTOCOL T185 (session SA73, 4 December 2026, written at 16:13 PST). The paper's tenth forecast (Table 11), tested on the
+Andromeda dwarf spheroidals whose central dark-matter densities were published after the paper's data. Written after
+reading the abstracts of the four density papers (which say that And XXI, XXV and XXIII and five of the seven of Pickett
+et al. 2026 are low, And VI, III and V not) and the table captions of Pickett et al. (2026), and after seeing, in T65's
+inputs, Weisz et al. (2015) tau_90 for And I, II, III, V and VI; before reading any density value, any newer
+star-formation time, or computing any prediction.
+
+Forecast 10: at least four gas-free dwarfs outside the eight of Read, Walker and Steger (2019) whose stars formed over
+at least 9 Gyr, each with a dark-matter density measured inside 0.3 half-light radii; holds if the measured density
+lies within 0.2 dex of the formula's on average; fails if it lies lower by 0.2 dex or more (as in Fornax), in which
+case the gate must be rebuilt on the history of star formation.
+
+Dwarfs: the eleven Andromeda dwarf spheroidals with GravSphere densities at 150 pc: And XXI (Collins et al. 2021,
+arXiv:2102.11890), And XXV (Charles et al. 2023, arXiv:2209.15022), And VI and XXIII (Pickett et al. 2025,
+arXiv:2505.04475), And I, III, V, VII, IX, XXXI and XXXII (Pickett et al. 2026, arXiv:2606.00221). All are gas-free
+dwarf spheroidals; all eleven are among the paper's 75 dwarfs (LVDB keys andromeda_01, 03, 05, 06, 07, 09, 21, 23, 25,
+lacerta_1, cassiopeia_3), whose inputs (stellar mass with M/L_V = 2, circularized R_e) are used unchanged.
+Star-formation time: t_SF = 13.8 Gyr minus the lookback time by which 90 percent of the stars had formed (tau_90),
+taken in this order: as stated in the density paper itself (Pickett et al. 2025, 2026, from Savino et al. 2025), else
+Weisz et al. (2015, T65's table), else the newest HST value those papers cite. Qualifies for forecast 10 if t_SF is at
+least 9 Gyr and 150 pc is at most 0.3 R_e.
+
+Prediction: the formula's density at 150 pc (t65_history/lib65.py reading G: the frozen final formula, no core without
+gas, so the formula's own cusped halo), nothing fitted.
+Marks (the forecast's own): with at least four qualifying dwarfs, mean e = mean log10(rho_obs / rho_formula); holds if
+|mean e| is below 0.2; fails if mean e is -0.2 or lower; otherwise, or with fewer than four, not decided.
+Reported whatever the count, not marked: all eleven with T65's readings (N no core, G formula, H1 the history recipe of
+Read, Agertz and Collins 2016, P self-interaction 1 cm^2/g), rms and mean of e, and the paired bootstrap of G against H1
+(10,000 draws, seed 20261204), as the paper did for Read's eight (Section 6.5: cusps 0.21 dex, history recipe 0.13).
