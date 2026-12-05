@@ -117,3 +117,23 @@ and standard halos are tied on these galaxies; MOND's relation stays at 0.18 dex
 The z-band miss is not in the NASA-Sloan Atlas fluxes, whose r - z colors agree with the SDSS model photometry of the same
 galaxies within 0.03 mag; inside the same isophote the atlas's own r - z is 0.19 mag bluer than SDSS's, while its g - r
 agrees, which points to the deep images' z band for these galaxies rather than to the forecast.
+
+# Added at 21:21 PST (T215 to T221)
+
+## If STASH-2 is offered: its record on data not used for it (T163, T212, T215 to T218)
+
+Frozen before any of these were read, STASH-2 meets all three of its preset marks on the blue lenses of Hudson et al.
+(2015) at redshifts 0.2 to 0.8 (chi-square 12.4 for 13 bins, against 28.4 for the formula and 32.6 for standard halos)
+and agrees with the DESI and DES dwarf lensing; it ties the formula on the Milky Way's rotation curve, sits between the
+formula and standard halos on the blue lenses of Velander et al. (2014), and is slightly worse than the formula on the
+rotation curves of Iorio et al.'s eight dwarfs outside SPARC (0.322 against 0.308 dex). Taken apart, its lighter halo
+helps those dwarfs and its higher concentration costs them, while the Milky Way prefers the reverse; it is reported as
+frozen.
+
+## Table 11 and Note S11, forecast 3, the stellar-mass scale (T220)
+
+On the NASA-Sloan Atlas masses of the seven X-COP brightest galaxies that SDSS covers, 0.10 dex below the 2MASS values
+used above, the error is 0.1303 dex against the mark of 0.13; on the Atlas's Petrosian masses it is 0.129. The forecast
+sits on its line on every scale, with offsets of -0.01 to -0.04 dex. The largest new threshold-selected sample, 41
+CHEX-MATE clusters with weak-lensing masses (Umetsu et al. 2026), carries per-cluster mass errors near 40 percent and
+cannot decide it; hydrostatic profiles for such a sample would.
