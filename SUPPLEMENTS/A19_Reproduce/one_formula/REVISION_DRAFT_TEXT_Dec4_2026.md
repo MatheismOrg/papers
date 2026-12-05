@@ -230,3 +230,13 @@ SMAKCED, whose instruments give 44 to 69 km/s), the cusps lead the cores by 0.02
 Nor does it rest on any one team: resampling the six teams that measured the dwarfs, as well as the dwarfs, keeps the
 cusps ahead (0.020 dex, 95 percent range 0.003 to 0.046), and leaving out any one team keeps the lead with its whole
 range on the cusps' side.
+
+# Added at 01:35 PST, 5 December 2026 (T235)
+
+## Beside forecast 4: dwarf halo masses from independent shear (T235)
+
+With DESI DR1 dwarfs and the SDSS shear catalog (Shao et al. 2026), whose sources are independent of the DES and KiDS
+shear used by Treiber et al. (2025), the published formula's halos for star-forming dwarfs of 10^8 to 10^10 suns are
+again too heavy, by 0.29 to 0.38 dex (M200m of centrals), and the gas-gated reduction of the revised formula takes 0.15
+to 0.16 dex off in every bin, leaving 0.14 to 0.22 dex depending on the stellar-mass scale; standard halos run 0.16 dex
+heavy against these measurements.

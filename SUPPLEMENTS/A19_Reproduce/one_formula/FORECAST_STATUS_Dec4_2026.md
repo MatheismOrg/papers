@@ -12,6 +12,7 @@ for drafted wording see REVISION_DRAFT_TEXT_Dec4_2026.md.
 | 3. Clusters chosen by a mass threshold, gas and brightest galaxies measured | X-COP, 12 clusters (Planck SZ S/N above 12): offset -0.039 dex (meets 0.05), error 0.133 (pass mark 0.13, fail mark 0.16): not decided, on the edge | T197, T198 |
 | 4. Star-forming centrals of 3 to 10 x 10^10 suns (a predicted failure) | Failure confirmed; on the rule's SPARC scale the miss is 0.37 dex, larger than the forecast's 0.1 to 0.3 | T173 |
 | 4 (wider) | The same excess in dwarfs of 10^8 to 10^10 suns (DESI and DES lensing): the formula's halos 0.20 to 0.29 dex too heavy, standard halos within 0.10; the frozen STASH-2 agrees (-0.14 and -0.06) | T207, T208, T212 |
+| 4 (independent shear) | DESI DR1 dwarfs with SDSS shear (Shao et al. 2026, centrals, M200m): STASH 0.29 to 0.38 dex too heavy (MIXED to DISAGREES); frozen STASH-2 0.14 to 0.22 (AGREES on the survey masses, MIXED at the line on SPARC's scale); standard halos 0.16 | T235 |
 | 5. Deeper sizes and masses for the 50 MaNGA galaxies | Failed as worded (in the paper) | paper |
 | 6. MaNGA accelerations from deeper single-Sersic fits | Siena Galaxy Atlas 2020 fits: undecided, and not a clean test (the fits keep 66 to 77 percent of the light) | T176 |
 | 6 (update) | Single-Sersic fits to the Siena Galaxy Atlas ellipse photometry (44 of 50): HOLDS, error 0.089 dex, correlation with size 0.13 (bootstrap ranges reach the marks); the deep photometry carries 0.84 of NSA's light | T210 |

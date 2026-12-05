@@ -239,3 +239,8 @@ the ranking is robust. Revision: candidate for the cluster branch, reported sepa
   (-0.0458, -0.0029), 1.1 percent of draws above zero: holds; five teams (Geha with Perseus) the same; leave-one-team-
   out: all six hold (-0.015 to -0.026); teams weighted equally -0.022, four of six favor the cusps. Join with T233 in
   one sentence. 6/10.
+- STASH-2 on DESI DR1 dwarf lensing with SDSS shear (T235, Shao, Zu et al. 2026, arXiv:2609.04351; third unused-data
+  test): four dwarf bins (log M* 8.1 to 9.9), centrals, M200m: STASH -0.378 (chi2 2.04, DISAGREES), STASH-2 -0.222
+  (0.84, MIXED, 0.02 outside AGREES), Moster -0.162 (AGREES) on SPARC's scale; survey masses: STASH -0.29 (MIXED),
+  STASH-2 -0.14 (AGREES), Moster -0.16. STASH-2 removes 0.15 to 0.16 dex in every bin; these data sit lower than all
+  three recipes. With T212 beside forecast 4. 6/10.

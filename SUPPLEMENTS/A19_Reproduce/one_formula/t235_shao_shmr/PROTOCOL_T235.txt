@@ -1,0 +1,26 @@
+PROTOCOL T235 (session SA73, 5 December 2026, written at 01:33 PST), queue item 51: the frozen STASH-2 (FREEZE_STASH2.txt,
+sha256 7ecb1d88...) on dwarf halo masses it has not seen: Shao, Zu et al. (2026, arXiv:2609.04351), DESI DR1 BGS lenses
+with the SDSS DR7 shear catalog (sources independent of Treiber et al.'s DES and KiDS), centrals isolated with a
+satellite HOD. A third test of STASH-2 on unused data, beside STASH (with its gas term, as T208) and Moster.
+
+Read before this plan: the abstract, Sections II, VI.3 and VI.4 (text only), the table captions and header rows. Not
+read: any table value. Stated in their text: their dwarf masses agree with Treiber et al.'s (where STASH ran 0.20 to
+0.29 dex heavy and STASH-2 agreed, T208 and T212), so the outcome is partly expected; this tests whether it repeats on
+independent shear data.
+Definitions from their text: cosmology Omega_m 0.3, sigma_8 0.8, h 0.7; M_h = M200m; stellar masses in h^-2 M_sun and
+halo masses in h^-1 M_sun (so +0.310 and +0.155 dex to M_sun with h 0.7); stellar masses from CIGALE fits calibrated to
+MPA/JHU; log<M_h> (Table 3) is the average halo mass of the central galaxies in each stellar-mass bin.
+
+Data: Table 3, log<M_h> with its posterior range (error = the mean of the two bars), for the four dwarf bins
+(7.8 <= log M* < 9.6 in their units); bin edges and redshift range from Table 1 (z = the midpoint of z_min and z_max).
+Predictions exactly as T212 (stash2_212.halos and desi207.moster): each bin's stellar mass = the midpoint of its edges
+plus 0.310, plus 0.14 dex to SPARC's scale (primary; none as check), size and gas from the SPARC relations, the bin's z;
+the formula's M200c converted to M200m with its own NFW concentration (c from M.halo, scaled by 1.15^g for STASH-2) at
+the bin's z (Omega_m 0.3, flat); Moster's halo converted the same way with its c_dm14 concentration.
+Score and marks exactly as T207 and T212: d = log<M_h> (in M_sun, M200m) minus the prediction per bin; mean d over the
+four bins; chi^2 per bin; AGREES if |mean d| is at most 0.20 and chi^2 per bin at most 2; DISAGREES if |mean d| is above
+0.30; otherwise MIXED.
+Checks: (1) no shift to SPARC's scale; (2) the measured averages turned into medians for a 0.2 dex log-normal scatter
+of halo mass at fixed stellar mass (d - 0.046); (3) information only: the four Milky-Way-like bins (9.6 to 10.6) with
+the same star-forming inputs (colors mixed there, and the paper's own lensing calibration used SDSS data at these
+masses, so not a clean test).
