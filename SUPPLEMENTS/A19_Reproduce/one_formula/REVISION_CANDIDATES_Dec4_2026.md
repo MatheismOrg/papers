@@ -209,3 +209,7 @@ the ranking is robust. Revision: candidate for the cluster branch, reported sepa
 - Warm dark matter on the 128 dwarfs (T228, a look): 1 keV disfavored (-0.033); 2 keV and heavier indistinguishable from
   cold. With T226 and T227: the compact dwarfs limit self-interaction (below about 0.3 cm^2/g) much more than warm or
   fuzzy dark matter. 4/10.
+- VIRUS-dE dark-matter densities (T229, a look): nine gas-free Virgo dEs (orbit-superposition models): the formula's cusps
+  give twice the measured dark matter inside 1 r_e (mean -0.29 dex; -0.47 at 0.8 kpc); self-interaction 1 cm^2/g -0.10;
+  Moster -0.23. Forecast 10's failure mode in Virgo dEs, beside Andromeda's dSphs (T185); contrasts with forecast 9's
+  total accelerations (stars/DM split differs). 8/10.

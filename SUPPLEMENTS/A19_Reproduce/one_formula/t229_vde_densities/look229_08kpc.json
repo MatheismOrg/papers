@@ -1,0 +1,53 @@
+{
+ "summary": {
+  "mean": -0.472,
+  "rms": 0.557
+ },
+ "rows": [
+  {
+   "galaxy": "VCC 200",
+   "log_rho_formula_08": 7.955,
+   "e_formula_08": -0.631
+  },
+  {
+   "galaxy": "VCC 308",
+   "log_rho_formula_08": 7.976,
+   "e_formula_08": -0.681
+  },
+  {
+   "galaxy": "VCC 543",
+   "log_rho_formula_08": 8.038,
+   "e_formula_08": -0.9
+  },
+  {
+   "galaxy": "VCC 856",
+   "log_rho_formula_08": 7.949,
+   "e_formula_08": -0.225
+  },
+  {
+   "galaxy": "VCC 1261",
+   "log_rho_formula_08": 8.035,
+   "e_formula_08": -0.279
+  },
+  {
+   "galaxy": "VCC 1528",
+   "log_rho_formula_08": 8.011,
+   "e_formula_08": 0.037
+  },
+  {
+   "galaxy": "VCC 1861",
+   "log_rho_formula_08": 7.946,
+   "e_formula_08": -0.33
+  },
+  {
+   "galaxy": "VCC 1910",
+   "log_rho_formula_08": 7.969,
+   "e_formula_08": -0.378
+  },
+  {
+   "galaxy": "VCC 2048",
+   "log_rho_formula_08": 8.06,
+   "e_formula_08": -0.861
+  }
+ ]
+}

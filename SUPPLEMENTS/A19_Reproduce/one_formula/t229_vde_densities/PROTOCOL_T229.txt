@@ -1,0 +1,17 @@
+PROTOCOL T229 (session SA73, 4 December 2026, written at 23:26 PST, after reading the captions and column headers of the
+VIRUS-dE papers (Lipka et al., arXiv:2409.10518 and arXiv:2409.11458); the first row of each table (VCC 200) was seen
+when the headers were printed; no other value read, no score made). A LOOK, not forecast 10: forecast 10 asks for
+densities inside 0.3 half-light radii in dwarfs that formed stars for at least 9 Gyr; these nine gas-free Virgo dwarf
+ellipticals have dark-matter densities averaged within one effective radius and single stellar-population ages, not
+formation durations. The look asks whether the formula's cusped halos give their measured dark-matter densities.
+
+Data: VIRUS-dE II Table 1: log10 of the average dark-matter density within 1 r_e (Msun/kpc^3) and the volume-averaged
+dark-matter slope eta_DM within 0.8 kpc; VIRUS-dE I Table 1: distance, log M*, r_e in arcsec. r_e in kpc = r_e(arcsec)
+x distance.
+Predictions (frozen formula MOGF0IESBC halo for a gas-free dwarf, M_p = M*, z = 0, R_e = r_e, no core): the dark-matter
+mass (1 - f_b) M_NFW(< r_e) over (4/3) pi r_e^3; the same with self-interaction 1 cm^2/g (score182's solver, Plummer
+baryons of scale r_e) and with the Moster halo (standard). The model's volume-averaged logarithmic slope of the
+dark-matter density within 0.8 kpc for the formula, beside eta_DM.
+Scores: e = log10(rho_obs / rho_pred): mean and rms over the nine, per galaxy. Reading rule set now (the forecast's 0.2 dex
+applied as a look): the formula's densities agree if |mean e| is at most 0.2 dex; they run high if mean e is -0.2 or
+lower; low if +0.2 or higher.
