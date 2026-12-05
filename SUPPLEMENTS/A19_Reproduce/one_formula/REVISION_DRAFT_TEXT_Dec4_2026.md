@@ -174,3 +174,11 @@ and cusps cannot be told apart; at these dwarfs' speeds self-interaction must st
 Fuzzy dark matter, with the soliton of Schive et al. (2014) on the formula's halos, is disfavored on these dwarfs only at
 m22 = 0.5, where its dense central soliton predicts too much pull; from m22 = 5 to 20 it fits them as well as the cusps,
 so the compact dwarfs do not repeat the case against fuzzy dark matter made here from gas-rich disks.
+
+# Added at 23:05 PST (T228)
+
+## With the self-interaction limit (T228)
+
+Warm dark matter, through the lower concentrations of Schneider et al. (2012), is disfavored on these dwarfs only for a
+1 keV thermal relic and cannot be told from cold dark matter at 2 keV or more: the compact dwarfs limit self-interaction
+far more than they limit warm or fuzzy dark matter.
