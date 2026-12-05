@@ -206,3 +206,6 @@ the ranking is robust. Revision: candidate for the cluster branch, reported sepa
 - Fuzzy dark matter on the 128 dwarfs (T227, a look): only m22 = 0.5 disfavored (-0.039, range below zero); m22 1 and 2
   tie; 5 to 20 fit as well as the cusps or slightly better (+0.005 to +0.008, ranges touching zero). The solitons are
   denser than the cusps; the compact dwarfs do not repeat the paper's case against fuzzy dark matter (from disks). 5/10.
+- Warm dark matter on the 128 dwarfs (T228, a look): 1 keV disfavored (-0.033); 2 keV and heavier indistinguishable from
+  cold. With T226 and T227: the compact dwarfs limit self-interaction (below about 0.3 cm^2/g) much more than warm or
+  fuzzy dark matter. 4/10.

@@ -1,0 +1,58 @@
+{
+ "n": 128,
+ "formula": {
+  "rms": 0.3071,
+  "mean": 0.0254
+ },
+ "scan": {
+  "1.0": {
+   "log_Mhm": 10.287,
+   "rms": 0.34,
+   "mean": 0.1414,
+   "formula_minus_WDM": -0.0329,
+   "ci95": [
+    -0.0598,
+    -0.0064
+   ],
+   "disfavored": true,
+   "median_conc_factor": 0.726
+  },
+  "2.0": {
+   "log_Mhm": 9.285,
+   "rms": 0.3104,
+   "mean": 0.0512,
+   "formula_minus_WDM": -0.0033,
+   "ci95": [
+    -0.0105,
+    0.0034
+   ],
+   "disfavored": false,
+   "median_conc_factor": 0.949
+  },
+  "3.0": {
+   "log_Mhm": 8.698,
+   "rms": 0.3078,
+   "mean": 0.0333,
+   "formula_minus_WDM": -0.0007,
+   "ci95": [
+    -0.0029,
+    0.0014
+   ],
+   "disfavored": false,
+   "median_conc_factor": 0.986
+  },
+  "6.0": {
+   "log_Mhm": 7.696,
+   "rms": 0.3071,
+   "mean": 0.0262,
+   "formula_minus_WDM": -0.0001,
+   "ci95": [
+    -0.0003,
+    0.0002
+   ],
+   "disfavored": false,
+   "median_conc_factor": 0.999
+  }
+ },
+ "limit": "m above 1 keV (largest disfavored on the grid)"
+}

@@ -1,0 +1,10 @@
+PROTOCOL T228 (session SA73, 4 December 2026, written at 23:05 PST). A LOOK after forecast 9 was decided: which warm dark
+matter particle masses do the 128 compact gas-poor dwarfs of T225 disfavor? For one sentence beside T226 and T227.
+
+Sample exactly as T225's SUMMARY 1++ (128). Warm halos as the paper's T64 (harness_T64 model MOGF0IESBW): the formula's
+halo with its concentration times (1 + 15 M_hm / M)^(-0.3) (Schneider et al. 2012), half-mode mass M_hm = 1.3e10 / h
+Msun (m / keV)^(-3.33) with h = 0.671 (the harness's), for thermal relic masses m = 1, 2, 3 and 6 keV. Compared with the
+formula's cusped halos (MOGF0IESBC): rms of log g_obs/g_pred, mean, and rms(formula) - rms(warm) with the paired
+bootstrap (20,000 draws, seed 20261204). Reading rule set now: a particle mass is disfavored if the formula's error is
+lower with the range below zero; the stated lower limit is the largest disfavored mass of the grid; if none is
+disfavored, no limit is stated.
