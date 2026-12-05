@@ -1,0 +1,98 @@
+{
+ "selection": {
+  "calibrators": 56,
+  "offset": 2.017,
+  "low_sn": 2,
+  "above_mass_cut": 24
+ },
+ "C check alone": {
+  "n": 37,
+  "rms": {
+   "formula": 0.3141,
+   "SIDM 1 cm2/g": 0.3284,
+   "standard halos": 0.3228,
+   "MOND (no external field)": 0.3139
+  },
+  "mean": {
+   "formula": 0.0632,
+   "SIDM 1 cm2/g": 0.1236,
+   "standard halos": 0.0964,
+   "MOND (no external field)": 0.0347
+  },
+  "formula_minus_SIDM": {
+   "diff": -0.0143,
+   "ci95": [
+    -0.0301,
+    0.004
+   ]
+  },
+  "verdict": "undecided",
+  "flags": {
+   "ok": 37
+  },
+  "logMstar_range": [
+   8.457,
+   9.657
+  ],
+  "formula minus MOND (no external field)": {
+   "diff": 0.0002,
+   "ci95": [
+    -0.0075,
+    0.0108
+   ]
+  },
+  "formula minus standard halos": {
+   "diff": -0.0087,
+   "ci95": [
+    -0.0171,
+    0.0018
+   ]
+  },
+  "fraction r inside r1": 1.0
+ },
+ "Summary 1 with the C check": {
+  "n": 102,
+  "rms": {
+   "formula": 0.2715,
+   "SIDM 1 cm2/g": 0.2855,
+   "standard halos": 0.276,
+   "MOND (no external field)": 0.2665
+  },
+  "mean": {
+   "formula": 0.0089,
+   "SIDM 1 cm2/g": 0.0742,
+   "standard halos": 0.0343,
+   "MOND (no external field)": 0.0021
+  },
+  "formula_minus_SIDM": {
+   "diff": -0.014,
+   "ci95": [
+    -0.0286,
+    0.0004
+   ]
+  },
+  "verdict": "undecided",
+  "flags": {
+   "ok": 102
+  },
+  "logMstar_range": [
+   7.521,
+   9.657
+  ],
+  "formula minus MOND (no external field)": {
+   "diff": 0.005,
+   "ci95": [
+    -0.003,
+    0.0137
+   ]
+  },
+  "formula minus standard halos": {
+   "diff": -0.0045,
+   "ci95": [
+    -0.0093,
+    0.001
+   ]
+  },
+  "fraction r inside r1": 0.99
+ }
+}

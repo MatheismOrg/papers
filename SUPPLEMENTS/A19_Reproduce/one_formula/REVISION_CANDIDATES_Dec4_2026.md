@@ -99,3 +99,6 @@ the ranking is robust. Revision: candidate for the cluster branch, reported sepa
   -0.025 to +0.005, undecided. Restate forecast 9 to require compact dwarfs (radius well inside the core) and about 60
   galaxies. 8/10. Look: MOND's relation (no external field) has the lowest error on the 80 (formula minus MOND +0.025,
   +0.003 to +0.045), driven by the UDGs, which every model overshoots (formula by 0.28 dex); state as a limit. 7/10.
+- Forecast 9 on 103 compact dwarf early types (T183: Virgo 35, Fornax 30, Coma 38): cusps ahead of the self-interaction
+  cores by 0.013 dex, range -0.029 to +0.001, undecided on the edge; about 130 such dwarfs would settle it if the gap
+  holds. Formula, MOND's relation and standard halos tie within 0.01 dex there; the cores are worst. 8/10.

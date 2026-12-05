@@ -1,0 +1,30 @@
+PROTOCOL T183 (session SA73, 4 December 2026, written at 16:05 PST, after reading the table captions, column headers and
+method text of the two Coma papers, and before reading any of their numbers or any SDSS photometry, or making any
+score). The paper's ninth forecast (Table 11; Note S11), tested on a third independent sample, and the compact dwarfs
+pooled.
+
+Forecast 9: on at least ten gas-poor dwarf galaxies in none of the paper's samples, each with a stellar mass, a
+half-light radius and a dynamical mass at or inside that radius, the formula with every coefficient frozen has a lower
+error than the same halos with self-interaction of 1 cm^2/g, with a paired bootstrap range that excludes zero; if the
+self-interacting halos have the lower error, the forecast fails. T181 (Virgo) failed it as worded; T182 found UDGs
+unable to test it (their radius lies near or outside the core) and Fornax undecided.
+
+Sample C, Coma cluster early types: Kourkchi et al. (2012b, MNRAS 420, 2835; arXiv:1110.2648) Table 1: 71 early types
+with HST/ACS F814W photometry (R_e in kpc from Sersic fits, at 100 Mpc, m - M = 35.00) and a velocity dispersion
+(DEIMOS from Kourkchi et al. 2012a, arXiv:1110.2649, or Matkovic and Guzman 2005, or Cody et al. 2009, as listed).
+Left out: the eight blue galaxies of 2012a's Table 9 (young light, possible gas). Stellar mass: Taylor et al. (2011),
+log M* = 1.15 + 0.70 (g - i) - 0.4 M_i, with SDSS DR17 model magnitudes of the nearest PhotoObj galaxy within 3 arcsec
+of the listed position, corrected for Galactic extinction, M_i = i - 35.00 (the same recipe as SAMI-Fornax's masses).
+Galaxies with no SDSS match are left out. Dwarfs: log M* at most 9.7 (the top of the Virgo and Fornax samples, 9.48
+and 9.60, rounded up). R_e as listed (not circularized; no axis ratio is tabulated).
+
+Construction and models exactly as T181 and T182 (r = 4/3 R_e; g_obs = 3 sigma^2 / r; g_bar = G (M*/2) / r^2; formula
+MOGF0IESBC frozen with M_p = M*, z = 0; self-interaction sigma/m = 1 / (1 + (v/344 km/s)^2) cm^2/g, t_age 10 Gyr,
+Plummer baryons of scale R_e, on the formula's halo without its core). MOND's relation and standard halos reported,
+not marked.
+
+Score: e = log10(g_obs / g_pred); rms; paired bootstrap of rms(formula) - rms(SIDM), 20,000 draws, seed 20261204.
+Marks (the forecast's own) on: sample C alone; Summary 1, declared primary, the compact dwarf early types pooled
+(T181 Virgo, T182 Fornax, sample C); Summary 2, everything so far (T181, T182 A and B, C). A galaxy in two samples is
+counted once. Also reported for each: the fraction of galaxies whose radius r lies inside the core radius r1, and the
+formula minus MOND and minus standard differences with their ranges (reported, not marked). All counts reported.
