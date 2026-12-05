@@ -1,0 +1,14 @@
+PROTOCOL T200 (session SA73, 4 December 2026, written at 17:08 PST, after reading the table caption of Ou, Eilers and Frebel
+(2023) and before reading its numbers or computing any prediction). A check of the paper's Milky Way statement (Section
+5, "Four limits remain": "the formula predicts its rotation curve within 7 percent of the Gaia-based curve (Eilers et al.
+2019), but with a halo of 1.8 x 10^12 suns, against 1.37 x 10^12 in McMillan's fit"), with the final formula and the
+newer Gaia DR3 curve that reaches further out.
+
+Baryons: McMillan (2017), as the paper's diag_milkyway.py (bulge as a point mass, discs by rings, gas discs with holes).
+Formula: the final formula (harness_T61 MOGF0IESBC: A, B, C 11.7481, 0.8178, -0.7119; M_t 11.339; t 0.1501, kappa
+0.6229) with M* = 5.43e10, M_p = M* + gas (McMillan's HI and H2), R_e = 5.75 kpc (Lian et al. 2024), z = 0, evaluated
+through H.gpred at each radius with the baryonic acceleration of the McMillan model (its core gate included).
+Curves: Eilers et al. (2019, Table 1, 5 to 25 kpc) and Ou, Eilers and Frebel (2023, arXiv:2303.12838, Table 1, Gaia DR3).
+Reported (no mark; a check of a statement): for each curve, the mean of v_model / v_obs and the rms of log10(g_obs /
+g_model) inside 15 kpc and beyond; the formula's halo mass; the NFW halo mass (same c(M)) that would match each curve on
+average beyond 15 kpc.

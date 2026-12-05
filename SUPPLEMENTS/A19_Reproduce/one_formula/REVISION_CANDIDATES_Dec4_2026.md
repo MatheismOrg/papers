@@ -134,3 +134,7 @@ the ranking is robust. Revision: candidate for the cluster branch, reported sepa
   (2MASS K) counted: offset -0.039 dex (meets the 0.05 mark), error 0.133 (misses 0.13 by 0.003; failing mark 0.16):
   not decided, on the edge; holds with M/L_K 0.6. Two low-concentration mergers (A1644, A2255) carry most of the error.
   Formula = standard halos here (switch on); MOND's relation leaves a factor 2.8. 8/10.
+- Milky Way (T200): with the final formula and McMillan's baryons the paper's statement stands on Eilers et al. (2019)
+  (6.5 percent low inside 15 kpc, 1 percent beyond) and nearly on the Gaia DR3 curve of Ou et al. (2023) (8 percent low
+  inside 15 kpc, 2 percent beyond); the model is flatter than the measured decline at 23-27 kpc (12-15 percent high at
+  the last two points). The outer average would take a 2.0-2.2e12 NFW halo; the tension is profile, not mass. 5/10.
