@@ -1,0 +1,29 @@
+{
+ "paper LVDB, pericenter MW+LMC": [
+  "canes_venatici_1",
+  "draco_1",
+  "fornax_1",
+  "leo_2",
+  "ursa_minor_1"
+ ],
+ "paper LVDB, pericenter MW only": [
+  "antlia_2",
+  "canes_venatici_1",
+  "fornax_1",
+  "leo_2"
+ ],
+ "current LVDB, pericenter MW+LMC": [
+  "canes_venatici_1",
+  "draco_1",
+  "fornax_1",
+  "leo_2",
+  "ursa_minor_1"
+ ],
+ "current LVDB, pericenter MW only": [
+  "antlia_2",
+  "canes_venatici_1",
+  "fornax_1",
+  "leo_2"
+ ],
+ "dispersion source changed since the paper": []
+}
