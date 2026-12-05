@@ -14,6 +14,6 @@ Mark: NO.
 Reading. The paper's dwarfs ask for a shallower size term, not a steeper one, and the change does nothing for the new
 dwarfs or their size pattern. At 4/3 R_e a cusped halo's acceleration barely changes with radius, so scaling the halo's
 mass with size moves every dwarf's prediction by a modest factor without giving the measured fall of acceleration with
-size (which goes almost as 1/R_e at fixed stellar mass); a halo-mass size term would need an exponent near -3 to do
-that, and the disks rule that out. With T196 (cores do not do it either), the size pattern is not reachable by the
+size; absorbing the -0.44 slope would take a much steeper exponent (roughly -2, since a cusped halo's inner acceleration
+scales about as the cube root of its mass), which the paper's dwarfs do not choose (-0.43) and the disks rule out. With T196 (cores do not do it either), the size pattern is not reachable by the
 formula's present ingredients; it is a stated open point. sizeexp205.py -> res205.json.
