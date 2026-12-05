@@ -130,3 +130,7 @@ the ranking is robust. Revision: candidate for the cluster branch, reported sepa
 - Size pattern and cores (T196): a core that grows with the galaxy (history recipe at its largest) moves the size slope
   only from -0.44 to -0.36 on the 118 new dwarfs (range still excludes zero); on the paper's 27 dwarfs with times, -0.75
   to -0.68 with own histories. The size pattern is not a cusp-core matter. 7/10 (one sentence beside T195's).
+- Forecast 3 on X-COP (T198): 12 clusters chosen by Planck SZ signal, 48 points at 100-600 kpc, gas and brightest galaxy
+  (2MASS K) counted: offset -0.039 dex (meets the 0.05 mark), error 0.133 (misses 0.13 by 0.003; failing mark 0.16):
+  not decided, on the edge; holds with M/L_K 0.6. Two low-concentration mergers (A1644, A2255) carry most of the error.
+  Formula = standard halos here (switch on); MOND's relation leaves a factor 2.8. 8/10.

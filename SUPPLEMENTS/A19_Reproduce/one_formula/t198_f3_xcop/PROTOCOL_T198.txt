@@ -1,0 +1,26 @@
+PROTOCOL T198 (session SA73, 4 December 2026, written at 16:50 PST, after reading the table captions of the four X-COP
+papers (T197 census) and before reading any of their numbers, any SDSS photometry, or computing any acceleration).
+Forecast 3 (Table 11) on the X-COP clusters.
+
+Forecast 3: clusters chosen by a stated threshold in mass, with their hot gas and brightest galaxies measured; HOLDS if
+the accelerations at 100 to 600 kpc come out within 0.05 dex of the formula on average, with an error below 0.13 dex;
+FAILS if the offset is beyond 0.10 or the error above 0.16; otherwise not decided.
+
+Clusters: the 12 X-COP clusters (Planck PSZ1 S/N above 12, theta_500 above 10 arcmin, 0.04 < z < 0.1), each kept if
+its brightest cluster galaxy has SDSS DR17 photometry and an MPA-JHU stellar mass (the others are listed, not scored).
+Observed accelerations: g_obs(r) = G M(<r) / r^2 from the NFW fit to the total field of Ettori et al. (2019, Table 1:
+c200 and M200, backward method), at r = 100, 200, 400 and 600 kpc (four points per cluster, as the paper's clusters
+have several radii); check: M(<0.5 Mpc) of the same table at 500 kpc.
+Baryons: hot gas M_gas(<r) = f_gas,500 M500 (Eckert et al. 2019, Table 2; Ettori et al. 2019's M500) times the
+fraction of the gas inside R500 that lies inside r for the stacked X-COP density profile (Ghirardini et al. 2019,
+Table 5, median n_e E(z)^-2 against r/R500, integrated in spheres); the brightest galaxy as a Hernquist sphere of its
+stellar mass with a = R_e / 1.8153.
+Brightest galaxy: the brightest SDSS galaxy (r-band model magnitude) with a spectroscopic redshift within 0.01 (1+z)
+of the cluster's, within 100 kpc of the X-COP centre (Ghirardini et al. 2019, Table 1 position). Stellar mass on the
+paper's (Moster) scale as T172: MPA-JHU lgm_tot_p50 minus the red-galaxy MPA-VAGC offset of T165 at its mass, plus
+0.4 (petroMag_r - modelMag_r); R_e = deVRad_r (de Vaucouleurs radius, r band), circularized with deVAB_r.
+Formula: the final formula (harness_T61 MOGF0IESBC: A, B, C 11.7481, 0.8178, -0.7119; M_t 11.339; t 0.1501, kappa
+0.6229), cluster rows as the paper's (kind CLASH_outer, M_p = M* of the brightest galaxy, z the cluster's).
+Score: e = log10(g_obs / g_pred) at each point; offset = mean of e over all points; error = rms of e over all points;
+the forecast's marks as above. Also reported, not marked: per cluster, the 500 kpc check, MOND's relation and standard
+halos, and the same with the gas left out of g_bar.

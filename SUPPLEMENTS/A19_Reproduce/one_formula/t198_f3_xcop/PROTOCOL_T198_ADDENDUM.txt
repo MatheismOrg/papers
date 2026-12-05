@@ -1,0 +1,14 @@
+ADDENDUM to PROTOCOL T198 (written at 16:52 PST, after reading the SDSS candidates of fetch198.py and before computing any
+acceleration). The plan's SDSS rule for the brightest galaxy fails: SDSS has spectroscopic candidates for only 6 of the
+12 clusters, and in A85, A1795 and A2029 its photometry of the central cD galaxy is broken into pieces or missing (the
+"brightest" candidates are satellites of 16.8 to 18.3 mag, or a central fragment of 18.3 mag). So the brightest galaxy is
+taken instead from the 2MASS Extended Source Catalog (VizieR VII/233), uniform over all 12 clusters:
+  - the brightest K-band source (k_m_ext, extrapolated total magnitude) within 100 kpc of the X-COP centre;
+  - L_K from k_m_ext at the luminosity distance of the cluster's redshift (flat cosmology, H0 70, Omega_m 0.3), Galactic
+    extinction and K-corrections ignored (both below 0.1 mag at these redshifts and wavelength), M_K,sun = 3.28;
+  - stellar mass M* = 0.8 L_K (the paper's mass-to-light ratio for early types at 3.6 microns, both bands tracing the old
+    stars); checks at 0.6 and 1.0, reported not marked;
+  - R_e = k_r_eff (K-band half-light radius) at the cluster's angular-diameter distance.
+Everything else as PROTOCOL_T198. Since the forecast's offset depends on the brightest galaxies' mass scale (the
+formula's cluster halos come from the Moster relation, steep at these masses), the checks at 0.6 and 1.0 are reported
+beside the marked result.
