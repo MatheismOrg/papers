@@ -1,0 +1,245 @@
+{
+ "rows": [
+  {
+   "name": "Read: UMi",
+   "pace": "UMi",
+   "rperi": 55.7,
+   "rperi_nL": 41.8,
+   "G": -0.028,
+   "H1": 0.019,
+   "G_hay": 0.164,
+   "H1_hay": 0.211
+  },
+  {
+   "name": "Read: Draco",
+   "pace": "Dra",
+   "rperi": 58.0,
+   "rperi_nL": 40.4,
+   "G": 0.151,
+   "H1": 0.195,
+   "G_hay": 0.149,
+   "H1_hay": 0.194
+  },
+  {
+   "name": "Read: Sculptor",
+   "pace": "Scl",
+   "rperi": 44.9,
+   "rperi_nL": 55.0,
+   "G": -0.191,
+   "H1": -0.144,
+   "G_hay": -0.034,
+   "H1_hay": 0.013
+  },
+  {
+   "name": "Read: Sextans",
+   "pace": "Sxt",
+   "rperi": 82.2,
+   "rperi_nL": 82.8,
+   "G": -0.01,
+   "H1": 0.2,
+   "G_hay": -0.401,
+   "H1_hay": -0.191
+  },
+  {
+   "name": "Read: Leo I",
+   "pace": "Leo I",
+   "rperi": 47.5,
+   "rperi_nL": 42.9,
+   "G": -0.07,
+   "H1": 0.099,
+   "G_hay": 0.103,
+   "H1_hay": 0.273
+  },
+  {
+   "name": "Read: Leo II",
+   "pace": "Leo II",
+   "rperi": 61.4,
+   "rperi_nL": 54.3,
+   "G": 0.09,
+   "H1": 0.155,
+   "G_hay": 0.13,
+   "H1_hay": 0.195
+  },
+  {
+   "name": "Read: Carina",
+   "pace": "Car",
+   "rperi": 77.9,
+   "rperi_nL": 104.6,
+   "G": -0.155,
+   "H1": 0.092,
+   "G_hay": -0.182,
+   "H1_hay": 0.065
+  },
+  {
+   "name": "Read: Fornax",
+   "pace": "For",
+   "rperi": 76.7,
+   "rperi_nL": 85.2,
+   "G": -0.512,
+   "H1": 0.003,
+   "G_hay": -0.323,
+   "H1_hay": 0.191
+  },
+  {
+   "name": "H23: Antlia 2",
+   "pace": "Ant II",
+   "rperi": 38.2,
+   "rperi_nL": 50.7,
+   "G": -1.632,
+   "H1": -1.485,
+   "G_hay": -1.632,
+   "H1_hay": -1.485
+  },
+  {
+   "name": "H23: Bootes I",
+   "pace": "Boo I",
+   "rperi": 37.9,
+   "rperi_nL": 35.3,
+   "G": 0.034,
+   "H1": 0.051,
+   "G_hay": 0.034,
+   "H1_hay": 0.051
+  },
+  {
+   "name": "H23: Canes Venatici I",
+   "pace": "CVn I",
+   "rperi": 84.5,
+   "rperi_nL": 68.7,
+   "G": -0.15,
+   "H1": 0.04,
+   "G_hay": -0.15,
+   "H1_hay": 0.04
+  },
+  {
+   "name": "H23: Crater 2",
+   "pace": "Cra II",
+   "rperi": 24.0,
+   "rperi_nL": 35.8,
+   "G": -1.155,
+   "H1": -1.041,
+   "G_hay": -1.155,
+   "H1_hay": -1.041
+  },
+  {
+   "name": "H23: Eridanus II",
+   "pace": "Eri II",
+   "rperi": 114.4,
+   "rperi_nL": 212.9,
+   "G": 0.251,
+   "H1": 0.266,
+   "G_hay": 0.251,
+   "H1_hay": 0.266
+  },
+  {
+   "name": "H23: Ursa Major I",
+   "pace": "UMa I",
+   "rperi": 49.9,
+   "rperi_nL": 46.5,
+   "G": 0.367,
+   "H1": 0.379,
+   "G_hay": 0.367,
+   "H1_hay": 0.379
+  }
+ ],
+ "all 14": {
+  "G vs rperi": {
+   "n": 14,
+   "spearman": 0.336,
+   "p_pos": 0.1234,
+   "p_neg": 0.8802
+  },
+  "G vs rperi_nL": {
+   "n": 14,
+   "spearman": -0.059,
+   "p_pos": 0.5839,
+   "p_neg": 0.4217
+  },
+  "H1 vs rperi": {
+   "n": 14,
+   "spearman": 0.516,
+   "p_pos": 0.033,
+   "p_neg": 0.9681
+  },
+  "H1 vs rperi_nL": {
+   "n": 14,
+   "spearman": 0.2,
+   "p_pos": 0.2508,
+   "p_neg": 0.7545
+  },
+  "G_hay vs rperi": {
+   "n": 14,
+   "spearman": 0.191,
+   "p_pos": 0.2595,
+   "p_neg": 0.7442
+  },
+  "G_hay vs rperi_nL": {
+   "n": 14,
+   "spearman": -0.121,
+   "p_pos": 0.6661,
+   "p_neg": 0.3384
+  },
+  "H1_hay vs rperi": {
+   "n": 14,
+   "spearman": 0.262,
+   "p_pos": 0.18,
+   "p_neg": 0.8246
+  },
+  "H1_hay vs rperi_nL": {
+   "n": 14,
+   "spearman": 0.015,
+   "p_pos": 0.4824,
+   "p_neg": 0.5257
+  }
+ },
+ "without Antlia 2 and Crater 2": {
+  "G vs rperi": {
+   "n": 12,
+   "spearman": 0.014,
+   "p_pos": 0.4846,
+   "p_neg": 0.5234
+  },
+  "G vs rperi_nL": {
+   "n": 12,
+   "spearman": -0.301,
+   "p_pos": 0.8327,
+   "p_neg": 0.173
+  },
+  "H1 vs rperi": {
+   "n": 12,
+   "spearman": 0.28,
+   "p_pos": 0.1888,
+   "p_neg": 0.8165
+  },
+  "H1 vs rperi_nL": {
+   "n": 12,
+   "spearman": 0.056,
+   "p_pos": 0.4333,
+   "p_neg": 0.5743
+  },
+  "G_hay vs rperi": {
+   "n": 12,
+   "spearman": -0.231,
+   "p_pos": 0.7653,
+   "p_neg": 0.2407
+  },
+  "G_hay vs rperi_nL": {
+   "n": 12,
+   "spearman": -0.392,
+   "p_pos": 0.9013,
+   "p_neg": 0.104
+  },
+  "H1_hay vs rperi": {
+   "n": 12,
+   "spearman": -0.133,
+   "p_pos": 0.6641,
+   "p_neg": 0.3444
+  },
+  "H1_hay vs rperi_nL": {
+   "n": 12,
+   "spearman": -0.196,
+   "p_pos": 0.7334,
+   "p_neg": 0.2735
+  }
+ },
+ "mark": "NONE"
+}

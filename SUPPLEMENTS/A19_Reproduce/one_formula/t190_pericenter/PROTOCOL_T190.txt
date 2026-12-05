@@ -1,0 +1,17 @@
+PROTOCOL T190 (session SA73, 4 December 2026, written at 16:32 PST, after reading the table captions of Pace, Erkal and
+Li (2022) and before reading any pericenter value or making any score). The tides suspect, tested with Gaia orbits.
+Known before writing: T189's density residuals; the literature's report (Kaplinghat, Valli and Yu 2019; Andrade et al.
+2023) that denser classical dwarfs have smaller pericenters, the opposite of simple tidal lowering.
+
+Pericenters: Pace, Erkal and Li (2022, ApJ 940, 136; arXiv:2205.05699) Table 3: r_peri in the Milky Way plus LMC
+potential (primary) and r_peri^nL in the Milky Way alone (check).
+Dwarfs: the Milky Way dwarfs with densities at 150 pc in T189: Read, Walker and Steger's eight (their densities;
+Hayashi et al. 2020's as a check) and T189's six ultra-faint dwarfs (Antlia 2, Bootes I, Canes Venatici I, Crater 2,
+Eridanus II, Ursa Major I), each with a pericenter in Table 3; one density per galaxy (14 at most).
+Residuals: T189's per-galaxy log10(rho_obs / rho_pred) for the formula's cusps (G, primary) and the history recipe with
+own times (H1).
+Statistic: Spearman correlation of the residual with log r_peri; permutation p, 10,000 permutations, seed 20261204.
+Marks (primary: G, Read's densities for the eight, MW plus LMC pericenters): TIDAL SIGNAL if rho > 0 with one-sided
+p < 0.05 (nearer passes, emptier centers); OPPOSITE SIGNAL if rho < 0 with one-sided p < 0.05; NONE otherwise.
+Reported beside it: H1; Hayashi's densities for the eight; Milky-Way-only pericenters; and the same without Antlia 2
+and Crater 2.
