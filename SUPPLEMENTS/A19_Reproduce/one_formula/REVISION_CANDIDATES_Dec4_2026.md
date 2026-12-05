@@ -187,3 +187,6 @@ the ranking is robust. Revision: candidate for the cluster branch, reported sepa
 - STASH-2 taken apart (T218, a look): on Iorio's dwarfs the mass factor alone ties or helps (0.296 vs 0.308) and the
   concentration factor alone hurts (0.339); on the Milky Way the reverse (mass only 0.073 vs 0.055; concentration only
   0.046). Keep STASH-2 as frozen if offered, and report the dwarf rotation-curve cost. 5/10.
+- Forecast 6, why z fails (T219): not NSA's z fluxes (NSA r - z agrees with SDSS cModel within 0.03 mag); the atlas's own
+  z band is the outlier (r - z 0.19 mag bluer than SDSS's inside the same isophote; g - r agrees). Wording: the error
+  meets the forecast in g and r; the z-band miss points to the deep images' z photometry. 6/10.

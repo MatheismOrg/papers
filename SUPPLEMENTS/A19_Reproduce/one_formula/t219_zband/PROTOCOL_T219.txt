@@ -1,0 +1,16 @@
+PROTOCOL T219 (session SA73, 4 December 2026, written at 20:38 PST, before any SDSS photometry of these galaxies is
+read). A diagnosis for T211, not a new test of forecast 6: is T211's z-band failure (the atlas's z light only 0.65 of
+NSA's, against 0.87 in r) a property of NSA's z-band Sersic fluxes rather than of the deep images?
+
+Data: for the 44 galaxies of T210 and T211, SDSS DR17 PhotoPrimary (nearest object within 3 arcsec of the MaNGA
+position, from SkyServer): cModelMag and petroMag in g, r, z and extinction_g, _r, _z (fetch219.py); NSA's g, r, z
+Sersic fluxes (T211's nsa_grz.csv; NSA's fluxes are corrected for Galactic extinction); the atlas's g, r, z magnitudes
+inside the r-band 26 mag/arcsec^2 isophote (G/R/Z_MAG_SB26) corrected with the Tractor transmissions (T211's
+ellipse211.csv).
+Measures (medians over the galaxies with all three): the r - z color from NSA's Sersic fluxes, from SDSS cModel and
+Petrosian (extinction corrected), and from the atlas (inside the 26 isophote); and the z flux ratios atlas/NSA and
+atlas/SDSS-cModel, the same in r.
+Reading rule, set now: NSA's z normalization explains T211's z failure if NSA's r - z is redder than SDSS cModel's by
+more than 0.15 mag (half the 0.32 mag gap between T211's z and r flux ratios) while the atlas's r - z agrees with SDSS
+cModel's within 0.10 mag; it does not if NSA's r - z agrees with SDSS cModel's within 0.10 mag; otherwise unclear.
+(Filter differences between SDSS z and the Legacy Surveys' z are a few hundredths of a magnitude and are not corrected.)
