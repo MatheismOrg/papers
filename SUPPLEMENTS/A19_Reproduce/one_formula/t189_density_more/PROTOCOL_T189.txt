@@ -1,0 +1,20 @@
+PROTOCOL T189 (session SA73, 4 December 2026, written at 16:30 PST, after reading the table captions, headers and galaxy
+names of the two Hayashi papers and before reading any of their density values or making any score). Does the history
+result of T185-T187 hold with other teams' densities and more dwarfs?
+
+Sources: Hayashi, Chiba and Ishiyama (2020, ApJ 904, 45; arXiv:2007.13780) Table 2, rho_DM(150 pc) for the eight
+classical Milky Way dwarf spheroidals (axisymmetric Jeans models; the same eight as Read, Walker and Steger 2019);
+Hayashi et al. (2023, ApJ 953, 185; arXiv:2206.02821) Table A1, log rho_DM(150 pc) for 27 ultra-faint dwarfs.
+Readings and inputs exactly as T187 (history recipe form, only t_SF changed: H1 own time, C_full 13.8 Gyr, C_med the
+set's median, PERM 2,000 permutations, seed 20261204; and the formula's cusps G); the paper's own inputs for each dwarf.
+
+Part A, method check: the eight classical dwarfs with Hayashi 2020's densities and Read, Walker and Steger's times (as
+T65 and T187). Reported: rms of each reading and PERM p.
+Part B, ultra-faint dwarfs: those of Hayashi 2023's Table A1 that are among the paper's 75 dwarfs, set in bold there
+(more than 20 member stars), gas-free (Leo T is left out) and with a half-light radius (the paper's input) of at least
+100 pc, so that 150 pc lies among the stars. t_SF: Weisz et al. (2015) where T65 has it, otherwise 1.0 Gyr (ultra-faint
+dwarfs formed their stars within about the first 1 to 2 Gyr; Brown et al. 2014). Reported like Part A.
+Primary, the extended set: Read's eight (their own densities, as T187), T185's eleven Andromeda dwarfs and Part B's
+ultra-faint dwarfs, one density per galaxy. Marks: HISTORY HOLDS if H1's rms is below C_full's and C_med's by at least
+0.02 dex each and PERM p < 0.05; otherwise NOT SHOWN ON THE EXTENDED SET. Part A is reported beside it (same galaxies
+as Read's eight, another method).

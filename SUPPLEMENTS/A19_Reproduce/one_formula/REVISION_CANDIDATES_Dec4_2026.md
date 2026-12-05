@@ -115,3 +115,8 @@ the ranking is robust. Revision: candidate for the cluster branch, reported sepa
   the same recipe with one time for all (0.221 to 0.233) and shuffled times (p = 0.011): the cores of gas-free dwarfs
   follow their star-formation history, not merely the presence of a core. "Cores follow the gas" becomes "cores follow
   the baryons: cold gas in disks, star-formation history in gas-free dwarfs". 9/10 (with T185, T186).
+- CORRECTION (T189) to the T186-T187 lines above: with Hayashi et al.'s densities for the same Milky Way eight, own
+  history = one shared time (0.184 vs 0.182); adding ultra-faint dwarfs (Antlia 2 and Crater 2, tidal giants, more than
+  1 dex below any cusp) makes a core everywhere beat history (0.269 vs 0.409 on 25; p 0.77). "Cores follow the history"
+  is not established. Robust: the formula's cusps overpredict many gas-free satellites' central densities; a history core
+  repairs Andromeda's without hurting the dispersion scores; history versus tides is open. Use this wording. 9/10.

@@ -1,0 +1,506 @@
+{
+ "Part A, Hayashi 2020 on the classical eight": {
+  "n": 8,
+  "rms": {
+   "H1": 0.1844,
+   "C_full": 0.2703,
+   "C_med": 0.1819,
+   "cusps_G": 0.2168
+  },
+  "median_t_SF": 5.35,
+  "mean": {
+   "H1": 0.119,
+   "C_full": 0.248,
+   "C_med": 0.111,
+   "cusps_G": -0.049
+  },
+  "PERM": {
+   "median_rms": 0.2115,
+   "p_at_or_below_H1": 0.164
+  },
+  "per_dwarf": [
+   {
+    "name": "H20: Draco",
+    "t_SF": 2.1,
+    "obs": 235000000.0,
+    "H1": 0.194,
+    "C_full": 0.342,
+    "C_med": 0.259,
+    "G": 0.149
+   },
+   {
+    "name": "H20: Ursa Minor",
+    "t_SF": 1.4,
+    "obs": 238000000.0,
+    "H1": 0.211,
+    "C_full": 0.448,
+    "C_med": 0.333,
+    "G": 0.164
+   },
+   {
+    "name": "H20: Carina",
+    "t_SF": 11.0,
+    "obs": 109000000.0,
+    "H1": 0.065,
+    "C_full": 0.089,
+    "C_med": -0.034,
+    "G": -0.182
+   },
+   {
+    "name": "H20: Sextans",
+    "t_SF": 3.2,
+    "obs": 52000000.0,
+    "H1": -0.191,
+    "C_full": 0.133,
+    "C_med": -0.073,
+    "G": -0.401
+   },
+   {
+    "name": "H20: Leo I",
+    "t_SF": 10.7,
+    "obs": 264000000.0,
+    "H1": 0.273,
+    "C_full": 0.306,
+    "C_med": 0.195,
+    "G": 0.103
+   },
+   {
+    "name": "H20: Leo II",
+    "t_SF": 7.5,
+    "obs": 202000000.0,
+    "H1": 0.195,
+    "C_full": 0.232,
+    "C_med": 0.177,
+    "G": 0.13
+   },
+   {
+    "name": "H20: Sculptor",
+    "t_SF": 2.0,
+    "obs": 214000000.0,
+    "H1": 0.013,
+    "C_full": 0.198,
+    "C_med": 0.087,
+    "G": -0.034
+   },
+   {
+    "name": "H20: Fornax",
+    "t_SF": 12.05,
+    "obs": 122000000.0,
+    "H1": 0.191,
+    "C_full": 0.235,
+    "C_med": -0.056,
+    "G": -0.323
+   }
+  ]
+ },
+ "Part B, ultra-faint dwarfs": {
+  "n": 6,
+  "rms": {
+   "H1": 0.7647,
+   "C_full": 0.3594,
+   "C_med": 0.7659,
+   "cusps_G": 0.8385
+  },
+  "median_t_SF": 1.0,
+  "mean": {
+   "H1": -0.298,
+   "C_full": 0.081,
+   "C_med": -0.324,
+   "cusps_G": -0.381
+  },
+  "PERM": {
+   "median_rms": 0.766,
+   "p_at_or_below_H1": 0.5
+  },
+  "per_dwarf": [
+   {
+    "name": "H23: Antlia 2",
+    "t_SF": 1.0,
+    "obs": 2510000.0,
+    "H1": -1.485,
+    "C_full": -0.467,
+    "C_med": -1.485,
+    "G": -1.632
+   },
+   {
+    "name": "H23: Bootes I",
+    "t_SF": 1.0,
+    "obs": 100000000.0,
+    "H1": 0.051,
+    "C_full": 0.167,
+    "C_med": 0.051,
+    "G": 0.034
+   },
+   {
+    "name": "H23: Canes Venatici I",
+    "t_SF": 5.48,
+    "obs": 79400000.0,
+    "H1": 0.04,
+    "C_full": 0.204,
+    "C_med": -0.114,
+    "G": -0.15
+   },
+   {
+    "name": "H23: Crater 2",
+    "t_SF": 1.0,
+    "obs": 6310000.0,
+    "H1": -1.041,
+    "C_full": -0.306,
+    "C_med": -1.041,
+    "G": -1.155
+   },
+   {
+    "name": "H23: Eridanus II",
+    "t_SF": 1.0,
+    "obs": 158000000.0,
+    "H1": 0.266,
+    "C_full": 0.411,
+    "C_med": 0.266,
+    "G": 0.251
+   },
+   {
+    "name": "H23: Ursa Major I",
+    "t_SF": 1.0,
+    "obs": 158000000.0,
+    "H1": 0.379,
+    "C_full": 0.475,
+    "C_med": 0.379,
+    "G": 0.367
+   }
+  ]
+ },
+ "EXTENDED (primary)": {
+  "n": 25,
+  "rms": {
+   "H1": 0.4089,
+   "C_full": 0.2687,
+   "C_med": 0.2896,
+   "cusps_G": 0.5683
+  },
+  "median_t_SF": 7.5,
+  "mean": {
+   "H1": -0.072,
+   "C_full": 0.119,
+   "C_med": -0.0,
+   "cusps_G": -0.328
+  },
+  "PERM": {
+   "median_rms": 0.3665,
+   "p_at_or_below_H1": 0.766
+  },
+  "per_dwarf": [
+   {
+    "name": "Read: UMi",
+    "t_SF": 1.4,
+    "obs": 153000000.0,
+    "H1": 0.019,
+    "C_full": 0.256,
+    "C_med": 0.188,
+    "G": -0.028
+   },
+   {
+    "name": "Read: Draco",
+    "t_SF": 2.1,
+    "obs": 236000000.0,
+    "H1": 0.195,
+    "C_full": 0.344,
+    "C_med": 0.294,
+    "G": 0.151
+   },
+   {
+    "name": "Read: Sculptor",
+    "t_SF": 2.0,
+    "obs": 149000000.0,
+    "H1": -0.144,
+    "C_full": 0.04,
+    "C_med": -0.03,
+    "G": -0.191
+   },
+   {
+    "name": "Read: Sextans",
+    "t_SF": 3.2,
+    "obs": 128000000.0,
+    "H1": 0.2,
+    "C_full": 0.524,
+    "C_med": 0.405,
+    "G": -0.01
+   },
+   {
+    "name": "Read: Leo I",
+    "t_SF": 10.7,
+    "obs": 177000000.0,
+    "H1": 0.099,
+    "C_full": 0.132,
+    "C_med": 0.056,
+    "G": -0.07
+   },
+   {
+    "name": "Read: Leo II",
+    "t_SF": 7.5,
+    "obs": 184000000.0,
+    "H1": 0.155,
+    "C_full": 0.191,
+    "C_med": 0.155,
+    "G": 0.09
+   },
+   {
+    "name": "Read: Carina",
+    "t_SF": 11.0,
+    "obs": 116000000.0,
+    "H1": 0.092,
+    "C_full": 0.116,
+    "C_med": 0.04,
+    "G": -0.155
+   },
+   {
+    "name": "Read: Fornax",
+    "t_SF": 12.05,
+    "obs": 79000000.0,
+    "H1": 0.003,
+    "C_full": 0.046,
+    "C_med": -0.152,
+    "G": -0.512
+   },
+   {
+    "name": "T185: And I",
+    "t_SF": 8.3,
+    "obs": 30000000.0,
+    "H1": -0.347,
+    "C_full": -0.22,
+    "C_med": -0.381,
+    "G": -0.928
+   },
+   {
+    "name": "T185: And III",
+    "t_SF": 8.3,
+    "obs": 140000000.0,
+    "H1": 0.129,
+    "C_full": 0.191,
+    "C_med": 0.113,
+    "G": -0.114
+   },
+   {
+    "name": "T185: And V",
+    "t_SF": 8.3,
+    "obs": 170000000.0,
+    "H1": 0.297,
+    "C_full": 0.37,
+    "C_med": 0.28,
+    "G": 0.025
+   },
+   {
+    "name": "T185: And VII",
+    "t_SF": 8.3,
+    "obs": 50000000.0,
+    "H1": -0.206,
+    "C_full": -0.029,
+    "C_med": -0.239,
+    "G": -0.614
+   },
+   {
+    "name": "T185: And IX",
+    "t_SF": 8.3,
+    "obs": 80000000.0,
+    "H1": 0.133,
+    "C_full": 0.208,
+    "C_med": 0.112,
+    "G": -0.247
+   },
+   {
+    "name": "T185: And XXXI",
+    "t_SF": 8.3,
+    "obs": 50000000.0,
+    "H1": -0.175,
+    "C_full": -0.038,
+    "C_med": -0.202,
+    "G": -0.518
+   },
+   {
+    "name": "T185: And XXXII",
+    "t_SF": 8.3,
+    "obs": 30000000.0,
+    "H1": -0.344,
+    "C_full": -0.156,
+    "C_med": -0.383,
+    "G": -0.86
+   },
+   {
+    "name": "T185: And VI",
+    "t_SF": 7.0,
+    "obs": 140000000.0,
+    "H1": 0.139,
+    "C_full": 0.289,
+    "C_med": 0.154,
+    "G": -0.097
+   },
+   {
+    "name": "T185: And XXIII",
+    "t_SF": 6.5,
+    "obs": 50000000.0,
+    "H1": 0.08,
+    "C_full": 0.325,
+    "C_med": 0.134,
+    "G": -0.438
+   },
+   {
+    "name": "T185: And XXI",
+    "t_SF": 8.3,
+    "obs": 26000000.0,
+    "H1": -0.1,
+    "C_full": 0.026,
+    "C_med": -0.133,
+    "G": -0.667
+   },
+   {
+    "name": "T185: And XXV",
+    "t_SF": 8.0,
+    "obs": 27000000.0,
+    "H1": -0.243,
+    "C_full": -0.133,
+    "C_med": -0.26,
+    "G": -0.728
+   },
+   {
+    "name": "H23: Antlia 2",
+    "t_SF": 1.0,
+    "obs": 2510000.0,
+    "H1": -1.485,
+    "C_full": -0.467,
+    "C_med": -0.734,
+    "G": -1.632
+   },
+   {
+    "name": "H23: Bootes I",
+    "t_SF": 1.0,
+    "obs": 100000000.0,
+    "H1": 0.051,
+    "C_full": 0.167,
+    "C_med": 0.144,
+    "G": 0.034
+   },
+   {
+    "name": "H23: Canes Venatici I",
+    "t_SF": 5.48,
+    "obs": 79400000.0,
+    "H1": 0.04,
+    "C_full": 0.204,
+    "C_med": 0.096,
+    "G": -0.15
+   },
+   {
+    "name": "H23: Crater 2",
+    "t_SF": 1.0,
+    "obs": 6310000.0,
+    "H1": -1.041,
+    "C_full": -0.306,
+    "C_med": -0.478,
+    "G": -1.155
+   },
+   {
+    "name": "H23: Eridanus II",
+    "t_SF": 1.0,
+    "obs": 158000000.0,
+    "H1": 0.266,
+    "C_full": 0.411,
+    "C_med": 0.364,
+    "G": 0.251
+   },
+   {
+    "name": "H23: Ursa Major I",
+    "t_SF": 1.0,
+    "obs": 158000000.0,
+    "H1": 0.379,
+    "C_full": 0.475,
+    "C_med": 0.454,
+    "G": 0.367
+   }
+  ]
+ },
+ "mark": "NOT SHOWN ON THE EXTENDED SET",
+ "part_B_left_out": [
+  [
+   "Canes Venatici II",
+   "R_e 0.054 kpc below 0.1"
+  ],
+  [
+   "Coma Berenices",
+   "R_e 0.055 kpc below 0.1"
+  ],
+  [
+   "Draco 2",
+   "not bold"
+  ],
+  [
+   "Grus 1",
+   "not bold"
+  ],
+  [
+   "Grus 2",
+   "not among the 75"
+  ],
+  [
+   "Hercules",
+   "not bold"
+  ],
+  [
+   "Horologium I",
+   "not bold"
+  ],
+  [
+   "Hydra II",
+   "not bold"
+  ],
+  [
+   "Leo IV",
+   "not bold"
+  ],
+  [
+   "Leo V",
+   "not bold"
+  ],
+  [
+   "Leo T",
+   "not bold"
+  ],
+  [
+   "Pisces II",
+   "not bold"
+  ],
+  [
+   "Reticulum II",
+   "R_e 0.036 kpc below 0.1"
+  ],
+  [
+   "Segue 1",
+   "R_e 0.020 kpc below 0.1"
+  ],
+  [
+   "Segue 2",
+   "not among the 75"
+  ],
+  [
+   "Triangulum II",
+   "not bold"
+  ],
+  [
+   "Tucana 2",
+   "not bold"
+  ],
+  [
+   "Tucana 3",
+   "not among the 75"
+  ],
+  [
+   "Tucana 4",
+   "not bold"
+  ],
+  [
+   "Ursa Major II",
+   "R_e 0.092 kpc below 0.1"
+  ],
+  [
+   "Willman 1",
+   "R_e 0.020 kpc below 0.1"
+  ]
+ ]
+}
