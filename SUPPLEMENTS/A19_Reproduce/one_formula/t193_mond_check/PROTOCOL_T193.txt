@@ -1,0 +1,7 @@
+PROTOCOL T193 (session SA73, 4 December 2026, written at 16:39 PST, before any score). Fairness of T182-T183's MOND look.
+Found before writing: the MOND used there (RAR with a0 = 1.20e-10 at r = 4/3 R_e) is exactly the paper's "MOND's
+relation" for dwarfs (A19_New_Dwarfs_v3.predict, 'rar_published_a0'). The paper's second MOND answer, for dwarfs outside
+the Milky Way and Andromeda systems, is the isolated deep-MOND estimate (A19_Combined_v4.arrays): sigma_iso =
+(4/81 G M* a0)^(1/4) with a0 = 1.21e-10, g = 3 sigma_iso^2 / r. This step reports that second answer on the same
+galaxies, beside the formula, for: T183's Summary 1 (103 compact dwarfs), T182's UDGs (15) and all 118; rms and the
+paired bootstrap of formula minus each MOND answer (20,000 draws, seed 20261204). No mark: a check of a look.

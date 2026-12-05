@@ -120,3 +120,6 @@ the ranking is robust. Revision: candidate for the cluster branch, reported sepa
   1 dex below any cusp) makes a core everywhere beat history (0.269 vs 0.409 on 25; p 0.77). "Cores follow the history"
   is not established. Robust: the formula's cusps overpredict many gas-free satellites' central densities; a history core
   repairs Andromeda's without hurting the dispersion scores; history versus tides is open. Use this wording. 9/10.
+- MOND on the new dwarfs, refined (T193): MOND's relation (the paper's RAR form) ties the formula on 103 compact dwarfs
+  (+0.007, -0.002 to +0.018) and beats it on all 118 only through the 15 UDGs; the paper's isolated deep-MOND estimate
+  is worse than the formula on the compact dwarfs (-0.030, -0.058 to -0.003) and tied overall. State both. 7/10.
