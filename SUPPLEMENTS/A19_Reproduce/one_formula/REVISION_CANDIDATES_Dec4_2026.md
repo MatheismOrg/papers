@@ -184,3 +184,6 @@ the ranking is robust. Revision: candidate for the cluster branch, reported sepa
 - STASH-2 on CFHTLenS blue lenses, Hudson et al. 2015 Table 2 (T217; named in the freeze): 13 bins at z 0.2 to 0.8:
   chi2 12.4 (STASH 28.4, standard halos 32.6; 95th percentile 22.4); mean deviation -0.04 (STASH +0.11); 3 of 3 marks on
   every variant (xGASS gas, SPARC-scale masses). Lowest slice overlaps Velander's survey. 8/10 (if STASH-2 is offered).
+- STASH-2 taken apart (T218, a look): on Iorio's dwarfs the mass factor alone ties or helps (0.296 vs 0.308) and the
+  concentration factor alone hurts (0.339); on the Milky Way the reverse (mass only 0.073 vs 0.055; concentration only
+  0.046). Keep STASH-2 as frozen if offered, and report the dwarf rotation-curve cost. 5/10.

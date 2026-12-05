@@ -1,0 +1,46 @@
+{
+ "Eilers 2019": {
+  "STASH": {
+   "rms_all": 0.0554,
+   "v_ratio_in15": 0.935,
+   "v_ratio_out15": 0.989
+  },
+  "STASH-2": {
+   "rms_all": 0.0528,
+   "v_ratio_in15": 0.939,
+   "v_ratio_out15": 0.979
+  },
+  "mass factor only": {
+   "rms_all": 0.0726,
+   "v_ratio_in15": 0.915,
+   "v_ratio_out15": 0.947
+  },
+  "concentration factor only": {
+   "rms_all": 0.0455,
+   "v_ratio_in15": 0.962,
+   "v_ratio_out15": 1.027
+  }
+ },
+ "Ou 2023": {
+  "STASH": {
+   "rms_all": 0.063,
+   "v_ratio_in15": 0.921,
+   "v_ratio_out15": 0.977
+  },
+  "STASH-2": {
+   "rms_all": 0.0613,
+   "v_ratio_in15": 0.925,
+   "v_ratio_out15": 0.966
+  },
+  "mass factor only": {
+   "rms_all": 0.083,
+   "v_ratio_in15": 0.901,
+   "v_ratio_out15": 0.935
+  },
+  "concentration factor only": {
+   "rms_all": 0.0486,
+   "v_ratio_in15": 0.949,
+   "v_ratio_out15": 1.014
+  }
+ }
+}

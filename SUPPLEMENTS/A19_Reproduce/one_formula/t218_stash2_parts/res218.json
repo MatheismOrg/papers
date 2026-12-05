@@ -1,0 +1,45 @@
+{
+ "galaxies": 8,
+ "points": 86,
+ "STASH": {
+  "rms": 0.3079,
+  "mean": -0.139
+ },
+ "STASH-2": {
+  "rms": 0.322,
+  "mean": -0.16,
+  "minus_STASH": 0.0141,
+  "boot95": [
+   0.0009,
+   0.0228
+  ],
+  "n_higher": 6,
+  "rule": "worse"
+ },
+ "mass factor only": {
+  "rms": 0.2962,
+  "mean": -0.106,
+  "minus_STASH": -0.0117,
+  "boot95": [
+   -0.0232,
+   0.0049
+  ],
+  "n_higher": 2,
+  "rule": "tied"
+ },
+ "concentration factor only": {
+  "rms": 0.3394,
+  "mean": -0.195,
+  "minus_STASH": 0.0315,
+  "boot95": [
+   0.0035,
+   0.0488
+  ],
+  "n_higher": 6,
+  "rule": "worse"
+ },
+ "MOND": {
+  "rms": 0.414,
+  "mean": -0.237
+ }
+}

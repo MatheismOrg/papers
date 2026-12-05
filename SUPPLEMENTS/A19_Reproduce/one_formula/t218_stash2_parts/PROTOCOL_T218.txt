@@ -1,0 +1,10 @@
+PROTOCOL T218 (session SA73, 4 December 2026, written at 20:17 PST). A LOOK, not a test (post hoc, after T216 showed the
+frozen STASH-2 slightly worse than STASH on Iorio et al.'s outside dwarfs): which of STASH-2's two changes does that, the
+mass factor 10^(-0.1495 g) or the concentration factor 1.15^g? Nothing is refitted and STASH-2 stays as frozen; the
+parts are reported only to inform a revision choice.
+
+Variants on T216's data and method (iorio216.py: Iorio's eight outside SPARC, every point; galaxy-weighted rms; paired
+bootstrap over galaxies) and on T215's Milky Way (mw215.py): STASH; STASH-2 (both changes); mass factor only (FC = 1);
+concentration factor only (DM = 0). Reported: rms, mean offset, differences from STASH with bootstrap ranges (dwarfs),
+and the T216 mark rule applied to each part as a description. Lensing masses (T212, T217) compare M_200 only, which the
+concentration factor does not change; stated, not recomputed.
