@@ -1,0 +1,31 @@
+# A19 (STASH): the ten forecasts after the post-submission tests
+
+Session SA73, 4 December 2026, written at 17:07 PST. The submitted paper (Physical Review D, DZ13775) is unchanged; this
+summarizes the tests made since, each in its folder here (named by its T number) with a plan hashed before scoring.
+For the full list of revision candidates see REVISION_CANDIDATES_Dec4_2026.md (append-only, with its corrections);
+for drafted wording see REVISION_DRAFT_TEXT_Dec4_2026.md.
+
+| Forecast (Table 11) | Status on 4 December 2026 | Steps |
+|---|---|---|
+| 1. Spectroscopic isolated lenses (GAMA-like) | Not testable without building a GAMA x KiDS stack (large; Gary decides); papers to 2026 use KiDS-bright only | T145, T192 |
+| 2. Dwarfs with dispersions better than 10 percent, pericenters beyond 50 kpc, no tidal features | Not testable: the current Local Volume Database (1 December 2026) has the same five qualifying dwarfs | T174, T191 |
+| 3. Clusters chosen by a mass threshold, gas and brightest galaxies measured | X-COP, 12 clusters (Planck SZ S/N above 12): offset -0.039 dex (meets 0.05), error 0.133 (pass mark 0.13, fail mark 0.16): not decided, on the edge | T197, T198 |
+| 4. Star-forming centrals of 3 to 10 x 10^10 suns (a predicted failure) | Failure confirmed; on the rule's SPARC scale the miss is 0.37 dex, larger than the forecast's 0.1 to 0.3 | T173 |
+| 5. Deeper sizes and masses for the 50 MaNGA galaxies | Failed as worded (in the paper) | paper |
+| 6. MaNGA accelerations from deeper single-Sersic fits | Siena Galaxy Atlas 2020 fits: undecided, and not a clean test (the fits keep 66 to 77 percent of the light) | T176 |
+| 7 and 8. Ten gas-rich dwarf disks outside SPARC and Iorio et al. | Not testable: nine LITTLE THINGS dwarfs qualify; BIG-SPARC, which would, is not public | T192 |
+| 9. Cusps against self-interaction cores in ten new gas-poor dwarfs | First test (35 Virgo dwarfs) failed as worded by 0.002 dex; on 103 compact dwarfs (Virgo, Fornax, Coma) cusps lead by 0.013 dex, range -0.029 to +0.001: not decided; about 130 needed; ultra-diffuse galaxies cannot test it | T181 to T183 |
+| 10. Central densities of four gas-free dwarfs that formed stars for 9 Gyr | Not testable (the new Andromeda densities come from dwarfs that formed stars for 6.5 to 8.3 Gyr), but its failure mode appears: 8 of 11 Andromeda dwarfs lie 0.2 dex or more below the formula's cusps | T185 |
+
+Main findings since submission, by weight for a revision (0 to 10):
+- 9: the formula's cusps overpredict the central densities of many gas-free satellites (Andromeda's eleven by 0.47 dex on
+  average; the tidal giants Antlia 2 and Crater 2 by more than 1 dex); a history core repairs Andromeda's and keeps the
+  dwarf dispersion scores; star-formation history and tides are not told apart (T185 to T190, with T189's correction).
+- 8: stellar-mass scales of each relation (T165 to T173); the switch-over mass on Velander's red lenses (T168); the KiDS
+  ranking depends on the stray-lens allowance and on galaxy type (T164, T177 to T180); the outer halo profile of disks
+  (T178); forecast 9's results (T181 to T183); the dwarfs' size pattern recurs in 118 new dwarfs and in every halo model
+  (T195); forecast 3 on X-COP (T198); forecast 4 widened (T173).
+- 7: MOND on the new dwarfs, with both of the paper's MOND answers (T193); size-scaled cores do not remove the size
+  pattern (T196).
+- 6: forecast 6 needs fits that keep the outer light (T176).
+- 5: Asadi et al. (2026) as a particle model to test (T154).
