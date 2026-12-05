@@ -1,0 +1,95 @@
+{
+ "table2": {
+  "caption": "Table 2: Properties of the Perseus dwarfs with spectroscopically confirmed cluster membership. The measured velocities and central velocity dispersions were determined from our Keck-ESI spectroscopy. The B -band magnitudes and sizes for the dwarfs are taken from Conselice, Gallagher & Wyse (2003), and De Rijcke et al. (2009), apart from SA 0426-002, which has its size determined in Section 3.1 . Dynamical masses are calculated in Section 3.3 .",
+  "rows": [
+   [
+    "Dwarf",
+    "\\alpha",
+    "\\delta",
+    "M_{B}",
+    "v",
+    "R_{e}",
+    "\\sigma_{0}",
+    "M_{dyn}",
+    "M_{\\star}"
+   ],
+   [
+    "",
+    "(J2000.0)",
+    "(J2000.0)",
+    "(mag)",
+    "(km s -1 )",
+    "(kpc)",
+    "(km s -1 )",
+    "( M_{\\odot} )",
+    "( M_{\\odot} )"
+   ],
+   [
+    "SA 0426-002",
+    "03:19:40.00",
+    "+41:31:00.0",
+    "-16.3",
+    "7987\\pm 15",
+    "2.1",
+    "33.9\\pm 6.1",
+    "(4.5\\pm 2.3)\\times 10^{9}",
+    "(1.9\\pm 0.8)\\times 10^{9}"
+   ],
+   [
+    "CGW 20",
+    "03:19:10.40",
+    "+41:29:37.0",
+    "-15.1",
+    "7325\\pm 16",
+    "0.65",
+    "\u2026",
+    "\u2026",
+    "\u2026"
+   ],
+   [
+    "CGW 38",
+    "03:19:27.10",
+    "+41:27:16.1",
+    "-15.9",
+    "4205\\pm 23",
+    "0.60",
+    "40.0\\pm 5.5",
+    "(1.8\\pm 0.9)\\times 10^{9}",
+    "(1.9\\pm 0.3)\\times 10^{9}"
+   ],
+   [
+    "CGW 39",
+    "03:19:31.40",
+    "+41:26:28.7",
+    "-15.7",
+    "6461\\pm 24",
+    "0.53",
+    "29.7\\pm 7.3",
+    "(8.9\\pm 0.5)\\times 10^{8}",
+    "(1.7\\pm 0.5)\\times 10^{9}"
+   ],
+   [
+    "CGW 40",
+    "03:19:31.70",
+    "+41:31:21.3",
+    "-15.1",
+    "3763\\pm 15",
+    "0.95",
+    "\u2026",
+    "\u2026",
+    "\u2026"
+   ],
+   [
+    "CGW 45",
+    "03:19:41.70",
+    "+41:29:17.0",
+    "-15.7",
+    "3156\\pm 25",
+    "1.10",
+    "\u2026",
+    "\u2026",
+    "\u2026"
+   ]
+  ]
+ }
+}

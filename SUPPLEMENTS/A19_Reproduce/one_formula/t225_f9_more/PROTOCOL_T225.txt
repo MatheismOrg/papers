@@ -1,0 +1,18 @@
+PROTOCOL T225 (session SA73, 4 December 2026, written at 22:02 PST, after reading the table captions, column headers and
+galaxy names of Geha, Guhathakurta and van der Marel (2003, AJ 126, 1794; astro-ph/0304537) and Penny et al. (2014,
+MNRAS; arXiv:1407.2368), and before reading any of their numbers or making any score). A confirmation of T224 (forecast
+9 holds on 115 compact gas-poor dwarfs: formula minus self-interaction -0.020, range -0.035 to -0.006) on dwarfs not yet
+used.
+
+Sample E: (1) Geha et al. (2003) Tables 1 (M_V,0, sigma, rotation class) and 3 (r_eff in kpc): Virgo dwarf ellipticals
+not in SMAKCED (T181) or Penny et al. (2015) (T224): VCC 452, 745, 1036, 1073, 1254, 1308, 1386, 1488, 1577, 1876 (ten,
+by name; the other seven are in SMAKCED). Stellar mass M* = 2 L_V (M/L_V = 2, the paper's convention for dwarfs, M_V,sun
+= 4.83); checks M/L_V 1.5 and 3. (2) Penny et al. (2014) Table 2: Perseus dwarfs with a measured central dispersion, R_e
+in kpc and M* as listed. Kept: a measured dispersion and log M* at most 9.7.
+Construction, models and score exactly as T224 (score182.py / score183.py: r = 4/3 R_e, g_obs = 3 sigma^2 / r, g_bar =
+G (M*/2) / r^2; frozen formula, M_p = M*, z = 0; self-interaction 1 cm^2/g scale with velocity, t_age 10 Gyr; paired
+bootstrap, 20,000 draws, seed 20261204). Sets: E alone; SUMMARY 1++ = T224's Summary 1+ (115) plus E, each galaxy once
+(declared primary). Checks: M/L_V 1.5 and 3 for the Geha dwarfs; without the rotating dwarfs (Geha's rotating class).
+Marks (the forecast's own): holds if the formula's error is lower with the range below zero; fails if the self-
+interacting halos have the lower error; otherwise undecided. Reading rule set now: T224's pass is confirmed if SUMMARY
+1++ holds; it does not survive if SUMMARY 1++ is undecided or fails.

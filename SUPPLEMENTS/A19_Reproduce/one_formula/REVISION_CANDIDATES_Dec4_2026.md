@@ -197,3 +197,6 @@ the ranking is robust. Revision: candidate for the cluster branch, reported sepa
   minus self-interaction -0.020 (95 percent -0.035 to -0.006) on 115: holds as worded; every check holds (M* at 10 and 3
   Gyr, sigma_ap, without the two cEs; a look with the three upper limits: -0.019). The 12 alone: -0.064. T181's formal
   failure on Virgo alone stays on record; the formula ties MOND on the pooled set. 9/10.
+- Forecast 9 CONFIRMED (T225): 13 more dwarfs (Geha et al. 2003 Virgo dEs not in SMAKCED; Penny et al. 2014 Perseus):
+  pooled 128: -0.020 (-0.035 to -0.007), holds on every check (M/L_V 1.5, 3; without rotating). The 13 alone lean to
+  cusps (-0.033, undecided; -0.052 holds at M/L 1.5; +0.001 at M/L 3). 9/10.

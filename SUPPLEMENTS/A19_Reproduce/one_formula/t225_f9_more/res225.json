@@ -1,0 +1,1277 @@
+{
+ "SUMMARY 1+ reproduced (115)": {
+  "n": 115,
+  "rms": {
+   "formula": 0.3171,
+   "SIDM 1 cm2/g": 0.3367,
+   "standard halos": 0.3223,
+   "MOND (no external field)": 0.3105
+  },
+  "mean": {
+   "formula": 0.0286,
+   "SIDM 1 cm2/g": 0.0969,
+   "standard halos": 0.0518,
+   "MOND (no external field)": 0.0259
+  },
+  "formula_minus_SIDM": {
+   "diff": -0.0196,
+   "ci95": [
+    -0.0346,
+    -0.0059
+   ]
+  },
+  "verdict": "holds",
+  "flags": {
+   "ok": 115
+  },
+  "logMstar_range": [
+   7.521,
+   9.606
+  ],
+  "formula minus MOND (no external field)": {
+   "diff": 0.0066,
+   "ci95": [
+    -0.0028,
+    0.0164
+   ]
+  },
+  "formula minus standard halos": {
+   "diff": -0.0052,
+   "ci95": [
+    -0.0097,
+    -0.0004
+   ]
+  },
+  "fraction r inside r1": 0.991
+ },
+ "primary (M/L_V 2)": {
+  "selection": {
+   "geha_new": 10,
+   "perseus_listed": 6,
+   "perseus_no_dispersion": [
+    "CGW 20",
+    "CGW 40",
+    "CGW 45"
+   ],
+   "rotating_dropped": [],
+   "above_mass_cut": []
+  },
+  "n_E": 13,
+  "E_alone": {
+   "n": 13,
+   "rms": {
+    "formula": 0.1978,
+    "SIDM 1 cm2/g": 0.2303,
+    "standard halos": 0.2011,
+    "MOND (no external field)": 0.1997
+   },
+   "mean": {
+    "formula": -0.0027,
+    "SIDM 1 cm2/g": 0.0703,
+    "standard halos": 0.0279,
+    "MOND (no external field)": -0.032
+   },
+   "formula_minus_SIDM": {
+    "diff": -0.0325,
+    "ci95": [
+     -0.0648,
+     0.0096
+    ]
+   },
+   "verdict": "undecided",
+   "flags": {
+    "ok": 13
+   },
+   "logMstar_range": [
+    8.425,
+    9.279
+   ],
+   "formula minus MOND (no external field)": {
+    "diff": -0.0019,
+    "ci95": [
+     -0.0215,
+     0.0166
+    ]
+   },
+   "formula minus standard halos": {
+    "diff": -0.0032,
+    "ci95": [
+     -0.017,
+     0.0139
+    ]
+   },
+   "fraction r inside r1": 1.0,
+   "galaxies": [
+    {
+     "name": "VCC 452",
+     "sample": "E_Geha",
+     "sigma": 23.8,
+     "logMstar": 8.641,
+     "Re_kpc": 0.71,
+     "M_V0": -16.02,
+     "logM_halo": 11.092,
+     "c": 10.33,
+     "r1_kpc": 5.029,
+     "flag": "ok",
+     "e_formula": -0.1093,
+     "e_SIDM": -0.0045,
+     "e_standard": -0.0772,
+     "e_MOND": -0.1513
+    },
+    {
+     "name": "VCC 745",
+     "sample": "E_Geha",
+     "sigma": 44.7,
+     "logMstar": 8.697,
+     "Re_kpc": 0.74,
+     "M_V0": -16.16,
+     "logM_halo": 11.126,
+     "c": 10.25,
+     "r1_kpc": 5.213,
+     "flag": "ok",
+     "e_formula": 0.4078,
+     "e_SIDM": 0.5075,
+     "e_standard": 0.4407,
+     "e_MOND": 0.3657
+    },
+    {
+     "name": "VCC 1036",
+     "sample": "E_Geha",
+     "sigma": 39.3,
+     "logMstar": 9.021,
+     "Re_kpc": 1.02,
+     "M_V0": -16.97,
+     "logM_halo": 11.296,
+     "c": 9.85,
+     "r1_kpc": 6.258,
+     "flag": "ok",
+     "e_formula": 0.1227,
+     "e_SIDM": 0.1963,
+     "e_standard": 0.1595,
+     "e_MOND": 0.0861
+    },
+    {
+     "name": "VCC 1073",
+     "sample": "E_Geha",
+     "sigma": 45.6,
+     "logMstar": 9.241,
+     "Re_kpc": 0.82,
+     "M_V0": -17.52,
+     "logM_halo": 11.543,
+     "c": 9.3,
+     "r1_kpc": 7.96,
+     "flag": "ok",
+     "e_formula": 0.0832,
+     "e_SIDM": 0.1224,
+     "e_standard": 0.1148,
+     "e_MOND": 0.0394
+    },
+    {
+     "name": "VCC 1254",
+     "sample": "E_Geha",
+     "sigma": 31.0,
+     "logMstar": 8.941,
+     "Re_kpc": 1.07,
+     "M_V0": -16.77,
+     "logM_halo": 11.216,
+     "c": 10.04,
+     "r1_kpc": 5.769,
+     "flag": "ok",
+     "e_formula": -0.0372,
+     "e_SIDM": 0.0427,
+     "e_standard": -0.0016,
+     "e_MOND": -0.0651
+    },
+    {
+     "name": "VCC 1308",
+     "sample": "E_Geha",
+     "sigma": 33.2,
+     "logMstar": 8.425,
+     "Re_kpc": 0.7,
+     "M_V0": -15.48,
+     "logM_halo": 10.919,
+     "c": 10.76,
+     "r1_kpc": 4.19,
+     "flag": "ok",
+     "e_formula": 0.2933,
+     "e_SIDM": 0.4157,
+     "e_standard": 0.3198,
+     "e_MOND": 0.2681
+    },
+    {
+     "name": "VCC 1386",
+     "sample": "E_Geha",
+     "sigma": 30.7,
+     "logMstar": 8.733,
+     "Re_kpc": 1.27,
+     "M_V0": -16.25,
+     "logM_halo": 10.993,
+     "c": 10.57,
+     "r1_kpc": 4.574,
+     "flag": "ok",
+     "e_formula": 0.0495,
+     "e_SIDM": 0.1234,
+     "e_standard": 0.0724,
+     "e_MOND": 0.0645
+    },
+    {
+     "name": "VCC 1488",
+     "sample": "E_Geha",
+     "sigma": 28.9,
+     "logMstar": 8.681,
+     "Re_kpc": 0.74,
+     "M_V0": -16.12,
+     "logM_halo": 11.113,
+     "c": 10.28,
+     "r1_kpc": 5.142,
+     "flag": "ok",
+     "e_formula": 0.038,
+     "e_SIDM": 0.1393,
+     "e_standard": 0.0706,
+     "e_MOND": -0.0031
+    },
+    {
+     "name": "VCC 1577",
+     "sample": "E_Geha",
+     "sigma": 26.0,
+     "logMstar": 8.681,
+     "Re_kpc": 0.78,
+     "M_V0": -16.12,
+     "logM_halo": 11.097,
+     "c": 10.32,
+     "r1_kpc": 5.064,
+     "flag": "ok",
+     "e_formula": -0.0528,
+     "e_SIDM": 0.0488,
+     "e_standard": -0.0204,
+     "e_MOND": -0.0895
+    },
+    {
+     "name": "VCC 1876",
+     "sample": "E_Geha",
+     "sigma": 26.7,
+     "logMstar": 8.929,
+     "Re_kpc": 0.78,
+     "M_V0": -16.74,
+     "logM_halo": 11.301,
+     "c": 9.84,
+     "r1_kpc": 6.248,
+     "flag": "ok",
+     "e_formula": -0.1759,
+     "e_SIDM": -0.1005,
+     "e_standard": -0.1415,
+     "e_MOND": -0.2233
+    },
+    {
+     "name": "SA 0426-002",
+     "sample": "E_Perseus",
+     "sigma": 33.9,
+     "logMstar": 9.279,
+     "Re_kpc": 2.1,
+     "logM_halo": 11.296,
+     "c": 9.85,
+     "r1_kpc": 6.313,
+     "flag": "ok",
+     "e_formula": -0.1405,
+     "e_SIDM": -0.0971,
+     "e_standard": -0.1048,
+     "e_MOND": -0.1313
+    },
+    {
+     "name": "CGW 38",
+     "sample": "E_Perseus",
+     "sigma": 40.0,
+     "logMstar": 9.279,
+     "Re_kpc": 0.6,
+     "logM_halo": 11.668,
+     "c": 9.04,
+     "r1_kpc": 8.896,
+     "flag": "ok",
+     "e_formula": -0.1304,
+     "e_SIDM": -0.1134,
+     "e_standard": -0.1076,
+     "e_MOND": -0.163
+    },
+    {
+     "name": "CGW 39",
+     "sample": "E_Perseus",
+     "sigma": 29.7,
+     "logMstar": 9.23,
+     "Re_kpc": 0.53,
+     "logM_halo": 11.665,
+     "c": 9.04,
+     "r1_kpc": 8.845,
+     "flag": "ok",
+     "e_formula": -0.3831,
+     "e_SIDM": -0.3667,
+     "e_standard": -0.3622,
+     "e_MOND": -0.4132
+    }
+   ]
+  },
+  "SUMMARY_1pp": {
+   "n": 128,
+   "rms": {
+    "formula": 0.3071,
+    "SIDM 1 cm2/g": 0.3275,
+    "standard halos": 0.3121,
+    "MOND (no external field)": 0.3011
+   },
+   "mean": {
+    "formula": 0.0254,
+    "SIDM 1 cm2/g": 0.0942,
+    "standard halos": 0.0494,
+    "MOND (no external field)": 0.02
+   },
+   "formula_minus_SIDM": {
+    "diff": -0.0204,
+    "ci95": [
+     -0.0346,
+     -0.0073
+    ]
+   },
+   "verdict": "holds",
+   "flags": {
+    "ok": 128
+   },
+   "logMstar_range": [
+    7.521,
+    9.606
+   ],
+   "formula minus MOND (no external field)": {
+    "diff": 0.006,
+    "ci95": [
+     -0.003,
+     0.0153
+    ]
+   },
+   "formula minus standard halos": {
+    "diff": -0.005,
+    "ci95": [
+     -0.0093,
+     -0.0005
+    ]
+   },
+   "fraction r inside r1": 0.992
+  }
+ },
+ "check M/L_V 1.5": {
+  "selection": {
+   "geha_new": 10,
+   "perseus_listed": 6,
+   "perseus_no_dispersion": [
+    "CGW 20",
+    "CGW 40",
+    "CGW 45"
+   ],
+   "rotating_dropped": [],
+   "above_mass_cut": []
+  },
+  "n_E": 13,
+  "E_alone": {
+   "n": 13,
+   "rms": {
+    "formula": 0.221,
+    "SIDM 1 cm2/g": 0.273,
+    "standard halos": 0.2295,
+    "MOND (no external field)": 0.2184
+   },
+   "mean": {
+    "formula": 0.0496,
+    "SIDM 1 cm2/g": 0.1293,
+    "standard halos": 0.0779,
+    "MOND (no external field)": 0.0273
+   },
+   "formula_minus_SIDM": {
+    "diff": -0.052,
+    "ci95": [
+     -0.0799,
+     -0.0156
+    ]
+   },
+   "verdict": "holds",
+   "flags": {
+    "ok": 13
+   },
+   "logMstar_range": [
+    8.3,
+    9.279
+   ],
+   "formula minus MOND (no external field)": {
+    "diff": 0.0025,
+    "ci95": [
+     -0.0142,
+     0.017
+    ]
+   },
+   "formula minus standard halos": {
+    "diff": -0.0086,
+    "ci95": [
+     -0.0199,
+     0.0063
+    ]
+   },
+   "fraction r inside r1": 1.0,
+   "galaxies": [
+    {
+     "name": "VCC 452",
+     "sample": "E_Geha",
+     "sigma": 23.8,
+     "logMstar": 8.516,
+     "Re_kpc": 0.71,
+     "M_V0": -16.02,
+     "logM_halo": 10.99,
+     "c": 10.58,
+     "r1_kpc": 4.516,
+     "flag": "ok",
+     "e_formula": -0.042,
+     "e_SIDM": 0.0739,
+     "e_standard": -0.0127,
+     "e_MOND": -0.0746
+    },
+    {
+     "name": "VCC 745",
+     "sample": "E_Geha",
+     "sigma": 44.7,
+     "logMstar": 8.572,
+     "Re_kpc": 0.74,
+     "M_V0": -16.16,
+     "logM_halo": 11.023,
+     "c": 10.5,
+     "r1_kpc": 4.682,
+     "flag": "ok",
+     "e_formula": 0.4759,
+     "e_SIDM": 0.5869,
+     "e_standard": 0.5062,
+     "e_MOND": 0.4427
+    },
+    {
+     "name": "VCC 1036",
+     "sample": "E_Geha",
+     "sigma": 39.3,
+     "logMstar": 8.896,
+     "Re_kpc": 1.02,
+     "M_V0": -16.97,
+     "logM_halo": 11.193,
+     "c": 10.09,
+     "r1_kpc": 5.629,
+     "flag": "ok",
+     "e_formula": 0.1926,
+     "e_SIDM": 0.276,
+     "e_standard": 0.2276,
+     "e_MOND": 0.1638
+    },
+    {
+     "name": "VCC 1073",
+     "sample": "E_Geha",
+     "sigma": 45.6,
+     "logMstar": 9.116,
+     "Re_kpc": 0.82,
+     "M_V0": -17.52,
+     "logM_halo": 11.44,
+     "c": 9.53,
+     "r1_kpc": 7.194,
+     "flag": "ok",
+     "e_formula": 0.1715,
+     "e_SIDM": 0.2263,
+     "e_standard": 0.2051,
+     "e_MOND": 0.1249
+    },
+    {
+     "name": "VCC 1254",
+     "sample": "E_Geha",
+     "sigma": 31.0,
+     "logMstar": 8.816,
+     "Re_kpc": 1.07,
+     "M_V0": -16.77,
+     "logM_halo": 11.113,
+     "c": 10.28,
+     "r1_kpc": 5.182,
+     "flag": "ok",
+     "e_formula": 0.0276,
+     "e_SIDM": 0.114,
+     "e_standard": 0.0598,
+     "e_MOND": 0.0108
+    },
+    {
+     "name": "VCC 1308",
+     "sample": "E_Geha",
+     "sigma": 33.2,
+     "logMstar": 8.3,
+     "Re_kpc": 0.7,
+     "M_V0": -15.48,
+     "logM_halo": 10.817,
+     "c": 11.02,
+     "r1_kpc": 3.756,
+     "flag": "ok",
+     "e_formula": 0.3523,
+     "e_SIDM": 0.4796,
+     "e_standard": 0.3732,
+     "e_MOND": 0.342
+    },
+    {
+     "name": "VCC 1386",
+     "sample": "E_Geha",
+     "sigma": 30.7,
+     "logMstar": 8.608,
+     "Re_kpc": 1.27,
+     "M_V0": -16.25,
+     "logM_halo": 10.891,
+     "c": 10.83,
+     "r1_kpc": 4.094,
+     "flag": "ok",
+     "e_formula": 0.1025,
+     "e_SIDM": 0.1708,
+     "e_standard": 0.1167,
+     "e_MOND": 0.1361
+    },
+    {
+     "name": "VCC 1488",
+     "sample": "E_Geha",
+     "sigma": 28.9,
+     "logMstar": 8.556,
+     "Re_kpc": 0.74,
+     "M_V0": -16.12,
+     "logM_halo": 11.01,
+     "c": 10.53,
+     "r1_kpc": 4.618,
+     "flag": "ok",
+     "e_formula": 0.1054,
+     "e_SIDM": 0.2176,
+     "e_standard": 0.1353,
+     "e_MOND": 0.0736
+    },
+    {
+     "name": "VCC 1577",
+     "sample": "E_Geha",
+     "sigma": 26.0,
+     "logMstar": 8.556,
+     "Re_kpc": 0.78,
+     "M_V0": -16.12,
+     "logM_halo": 10.994,
+     "c": 10.57,
+     "r1_kpc": 4.546,
+     "flag": "ok",
+     "e_formula": 0.0127,
+     "e_SIDM": 0.1235,
+     "e_standard": 0.0417,
+     "e_MOND": -0.0135
+    },
+    {
+     "name": "VCC 1876",
+     "sample": "E_Geha",
+     "sigma": 26.7,
+     "logMstar": 8.804,
+     "Re_kpc": 0.78,
+     "M_V0": -16.74,
+     "logM_halo": 11.198,
+     "c": 10.08,
+     "r1_kpc": 5.624,
+     "flag": "ok",
+     "e_formula": -0.0995,
+     "e_SIDM": -0.0099,
+     "e_standard": -0.0654,
+     "e_MOND": -0.1433
+    },
+    {
+     "name": "SA 0426-002",
+     "sample": "E_Perseus",
+     "sigma": 33.9,
+     "logMstar": 9.279,
+     "Re_kpc": 2.1,
+     "logM_halo": 11.296,
+     "c": 9.85,
+     "r1_kpc": 6.313,
+     "flag": "ok",
+     "e_formula": -0.1405,
+     "e_SIDM": -0.0971,
+     "e_standard": -0.1048,
+     "e_MOND": -0.1313
+    },
+    {
+     "name": "CGW 38",
+     "sample": "E_Perseus",
+     "sigma": 40.0,
+     "logMstar": 9.279,
+     "Re_kpc": 0.6,
+     "logM_halo": 11.668,
+     "c": 9.04,
+     "r1_kpc": 8.896,
+     "flag": "ok",
+     "e_formula": -0.1304,
+     "e_SIDM": -0.1134,
+     "e_standard": -0.1076,
+     "e_MOND": -0.163
+    },
+    {
+     "name": "CGW 39",
+     "sample": "E_Perseus",
+     "sigma": 29.7,
+     "logMstar": 9.23,
+     "Re_kpc": 0.53,
+     "logM_halo": 11.665,
+     "c": 9.04,
+     "r1_kpc": 8.845,
+     "flag": "ok",
+     "e_formula": -0.3831,
+     "e_SIDM": -0.3667,
+     "e_standard": -0.3622,
+     "e_MOND": -0.4132
+    }
+   ]
+  },
+  "SUMMARY_1pp": {
+   "n": 128,
+   "rms": {
+    "formula": 0.3087,
+    "SIDM 1 cm2/g": 0.3308,
+    "standard halos": 0.3141,
+    "MOND (no external field)": 0.3024
+   },
+   "mean": {
+    "formula": 0.0307,
+    "SIDM 1 cm2/g": 0.1002,
+    "standard halos": 0.0544,
+    "MOND (no external field)": 0.0261
+   },
+   "formula_minus_SIDM": {
+    "diff": -0.0221,
+    "ci95": [
+     -0.0364,
+     -0.009
+    ]
+   },
+   "verdict": "holds",
+   "flags": {
+    "ok": 128
+   },
+   "logMstar_range": [
+    7.521,
+    9.606
+   ],
+   "formula minus MOND (no external field)": {
+    "diff": 0.0063,
+    "ci95": [
+     -0.0027,
+     0.0155
+    ]
+   },
+   "formula minus standard halos": {
+    "diff": -0.0054,
+    "ci95": [
+     -0.0097,
+     -0.0009
+    ]
+   },
+   "fraction r inside r1": 0.992
+  }
+ },
+ "check M/L_V 3": {
+  "selection": {
+   "geha_new": 10,
+   "perseus_listed": 6,
+   "perseus_no_dispersion": [
+    "CGW 20",
+    "CGW 40",
+    "CGW 45"
+   ],
+   "rotating_dropped": [],
+   "above_mass_cut": []
+  },
+  "n_E": 13,
+  "E_alone": {
+   "n": 13,
+   "rms": {
+    "formula": 0.1957,
+    "SIDM 1 cm2/g": 0.1944,
+    "standard halos": 0.186,
+    "MOND (no external field)": 0.2118
+   },
+   "mean": {
+    "formula": -0.0832,
+    "SIDM 1 cm2/g": -0.0229,
+    "standard halos": -0.0514,
+    "MOND (no external field)": -0.1183
+   },
+   "formula_minus_SIDM": {
+    "diff": 0.0013,
+    "ci95": [
+     -0.0342,
+     0.0405
+    ]
+   },
+   "verdict": "fails",
+   "flags": {
+    "ok": 13
+   },
+   "logMstar_range": [
+    8.601,
+    9.417
+   ],
+   "formula minus MOND (no external field)": {
+    "diff": -0.0161,
+    "ci95": [
+     -0.0334,
+     0.0058
+    ]
+   },
+   "formula minus standard halos": {
+    "diff": 0.0097,
+    "ci95": [
+     -0.0064,
+     0.0254
+    ]
+   },
+   "fraction r inside r1": 1.0,
+   "galaxies": [
+    {
+     "name": "VCC 452",
+     "sample": "E_Geha",
+     "sigma": 23.8,
+     "logMstar": 8.817,
+     "Re_kpc": 0.71,
+     "M_V0": -16.02,
+     "logM_halo": 11.237,
+     "c": 9.99,
+     "r1_kpc": 5.841,
+     "flag": "ok",
+     "e_formula": -0.2136,
+     "e_SIDM": -0.1287,
+     "e_standard": -0.1801,
+     "e_MOND": -0.2628
+    },
+    {
+     "name": "VCC 745",
+     "sample": "E_Geha",
+     "sigma": 44.7,
+     "logMstar": 8.873,
+     "Re_kpc": 0.74,
+     "M_V0": -16.16,
+     "logM_halo": 11.271,
+     "c": 9.91,
+     "r1_kpc": 6.051,
+     "flag": "ok",
+     "e_formula": 0.3023,
+     "e_SIDM": 0.3821,
+     "e_standard": 0.3362,
+     "e_MOND": 0.2538
+    },
+    {
+     "name": "VCC 1036",
+     "sample": "E_Geha",
+     "sigma": 39.3,
+     "logMstar": 9.197,
+     "Re_kpc": 1.02,
+     "M_V0": -16.97,
+     "logM_halo": 11.441,
+     "c": 9.53,
+     "r1_kpc": 7.245,
+     "flag": "ok",
+     "e_formula": 0.0149,
+     "e_SIDM": 0.0707,
+     "e_standard": 0.0516,
+     "e_MOND": -0.027
+    },
+    {
+     "name": "VCC 1073",
+     "sample": "E_Geha",
+     "sigma": 45.6,
+     "logMstar": 9.417,
+     "Re_kpc": 0.82,
+     "M_V0": -17.52,
+     "logM_halo": 11.688,
+     "c": 9.0,
+     "r1_kpc": 9.147,
+     "flag": "ok",
+     "e_formula": -0.0499,
+     "e_SIDM": -0.0323,
+     "e_standard": -0.0222,
+     "e_MOND": -0.086
+    },
+    {
+     "name": "VCC 1254",
+     "sample": "E_Geha",
+     "sigma": 31.0,
+     "logMstar": 9.117,
+     "Re_kpc": 1.07,
+     "M_V0": -16.77,
+     "logM_halo": 11.361,
+     "c": 9.71,
+     "r1_kpc": 6.692,
+     "flag": "ok",
+     "e_formula": -0.1375,
+     "e_SIDM": -0.0718,
+     "e_standard": -0.0999,
+     "e_MOND": -0.1752
+    },
+    {
+     "name": "VCC 1308",
+     "sample": "E_Geha",
+     "sigma": 33.2,
+     "logMstar": 8.601,
+     "Re_kpc": 0.7,
+     "M_V0": -15.48,
+     "logM_halo": 11.064,
+     "c": 10.4,
+     "r1_kpc": 4.88,
+     "flag": "ok",
+     "e_formula": 0.2016,
+     "e_SIDM": 0.3103,
+     "e_standard": 0.2332,
+     "e_MOND": 0.1611
+    },
+    {
+     "name": "VCC 1386",
+     "sample": "E_Geha",
+     "sigma": 30.7,
+     "logMstar": 8.909,
+     "Re_kpc": 1.27,
+     "M_V0": -16.25,
+     "logM_halo": 11.139,
+     "c": 10.22,
+     "r1_kpc": 5.336,
+     "flag": "ok",
+     "e_formula": -0.0316,
+     "e_SIDM": 0.0437,
+     "e_standard": 0.0005,
+     "e_MOND": -0.0387
+    },
+    {
+     "name": "VCC 1488",
+     "sample": "E_Geha",
+     "sigma": 28.9,
+     "logMstar": 8.857,
+     "Re_kpc": 0.74,
+     "M_V0": -16.12,
+     "logM_halo": 11.258,
+     "c": 9.94,
+     "r1_kpc": 5.971,
+     "flag": "ok",
+     "e_formula": -0.0665,
+     "e_SIDM": 0.0153,
+     "e_standard": -0.0326,
+     "e_MOND": -0.1147
+    },
+    {
+     "name": "VCC 1577",
+     "sample": "E_Geha",
+     "sigma": 26.0,
+     "logMstar": 8.857,
+     "Re_kpc": 0.78,
+     "M_V0": -16.12,
+     "logM_halo": 11.242,
+     "c": 9.98,
+     "r1_kpc": 5.882,
+     "flag": "ok",
+     "e_formula": -0.1543,
+     "e_SIDM": -0.0705,
+     "e_standard": -0.1199,
+     "e_MOND": -0.2
+    },
+    {
+     "name": "VCC 1876",
+     "sample": "E_Geha",
+     "sigma": 26.7,
+     "logMstar": 9.105,
+     "Re_kpc": 0.78,
+     "M_V0": -16.74,
+     "logM_halo": 11.446,
+     "c": 9.52,
+     "r1_kpc": 7.227,
+     "flag": "ok",
+     "e_formula": -0.2931,
+     "e_SIDM": -0.2396,
+     "e_standard": -0.2603,
+     "e_MOND": -0.3402
+    },
+    {
+     "name": "SA 0426-002",
+     "sample": "E_Perseus",
+     "sigma": 33.9,
+     "logMstar": 9.279,
+     "Re_kpc": 2.1,
+     "logM_halo": 11.296,
+     "c": 9.85,
+     "r1_kpc": 6.313,
+     "flag": "ok",
+     "e_formula": -0.1405,
+     "e_SIDM": -0.0971,
+     "e_standard": -0.1048,
+     "e_MOND": -0.1313
+    },
+    {
+     "name": "CGW 38",
+     "sample": "E_Perseus",
+     "sigma": 40.0,
+     "logMstar": 9.279,
+     "Re_kpc": 0.6,
+     "logM_halo": 11.668,
+     "c": 9.04,
+     "r1_kpc": 8.896,
+     "flag": "ok",
+     "e_formula": -0.1304,
+     "e_SIDM": -0.1134,
+     "e_standard": -0.1076,
+     "e_MOND": -0.163
+    },
+    {
+     "name": "CGW 39",
+     "sample": "E_Perseus",
+     "sigma": 29.7,
+     "logMstar": 9.23,
+     "Re_kpc": 0.53,
+     "logM_halo": 11.665,
+     "c": 9.04,
+     "r1_kpc": 8.845,
+     "flag": "ok",
+     "e_formula": -0.3831,
+     "e_SIDM": -0.3667,
+     "e_standard": -0.3622,
+     "e_MOND": -0.4132
+    }
+   ]
+  },
+  "SUMMARY_1pp": {
+   "n": 128,
+   "rms": {
+    "formula": 0.307,
+    "SIDM 1 cm2/g": 0.3251,
+    "standard halos": 0.3112,
+    "MOND (no external field)": 0.3019
+   },
+   "mean": {
+    "formula": 0.0172,
+    "SIDM 1 cm2/g": 0.0847,
+    "standard halos": 0.0413,
+    "MOND (no external field)": 0.0113
+   },
+   "formula_minus_SIDM": {
+    "diff": -0.0181,
+    "ci95": [
+     -0.032,
+     -0.0052
+    ]
+   },
+   "verdict": "holds",
+   "flags": {
+    "ok": 128
+   },
+   "logMstar_range": [
+    7.521,
+    9.606
+   ],
+   "formula minus MOND (no external field)": {
+    "diff": 0.005,
+    "ci95": [
+     -0.0041,
+     0.0144
+    ]
+   },
+   "formula minus standard halos": {
+    "diff": -0.0042,
+    "ci95": [
+     -0.0085,
+     0.0004
+    ]
+   },
+   "fraction r inside r1": 0.992
+  }
+ },
+ "check without rotating dwarfs": {
+  "selection": {
+   "geha_new": 10,
+   "perseus_listed": 6,
+   "perseus_no_dispersion": [
+    "CGW 20",
+    "CGW 40",
+    "CGW 45"
+   ],
+   "rotating_dropped": [
+    "VCC 1036"
+   ],
+   "above_mass_cut": []
+  },
+  "n_E": 12,
+  "E_alone": {
+   "n": 12,
+   "rms": {
+    "formula": 0.2028,
+    "SIDM 1 cm2/g": 0.2329,
+    "standard halos": 0.2041,
+    "MOND (no external field)": 0.2063
+   },
+   "mean": {
+    "formula": -0.0131,
+    "SIDM 1 cm2/g": 0.0598,
+    "standard halos": 0.0169,
+    "MOND (no external field)": -0.0419
+   },
+   "formula_minus_SIDM": {
+    "diff": -0.0301,
+    "ci95": [
+     -0.0648,
+     0.0154
+    ]
+   },
+   "verdict": "undecided",
+   "flags": {
+    "ok": 12
+   },
+   "logMstar_range": [
+    8.425,
+    9.279
+   ],
+   "formula minus MOND (no external field)": {
+    "diff": -0.0035,
+    "ci95": [
+     -0.0241,
+     0.0159
+    ]
+   },
+   "formula minus standard halos": {
+    "diff": -0.0013,
+    "ci95": [
+     -0.0156,
+     0.017
+    ]
+   },
+   "fraction r inside r1": 1.0,
+   "galaxies": [
+    {
+     "name": "VCC 452",
+     "sample": "E_Geha",
+     "sigma": 23.8,
+     "logMstar": 8.641,
+     "Re_kpc": 0.71,
+     "M_V0": -16.02,
+     "logM_halo": 11.092,
+     "c": 10.33,
+     "r1_kpc": 5.029,
+     "flag": "ok",
+     "e_formula": -0.1093,
+     "e_SIDM": -0.0045,
+     "e_standard": -0.0772,
+     "e_MOND": -0.1513
+    },
+    {
+     "name": "VCC 745",
+     "sample": "E_Geha",
+     "sigma": 44.7,
+     "logMstar": 8.697,
+     "Re_kpc": 0.74,
+     "M_V0": -16.16,
+     "logM_halo": 11.126,
+     "c": 10.25,
+     "r1_kpc": 5.213,
+     "flag": "ok",
+     "e_formula": 0.4078,
+     "e_SIDM": 0.5075,
+     "e_standard": 0.4407,
+     "e_MOND": 0.3657
+    },
+    {
+     "name": "VCC 1073",
+     "sample": "E_Geha",
+     "sigma": 45.6,
+     "logMstar": 9.241,
+     "Re_kpc": 0.82,
+     "M_V0": -17.52,
+     "logM_halo": 11.543,
+     "c": 9.3,
+     "r1_kpc": 7.96,
+     "flag": "ok",
+     "e_formula": 0.0832,
+     "e_SIDM": 0.1224,
+     "e_standard": 0.1148,
+     "e_MOND": 0.0394
+    },
+    {
+     "name": "VCC 1254",
+     "sample": "E_Geha",
+     "sigma": 31.0,
+     "logMstar": 8.941,
+     "Re_kpc": 1.07,
+     "M_V0": -16.77,
+     "logM_halo": 11.216,
+     "c": 10.04,
+     "r1_kpc": 5.769,
+     "flag": "ok",
+     "e_formula": -0.0372,
+     "e_SIDM": 0.0427,
+     "e_standard": -0.0016,
+     "e_MOND": -0.0651
+    },
+    {
+     "name": "VCC 1308",
+     "sample": "E_Geha",
+     "sigma": 33.2,
+     "logMstar": 8.425,
+     "Re_kpc": 0.7,
+     "M_V0": -15.48,
+     "logM_halo": 10.919,
+     "c": 10.76,
+     "r1_kpc": 4.19,
+     "flag": "ok",
+     "e_formula": 0.2933,
+     "e_SIDM": 0.4157,
+     "e_standard": 0.3198,
+     "e_MOND": 0.2681
+    },
+    {
+     "name": "VCC 1386",
+     "sample": "E_Geha",
+     "sigma": 30.7,
+     "logMstar": 8.733,
+     "Re_kpc": 1.27,
+     "M_V0": -16.25,
+     "logM_halo": 10.993,
+     "c": 10.57,
+     "r1_kpc": 4.574,
+     "flag": "ok",
+     "e_formula": 0.0495,
+     "e_SIDM": 0.1234,
+     "e_standard": 0.0724,
+     "e_MOND": 0.0645
+    },
+    {
+     "name": "VCC 1488",
+     "sample": "E_Geha",
+     "sigma": 28.9,
+     "logMstar": 8.681,
+     "Re_kpc": 0.74,
+     "M_V0": -16.12,
+     "logM_halo": 11.113,
+     "c": 10.28,
+     "r1_kpc": 5.142,
+     "flag": "ok",
+     "e_formula": 0.038,
+     "e_SIDM": 0.1393,
+     "e_standard": 0.0706,
+     "e_MOND": -0.0031
+    },
+    {
+     "name": "VCC 1577",
+     "sample": "E_Geha",
+     "sigma": 26.0,
+     "logMstar": 8.681,
+     "Re_kpc": 0.78,
+     "M_V0": -16.12,
+     "logM_halo": 11.097,
+     "c": 10.32,
+     "r1_kpc": 5.064,
+     "flag": "ok",
+     "e_formula": -0.0528,
+     "e_SIDM": 0.0488,
+     "e_standard": -0.0204,
+     "e_MOND": -0.0895
+    },
+    {
+     "name": "VCC 1876",
+     "sample": "E_Geha",
+     "sigma": 26.7,
+     "logMstar": 8.929,
+     "Re_kpc": 0.78,
+     "M_V0": -16.74,
+     "logM_halo": 11.301,
+     "c": 9.84,
+     "r1_kpc": 6.248,
+     "flag": "ok",
+     "e_formula": -0.1759,
+     "e_SIDM": -0.1005,
+     "e_standard": -0.1415,
+     "e_MOND": -0.2233
+    },
+    {
+     "name": "SA 0426-002",
+     "sample": "E_Perseus",
+     "sigma": 33.9,
+     "logMstar": 9.279,
+     "Re_kpc": 2.1,
+     "logM_halo": 11.296,
+     "c": 9.85,
+     "r1_kpc": 6.313,
+     "flag": "ok",
+     "e_formula": -0.1405,
+     "e_SIDM": -0.0971,
+     "e_standard": -0.1048,
+     "e_MOND": -0.1313
+    },
+    {
+     "name": "CGW 38",
+     "sample": "E_Perseus",
+     "sigma": 40.0,
+     "logMstar": 9.279,
+     "Re_kpc": 0.6,
+     "logM_halo": 11.668,
+     "c": 9.04,
+     "r1_kpc": 8.896,
+     "flag": "ok",
+     "e_formula": -0.1304,
+     "e_SIDM": -0.1134,
+     "e_standard": -0.1076,
+     "e_MOND": -0.163
+    },
+    {
+     "name": "CGW 39",
+     "sample": "E_Perseus",
+     "sigma": 29.7,
+     "logMstar": 9.23,
+     "Re_kpc": 0.53,
+     "logM_halo": 11.665,
+     "c": 9.04,
+     "r1_kpc": 8.845,
+     "flag": "ok",
+     "e_formula": -0.3831,
+     "e_SIDM": -0.3667,
+     "e_standard": -0.3622,
+     "e_MOND": -0.4132
+    }
+   ]
+  },
+  "SUMMARY_1pp": {
+   "n": 127,
+   "rms": {
+    "formula": 0.3081,
+    "SIDM 1 cm2/g": 0.3283,
+    "standard halos": 0.313,
+    "MOND (no external field)": 0.3022
+   },
+   "mean": {
+    "formula": 0.0246,
+    "SIDM 1 cm2/g": 0.0934,
+    "standard halos": 0.0485,
+    "MOND (no external field)": 0.0195
+   },
+   "formula_minus_SIDM": {
+    "diff": -0.0202,
+    "ci95": [
+     -0.0342,
+     -0.0072
+    ]
+   },
+   "verdict": "holds",
+   "flags": {
+    "ok": 127
+   },
+   "logMstar_range": [
+    7.521,
+    9.606
+   ],
+   "formula minus MOND (no external field)": {
+    "diff": 0.0059,
+    "ci95": [
+     -0.003,
+     0.0154
+    ]
+   },
+   "formula minus standard halos": {
+    "diff": -0.0049,
+    "ci95": [
+     -0.0091,
+     -0.0003
+    ]
+   },
+   "fraction r inside r1": 0.992
+  }
+ }
+}
