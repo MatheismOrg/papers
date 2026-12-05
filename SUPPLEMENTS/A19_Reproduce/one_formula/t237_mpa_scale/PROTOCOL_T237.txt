@@ -1,0 +1,13 @@
+PROTOCOL T237 (session SA73, 5 December 2026, written at 01:54 PST). A calibration, not a test of the formula: where do
+MPA/JHU stellar masses sit against the NASA-Sloan Atlas masses at dwarf masses? T173 measured SPARC (0.5 L[3.6]) minus
+NSA for the same disks: +0.177 (elliptical Petrosian) and +0.100 (Sersic), +0.15 at 10^7 to 10^10 suns. Shao, Zu et al.
+(2026; T235) calibrated their stellar masses to MPA/JHU, so the step from their masses to SPARC's scale is T173's step
+minus the MPA/JHU-minus-NSA offset x. T235 used +0.14 (primary) and 0 (check).
+
+Data: SDSS DR17 (SkyServer SQL), the NSA (nsatlas) joined to SpecObjAll on plate, MJD and fiber, and to galSpecExtra
+(MPA/JHU, lgm_tot_p50) on specObjID; galaxies at 0.005 < z < 0.05 with an MPA/JHU mass between 10^8 and 10^10 suns (on
+the h 0.7 scale); NSA masses (h^-2 M_sun) moved to h 0.7 by +0.310 dex. Nothing of this query has been run or read.
+x = median of (MPA/JHU minus NSA) in log mass, for NSA's elliptical Petrosian and Sersic masses, with bootstrap ranges;
+also by half-dex bins of mass.
+Use: the step for Shao's masses is 0.177 - x_elpetro (and 0.100 - x_sersic); T235 is rerun with that step as an added
+check, and its STASH-2 mark at that step is reported beside the primary (which stays as recorded).

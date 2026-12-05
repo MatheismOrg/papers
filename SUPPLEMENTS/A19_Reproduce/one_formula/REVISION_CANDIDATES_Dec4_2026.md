@@ -244,3 +244,9 @@ the ranking is robust. Revision: candidate for the cluster branch, reported sepa
   (0.84, MIXED, 0.02 outside AGREES), Moster -0.162 (AGREES) on SPARC's scale; survey masses: STASH -0.29 (MIXED),
   STASH-2 -0.14 (AGREES), Moster -0.16. STASH-2 removes 0.15 to 0.16 dex in every bin; these data sit lower than all
   three recipes. With T212 beside forecast 4. 6/10.
+- Stellar-mass ladder for dwarf lensing (T237, a calibration): MPA/JHU minus NSA = -0.130 (elliptical Petrosian) and
+  -0.163 (Sersic) at log M* 8 to 10 (60,844 SDSS galaxies, z below 0.05); with T173's SPARC minus NSA, the step from
+  MPA/JHU-scale masses to SPARC's is +0.307 or +0.263, not +0.14. T235 at those steps: STASH-2 -0.326 (DISAGREES) and
+  -0.298 (MIXED at the line); STASH -0.48 and -0.45. CORRECTION to the T235 line's weight: STASH-2's third unused-data
+  test is MIXED to DISAGREES on the measured ladder, AGREES only on the survey masses. T212 needs the same ladder check
+  for SAGA-like masses. 7/10.

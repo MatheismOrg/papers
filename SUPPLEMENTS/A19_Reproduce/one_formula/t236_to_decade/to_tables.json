@@ -1,0 +1,104 @@
+{
+ "table1": {
+  "caption": "Table 1: Characteristics of source galaxies in four redshift bins. n_{\\rm{eff}} is the effective number density per square arcmin and \\sigma_{e} is the shape noise. Both are calculated using the definition of [ 56 ] .",
+  "rows": [
+   [
+    "Dataset",
+    "Fractional",
+    "Bin 1",
+    "Bin 2",
+    "Bin 3",
+    "Bin 4"
+   ],
+   [
+    "",
+    "overlap",
+    "\\sigma_{e}",
+    "n_{\\rm eff}",
+    "\\sigma_{e}",
+    "n_{\\rm eff}",
+    "\\sigma_{e}",
+    "n_{\\rm eff}",
+    "\\sigma_{e}",
+    "n_{\\rm eff}"
+   ],
+   [
+    "DES-Y3",
+    "0.08",
+    "0.243",
+    "1.476",
+    "0.262",
+    "1.479",
+    "0.259",
+    "1.484",
+    "0.301",
+    "1.461"
+   ],
+   [
+    "DECADE-NGC",
+    "0.72",
+    "0.233",
+    "1.239",
+    "0.259",
+    "1.150",
+    "0.248",
+    "1.169",
+    "0.289",
+    "1.153"
+   ],
+   [
+    "DEACDE-SGC",
+    "0.20",
+    "0.234",
+    "1.174",
+    "0.262",
+    "1.084",
+    "0.251",
+    "1.102",
+    "0.292",
+    "1.089"
+   ]
+  ]
+ },
+ "table2": {
+  "caption": "Table 2: Summaries of the marginalized parameter constraints from simulation-based models. Values show the mean of the marginalized posterior and the 68\\% credible intervals estimated by the GetDist package [ 77 ] .",
+  "rows": [
+   [
+    ""
+   ],
+   [
+    "",
+    "Constrained value",
+    "Descriptions"
+   ],
+   [
+    ""
+   ],
+   [
+    "\\log M_{11}",
+    "8.53^{+0.51}_{-0.18}",
+    "mean log stellar mass in unit of log M_{\\odot} when halo mass is 10^{11}h^{-1}\\mathrm{\\,M_{\\odot}}"
+   ],
+   [
+    "\\alpha",
+    "1.79^{+0.58}_{-0.19}",
+    "slope of stellar mass\u2013halo mass relation"
+   ],
+   [
+    "\\sigma_{\\log M}",
+    "0.71^{+0.49}_{-0.36}",
+    "scatter of stellar mass\u2013halo mass relation"
+   ],
+   [
+    "f_{\\rm{sat},h}",
+    "0.343^{+0.070}_{-0.097}",
+    "satellite fraction of galaxies with M_{*}=[10^{9.2},10^{10.2}]\\mathrm{\\,M_{\\odot}}"
+   ],
+   [
+    "f_{\\rm{sat},l}",
+    "0.283^{+0.097}_{-0.16}",
+    "satellite fraction of galaxies with M_{*}=[10^{8.2},10^{9.2}]\\mathrm{\\,M_{\\odot}}"
+   ]
+  ]
+ }
+}

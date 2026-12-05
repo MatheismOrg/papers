@@ -240,3 +240,10 @@ shear used by Treiber et al. (2025), the published formula's halos for star-form
 again too heavy, by 0.29 to 0.38 dex (M200m of centrals), and the gas-gated reduction of the revised formula takes 0.15
 to 0.16 dex off in every bin, leaving 0.14 to 0.22 dex depending on the stellar-mass scale; standard halos run 0.16 dex
 heavy against these measurements.
+
+# Added at 01:57 PST, 5 December 2026 (T237; qualifies the T235 paragraph above, which stays on record)
+
+The comparison depends on the stellar-mass ladder. The formula was set on SPARC's 3.6 micron masses, which read 0.10 to
+0.18 dex above the NASA-Sloan Atlas masses of the same disks, and the MPA/JHU masses to which Shao et al. calibrate sit a
+further 0.13 to 0.16 dex below the Atlas at these stellar masses; on that measured ladder the revised formula's dwarf
+halos are 0.30 to 0.33 dex heavier than Shao et al. measure, and the published formula's 0.45 to 0.48.

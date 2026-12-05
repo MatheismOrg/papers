@@ -1,0 +1,59 @@
+{
+ "step elpetro route": {
+  "step": 0.307,
+  "scores": {
+   "stash": {
+    "mean_d": -0.481,
+    "chi2_per_bin": 3.18,
+    "mark": "DISAGREES"
+   },
+   "stash2": {
+    "mean_d": -0.326,
+    "chi2_per_bin": 1.6,
+    "mark": "DISAGREES"
+   },
+   "moster": {
+    "mean_d": -0.162,
+    "chi2_per_bin": 0.38,
+    "mark": "AGREES"
+   }
+  },
+  "per_bin_stash2": [
+   -0.201,
+   -0.298,
+   -0.467,
+   -0.337
+  ]
+ },
+ "step sersic route": {
+  "step": 0.263,
+  "scores": {
+   "stash": {
+    "mean_d": -0.454,
+    "chi2_per_bin": 2.85,
+    "mark": "DISAGREES"
+   },
+   "stash2": {
+    "mean_d": -0.298,
+    "chi2_per_bin": 1.37,
+    "mark": "MIXED"
+   },
+   "moster": {
+    "mean_d": -0.162,
+    "chi2_per_bin": 0.38,
+    "mark": "AGREES"
+   }
+  },
+  "per_bin_stash2": [
+   -0.175,
+   -0.271,
+   -0.439,
+   -0.307
+  ]
+ },
+ "look: both masses in 8.2-9.8": {
+  "n": 46488,
+  "x_elpetro": -0.142,
+  "x_sersic": -0.165
+ }
+}
