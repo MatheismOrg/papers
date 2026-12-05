@@ -1,7 +1,8 @@
 T227 (session SA73, 4 December 2026, written at 22:44 PST): a LOOK after forecast 9 was decided: which fuzzy dark matter
 particle masses do the 128 compact gas-poor dwarfs of T225 disfavor?
 
-Plan: PROTOCOL_T227.txt, sha256 5e36fa7bfb62fafb4355b335792e5b30c9dcfc708c588bd45a6c10c73a709cf7, before the scan.
+Plan: PROTOCOL_T227.txt, sha256 5e36fa7bfb62fafb4355b335792e5b30c9dcfc708c588bd45a6c10c73a709cf7, before the scan (its
+header says 22:45 PST; the clock read 22:44).
 Method: scan227.py (T225's 128 rows; harness_T64 MOGF0IESBF: Schive et al. 2014 soliton, core radius from the formula's
 halo mass, inside 3 core radii, the formula's NFW halo outside) -> res227.json.
 
