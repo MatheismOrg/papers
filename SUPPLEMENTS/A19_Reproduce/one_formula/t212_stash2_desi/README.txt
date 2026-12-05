@@ -22,3 +22,8 @@ split it predicts the same as STASH (both halves hold gas); recorded, not scored
 
 Revision candidate (only when the referee reports arrive), 8/10: if STASH-2 is offered as the revised formula, the
 DESI and DES dwarf lensing is its first independent support (AGREES on both stellar-mass scales; STASH MIXED).
+
+CORRECTION (18:58 PST, same day): this is not the first test of STASH-2 on unused data. T163 (right after the freeze)
+tested it on Velander et al. 2014's blue bins: chi^2 8.85 against STASH 9.91 and standard halos 6.94 (with xGASS gas
+9.06 against 8.88), 2 of 3 marks. T212 is the second unused-data test and the clearer support; "first independent
+support" above should read "second, and clearer".

@@ -174,3 +174,5 @@ the ranking is robust. Revision: candidate for the cluster branch, reported sepa
   higher masses) on the DESI and DES dwarf lensing masses, not used for it: -0.14 (chi2 1.4 per bin) on SPARC's scale and
   -0.06 (1.1) on DESI masses: AGREES on both, like standard halos (-0.10, 1.4); STASH MIXED (-0.29, -0.20). First
   independent support for STASH-2. 8/10 (if STASH-2 is offered in the revision).
+- CORRECTION to the T212 line: it is STASH-2's second test on unused data, not the first (T163, Velander blue bins:
+  chi2 8.85 vs STASH 9.91, standard 6.94; 2 of 3 marks). T212 is the clearer support.
