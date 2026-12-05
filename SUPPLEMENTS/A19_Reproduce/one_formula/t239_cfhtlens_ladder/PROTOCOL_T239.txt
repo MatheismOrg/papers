@@ -1,0 +1,7 @@
+PROTOCOL T239 look (session SA73, 5 December 2026, written at 02:37 PST): a sensitivity look, not a ladder measurement.
+T217 (frozen STASH-2 on Hudson et al. 2015's blue CFHTLenS lenses) met 3 of 3 marks with masses as published and with
++0.14 dex. The CFHTLenS-to-SPARC step is not measured (README); if it were like the measured MPA/JHU step (T237: +0.263
+and +0.307) or the SAGA step (T238: +0.175 and +0.258), would T217's marks still hold? Run T217 exactly (its definitions
+loaded without rewriting res217.json) at +0.175, +0.258, +0.263 and +0.307, primary inputs (SPARC gas), and report its
+three marks (chi^2 below STASH's; chi^2 at most the 95th percentile, 22.36; mean deviation closer to zero than STASH's)
+at each step. Reading: robust if 3 of 3 hold at every step; sensitive otherwise.

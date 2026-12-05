@@ -1,0 +1,82 @@
+{
+ "step +0.140": {
+  "STASH": {
+   "chi2": 79.69,
+   "mean_dev": 0.199
+  },
+  "STASH-2": {
+   "chi2": 13.38,
+   "mean_dev": 0.049
+  },
+  "marks": {
+   "1_chi2_below_STASH": true,
+   "2_chi2_le_95pct": true,
+   "3_mean_closer_to_zero": true
+  },
+  "n_marks": 3
+ },
+ "step +0.175": {
+  "STASH": {
+   "chi2": 98.1,
+   "mean_dev": 0.222
+  },
+  "STASH-2": {
+   "chi2": 18.2,
+   "mean_dev": 0.073
+  },
+  "marks": {
+   "1_chi2_below_STASH": true,
+   "2_chi2_le_95pct": true,
+   "3_mean_closer_to_zero": true
+  },
+  "n_marks": 3
+ },
+ "step +0.258": {
+  "STASH": {
+   "chi2": 150.78,
+   "mean_dev": 0.278
+  },
+  "STASH-2": {
+   "chi2": 38.1,
+   "mean_dev": 0.129
+  },
+  "marks": {
+   "1_chi2_below_STASH": true,
+   "2_chi2_le_95pct": false,
+   "3_mean_closer_to_zero": true
+  },
+  "n_marks": 2
+ },
+ "step +0.263": {
+  "STASH": {
+   "chi2": 154.36,
+   "mean_dev": 0.281
+  },
+  "STASH-2": {
+   "chi2": 39.7,
+   "mean_dev": 0.132
+  },
+  "marks": {
+   "1_chi2_below_STASH": true,
+   "2_chi2_le_95pct": false,
+   "3_mean_closer_to_zero": true
+  },
+  "n_marks": 2
+ },
+ "step +0.307": {
+  "STASH": {
+   "chi2": 187.91,
+   "mean_dev": 0.311
+  },
+  "STASH-2": {
+   "chi2": 55.71,
+   "mean_dev": 0.162
+  },
+  "marks": {
+   "1_chi2_below_STASH": true,
+   "2_chi2_le_95pct": false,
+   "3_mean_closer_to_zero": true
+  },
+  "n_marks": 2
+ }
+}

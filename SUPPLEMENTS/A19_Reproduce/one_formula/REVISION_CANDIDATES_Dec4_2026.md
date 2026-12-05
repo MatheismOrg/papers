@@ -256,3 +256,9 @@ the ranking is robust. Revision: candidate for the cluster branch, reported sepa
   (DISAGREES); Moster -0.10 (AGREES). CORRECTION to the T212 lines' weight ("AGREES", "clearer support"): on the
   measured ladder STASH-2's dwarf agreement is borderline; with T237, STASH-2 leaves 0.16 to 0.33 dex of the dwarf
   excess (published STASH 0.31 to 0.48). Wording for the revision: STASH-2 roughly halves the dwarf excess. 7/10.
+- CFHTLenS ladder (T239): no cross-calibration of the CFHTLenS LePhare masses to SDSS/MPA-JHU/NSA exists in Hudson et
+  al. (2015), and these lenses lie beyond the NSA, so not measured. Sensitivity look: T217's STASH-2 3 of 3 holds for
+  steps up to +0.18 and drops to 2 of 3 at +0.26 to +0.31 (chi2 38 to 56 against 22.4; mean +0.13 to +0.16); STASH
+  chi2 150 to 188. So STASH-2's lensing record for star-forming galaxies (T163, T212, T217, T235) rests on the
+  stellar-mass ladder: always about 0.15 dex better than STASH, and agreeing only if the optical-to-SPARC step is
+  small (below about 0.18). 7/10, with T237 and T238.

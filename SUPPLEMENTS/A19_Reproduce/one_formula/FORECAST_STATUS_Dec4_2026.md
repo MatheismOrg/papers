@@ -70,3 +70,7 @@ Main findings since submission, by weight for a revision (0 to 10):
   survey masses, is 0.22 heavy with T207's +0.14 step, and 0.30 to 0.33 heavy with the measured step (+0.26 to +0.31
   for MPA/JHU-scale masses). T212's agreement (Treiber et al.) used +0.14 for SAGA-like masses and needs the same check.
   T236: To et al. (2025) give no per-bin halo masses in tables (parametric peak-mass relation only), so not run.
+- 7 (T238, T239): on the measured ladders STASH-2's agreement with Treiber et al. is borderline (0.16 to 0.21 heavy) and
+  its CFHTLenS pass (T217) holds only for steps up to about +0.18 (2 of 3 at +0.26 to +0.31). STASH-2 is about 0.15 dex
+  better than STASH everywhere; whether it agrees with lensing of star-forming galaxies depends on the stellar-mass
+  ladder, which favors steps of +0.18 to +0.31 for optical masses.
