@@ -1,0 +1,12 @@
+PROTOCOL T201 (session SA73, 4 December 2026, written at 17:10 PST, before any score). T156's gas step (a revision candidate
+for the cluster branch: M200 = 10^1.606 x the baryons inside a fixed 500 kpc, set on 11 CLASH clusters, passed 3 of 3
+marks on 31 XXL clusters) tested on a third sample, the 12 X-COP clusters, chosen by Planck SZ signal.
+Known before writing: T198's X-COP inputs and its accelerations at 100-600 kpc (the formula's offset -0.039, error
+0.133); no M200 comparison has been made.
+
+Baryons inside 500 kpc: hot gas f_gas,500 M500 times the stacked X-COP density profile's fraction inside 500 kpc (as
+T198), plus the brightest galaxy's stellar mass inside 500 kpc (2MASS K, M/L_K 0.8, Hernquist; as T198).
+Prediction: M200 = 10^1.606 x M_b500 (T156, unchanged). Observed: M200 of Ettori et al. (2019, Table 1, hydrostatic,
+backward NFW). Also reported: the formula's halo mass (harness_T64 halo of MOGF0IESBC, as in T181) against the same M200.
+Marks (T156's, unchanged): (1) |mean log ratio| at most 0.10; (2) rms at most 0.25; (3) Spearman rank correlation with
+the observed M200 at least 0.4. Reported: each cluster's numbers, and the same with M/L_K 0.6 and 1.0.

@@ -138,3 +138,6 @@ the ranking is robust. Revision: candidate for the cluster branch, reported sepa
   (6.5 percent low inside 15 kpc, 1 percent beyond) and nearly on the Gaia DR3 curve of Ou et al. (2023) (8 percent low
   inside 15 kpc, 2 percent beyond); the model is flatter than the measured decline at 23-27 kpc (12-15 percent high at
   the last two points). The outer average would take a 2.0-2.2e12 NFW halo; the tension is profile, not mass. 5/10.
+- Gas step on X-COP (T201): M200 = 10^1.606 x baryons inside 500 kpc (T156, set on CLASH lensing) on 12 X-COP clusters:
+  mean +0.005, rms 0.103, Spearman +0.62, 3 of 3 marks (formula's halo masses: +0.04, 0.166, -0.11). Second sample after
+  XXL. Caveat: X-COP masses are hydrostatic and share the gas data. 8/10.
