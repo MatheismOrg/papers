@@ -1,4 +1,4 @@
-T212 (session SA73, 4 December 2026, written at 18:59 PST): the frozen STASH-2 candidate on the DESI and DES dwarf
+T212 (session SA73, 4 December 2026, written at 18:57 PST): the frozen STASH-2 candidate on the DESI and DES dwarf
 lensing masses (Treiber et al. 2025, Table 1), data not used for it.
 
 Plan: PROTOCOL_T212.txt, sha256 1ed526c90bc0088cfc97fbce26f07d9cc899804ef3d1ab9da9d023239977cfbc, before any STASH-2 number
