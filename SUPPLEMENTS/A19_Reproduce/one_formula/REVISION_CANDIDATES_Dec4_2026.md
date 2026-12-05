@@ -107,3 +107,7 @@ the ranking is robust. Revision: candidate for the cluster branch, reported sepa
   too dense at 150 pc (mean -0.47 dex, rms 0.56; 8 of 11 lower by 0.2 dex or more), while the published history recipe
   fits with nothing fitted (rms 0.22; difference +0.35, range +0.20 to +0.45). The gas gate misses something in gas-free
   dwarfs (history or tides); say so in Section 6.5 and at forecast 10. 9/10.
+- History cores in gas-free dwarfs keep the dwarf scores (T186): on 27 dwarfs with a star-formation time, the published
+  history recipe (nothing fitted) gives 0.290 dex on the dispersion points against the formula's 0.311 (-0.021, range
+  -0.058 to +0.022: keeps), and cuts the central-density error on 19 dwarf spheroidals from 0.45 to 0.19 dex.
+  Self-interaction costs (+0.042, +0.006 to +0.085). Revision: use the history recipe where a time exists. 9/10.
