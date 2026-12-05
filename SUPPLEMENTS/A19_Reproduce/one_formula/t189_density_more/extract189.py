@@ -13,7 +13,7 @@ def table(path, tag):
         if tds: out.append(dict(cells=[cell(x) for x in tds], bold=bool(re.search(r'ltx_font_bold|<b>|\\mathbf|\\bf', tds[0]))))
     return out
 def val(s):
-    s = s.replace('−', '-'); m = re.match(r'\s*(-?\d+\.?\d*)\s*\^\{\s*\+?\s*(-?\d+\.?\d*)\s*\}\s*_\{\s*-?\s*(\d+\.?\d*)\s*\}', s) or re.match(r'\s*(-?\d+\.?\d*)\s*_\{\s*-?\s*(\d+\.?\d*)\s*\}\s*\^\{\s*\+?\s*(-?\d+\.?\d*)\s*\}', s)
+    s = s.replace('\u2212', '-'); m = re.match(r'\s*(-?\d+\.?\d*)\s*\^\{\s*\+?\s*(-?\d+\.?\d*)\s*\}\s*_\{\s*-?\s*(\d+\.?\d*)\s*\}', s) or re.match(r'\s*(-?\d+\.?\d*)\s*_\{\s*-?\s*(\d+\.?\d*)\s*\}\s*\^\{\s*\+?\s*(-?\d+\.?\d*)\s*\}', s)
     if not m: return None
     if '^' in s.split('_')[0]: v, hi, lo = m.groups()
     else: v, lo, hi = m.groups()
