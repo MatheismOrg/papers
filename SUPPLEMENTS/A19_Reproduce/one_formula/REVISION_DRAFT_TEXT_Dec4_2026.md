@@ -182,3 +182,14 @@ so the compact dwarfs do not repeat the case against fuzzy dark matter made here
 Warm dark matter, through the lower concentrations of Schneider et al. (2012), is disfavored on these dwarfs only for a
 1 keV thermal relic and cannot be told from cold dark matter at 2 keV or more: the compact dwarfs limit self-interaction
 far more than they limit warm or fuzzy dark matter.
+
+# Added at 23:29 PST (T229)
+
+## Section 6.5, beside forecast 9: dark matter split from stars (T229)
+
+Full orbit-superposition models of nine gas-free Virgo dwarf ellipticals (VIRUS-dE, Lipka et al. 2024), which fit the
+stellar mass-to-light ratio themselves, put the average dark-matter density inside one effective radius 0.29 dex below
+the formula's cusps (0.47 dex at 0.8 kpc), where cores from self-interaction of 1 cm^2/g come within 0.10 dex; with
+photometric stellar masses, the total accelerations of forecast 9 favor the cusps instead. How the inner mass divides
+between stars and dark matter decides the comparison, and with Andromeda's dwarf spheroidals (Section 6.5) this keeps the
+star-formation history in play for the gate that gives a dwarf its core.

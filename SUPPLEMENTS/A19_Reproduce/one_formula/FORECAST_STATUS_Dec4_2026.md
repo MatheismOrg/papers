@@ -41,3 +41,5 @@ Main findings since submission, by weight for a revision (0 to 10):
   whole halos (T209), as Charlton et al. (2017) did.
 - 9 (T224): forecast 9 holds on 115 compact dwarfs (cusps ahead by 0.020 dex, range clear of zero, every check).
 - 9 (T225): confirmed on 128 compact dwarfs; the 13 added alone lean to the cusps without deciding.
+- 8 (T229): VIRUS-dE orbit models of nine Virgo dEs put dark matter inside 1 r_e 0.29 dex below the formula's cusps
+  (self-interaction -0.10): forecast 10's failure mode in Virgo; it qualifies forecast 9 (photometric masses).
