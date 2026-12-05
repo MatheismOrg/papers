@@ -1,0 +1,17 @@
+PROTOCOL T238 (session SA73, 5 December 2026, written at 02:14 PST), queue item 53. A calibration, like T237, for T212:
+Treiber et al. (2025) give their DESI stellar masses by the SAGA recipe (their text prints the color coefficient as
+1.98; Mao et al. 2021, SAGA II, give log M* = 1.254 + 1.098 (g - r)_0 - 0.4 M_r,0 with a Kroupa IMF and h 0.7; the 1.98
+is taken as a misprint of 1.098, the recipe they say they follow). T212 used +0.14 dex from these masses to SPARC's
+scale. Where do SAGA-recipe masses sit against the NSA masses that T173 tied to SPARC's?
+
+Data: SDSS DR17 nsatlas (schema read, no values): galaxies at 0.005 < z < 0.05 with NSA elliptical Petrosian mass
+between 10^7 and 10^10.4 (h^-2 M_sun), positive Sersic mass, and elliptical Petrosian and Sersic absolute magnitudes in
+g and r (k-corrected to z = 0, h = 1). SAGA-recipe masses from those magnitudes with M_r moved to h 0.7 (M_r - 0.775);
+NSA masses moved to h 0.7 (+0.310). Selection symmetric in the two masses: the mean of the two log masses between 8.2
+and 9.8 (h 0.7 scale).
+y = median of (SAGA recipe minus NSA) in log mass, elliptical Petrosian route (magnitudes and mass) and Sersic route,
+with bootstrap ranges and by half-dex bins of the mean mass.
+Use: T212's step for Treiber et al.'s DESI masses becomes 0.177 - y_elpetro (and 0.100 - y_sersic); T212 is rerun at
+those steps as added checks (T212's primary stays as recorded), with its marks (AGREES if |mean d| is at most 0.20 and
+chi^2 per bin at most 2; DISAGREES if above 0.30; otherwise MIXED). Treiber's DES photometric masses are calibrated to
+the DESI ones (their Section V), so the same step applies to all 13 bins.

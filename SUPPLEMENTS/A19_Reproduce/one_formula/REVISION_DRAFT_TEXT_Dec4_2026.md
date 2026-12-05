@@ -247,3 +247,10 @@ The comparison depends on the stellar-mass ladder. The formula was set on SPARC'
 0.18 dex above the NASA-Sloan Atlas masses of the same disks, and the MPA/JHU masses to which Shao et al. calibrate sit a
 further 0.13 to 0.16 dex below the Atlas at these stellar masses; on that measured ladder the revised formula's dwarf
 halos are 0.30 to 0.33 dex heavier than Shao et al. measure, and the published formula's 0.45 to 0.48.
+
+# Added at 02:16 PST, 5 December 2026 (T238; supersedes the dwarf-lensing agreement claimed for the revised formula above)
+
+On the same measured ladder for Treiber et al.'s masses (the SAGA recipe sits 0.08 dex below the Atlas), the revised
+formula's dwarf halos are 0.16 to 0.21 dex heavier than they measure, and the published formula's 0.31 to 0.36. Across
+the two dwarf lensing studies, the revised formula roughly halves the published formula's excess for star-forming
+dwarfs (0.16 to 0.33 dex left, against 0.31 to 0.48), while standard halos agree within 0.10 to 0.16 dex.

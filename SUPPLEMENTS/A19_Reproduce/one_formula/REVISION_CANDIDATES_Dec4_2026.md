@@ -250,3 +250,9 @@ the ranking is robust. Revision: candidate for the cluster branch, reported sepa
   -0.298 (MIXED at the line); STASH -0.48 and -0.45. CORRECTION to the T235 line's weight: STASH-2's third unused-data
   test is MIXED to DISAGREES on the measured ladder, AGREES only on the survey masses. T212 needs the same ladder check
   for SAGA-like masses. 7/10.
+- Stellar-mass ladder for Treiber et al. (T238, a calibration): SAGA recipe minus NSA = -0.081 (elpetro) and -0.075
+  (Sersic) at log M* 8.2 to 9.8 (mean of the two masses; 60,678 and 56,285 SDSS galaxies); T212's step becomes +0.258
+  or +0.175 (not +0.14). T212 there: STASH-2 -0.214 (chi2 2.63, MIXED) or -0.162 (1.65, AGREES); STASH -0.36 or -0.31
+  (DISAGREES); Moster -0.10 (AGREES). CORRECTION to the T212 lines' weight ("AGREES", "clearer support"): on the
+  measured ladder STASH-2's dwarf agreement is borderline; with T237, STASH-2 leaves 0.16 to 0.33 dex of the dwarf
+  excess (published STASH 0.31 to 0.48). Wording for the revision: STASH-2 roughly halves the dwarf excess. 7/10.
