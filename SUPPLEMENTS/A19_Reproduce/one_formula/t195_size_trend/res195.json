@@ -1,0 +1,111 @@
+{
+ "all 118 (primary)": {
+  "formula": {
+   "n": 118,
+   "slope_logRe": -0.442,
+   "ci95_logRe": [
+    -0.747,
+    -0.157
+   ],
+   "slope_logMstar": 0.137,
+   "ci95_logMstar": [
+    0.027,
+    0.253
+   ]
+  },
+  "MOND's relation": {
+   "n": 118,
+   "slope_logRe": -0.224,
+   "ci95_logRe": [
+    -0.511,
+    0.058
+   ],
+   "slope_logMstar": 0.033,
+   "ci95_logMstar": [
+    -0.077,
+    0.149
+   ]
+  },
+  "standard halos": {
+   "n": 118,
+   "slope_logRe": -0.56,
+   "ci95_logRe": [
+    -0.865,
+    -0.278
+   ],
+   "slope_logMstar": 0.206,
+   "ci95_logMstar": [
+    0.096,
+    0.32
+   ]
+  },
+  "SIDM 1 cm2/g": {
+   "n": 118,
+   "slope_logRe": -0.554,
+   "ci95_logRe": [
+    -0.877,
+    -0.259
+   ],
+   "slope_logMstar": 0.12,
+   "ci95_logMstar": [
+    0.009,
+    0.236
+   ]
+  }
+ },
+ "103 compact (no UDGs)": {
+  "formula": {
+   "n": 103,
+   "slope_logRe": -0.446,
+   "ci95_logRe": [
+    -0.837,
+    -0.101
+   ],
+   "slope_logMstar": 0.13,
+   "ci95_logMstar": [
+    -0.01,
+    0.285
+   ]
+  },
+  "MOND's relation": {
+   "n": 103,
+   "slope_logRe": -0.285,
+   "ci95_logRe": [
+    -0.647,
+    0.063
+   ],
+   "slope_logMstar": 0.054,
+   "ci95_logMstar": [
+    -0.087,
+    0.205
+   ]
+  },
+  "standard halos": {
+   "n": 103,
+   "slope_logRe": -0.477,
+   "ci95_logRe": [
+    -0.88,
+    -0.126
+   ],
+   "slope_logMstar": 0.163,
+   "ci95_logMstar": [
+    0.022,
+    0.32
+   ]
+  },
+  "SIDM 1 cm2/g": {
+   "n": 103,
+   "slope_logRe": -0.496,
+   "ci95_logRe": [
+    -0.919,
+    -0.142
+   ],
+   "slope_logMstar": 0.084,
+   "ci95_logMstar": [
+    -0.061,
+    0.245
+   ]
+  }
+ },
+ "mark": "PATTERN EXTENDS"
+}

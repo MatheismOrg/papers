@@ -1,0 +1,14 @@
+PROTOCOL T195 (session SA73, 4 December 2026, written at 16:46 PST, before any score). One of the paper's open points
+(Section 6.6): "extended dwarfs fall below the formula and compact ones above it" (slope with radius at fixed stellar
+mass about -0.5 in the paper's dwarfs; -0.43 and -0.56 for Milky Way satellites with pericenters beyond and inside
+50 kpc). Does the pattern extend to the 118 new gas-poor dwarfs of T181-T183 (Virgo 35, Fornax 30, Coma 38 dwarf early
+types; 15 UDGs), which no rule has seen? Known before writing: their per-galaxy errors exist (T182, T183) and the UDGs'
+mean error is -0.28 dex for the formula; no regression on size has been run.
+
+Data: per-galaxy errors e = log10(g_obs / g_pred) at r = 4/3 R_e from res182.json and res183.json, with log M* and R_e.
+Fit: e = a + b log10(R_e / kpc) + c log10(M* / Msun), ordinary least squares, for the formula (primary), MOND's relation,
+standard halos and self-interaction at 1 cm^2/g; 95 percent ranges from 10,000 bootstrap resamples of galaxies (seed
+20261204). Sets: all 118 (primary) and the 103 compact dwarf early types without the UDGs.
+Marks (formula, all 118): PATTERN EXTENDS if b is negative and its range excludes zero; NOT SEEN if the range includes
+zero; REVERSED if b is positive and its range excludes zero. Reported beside it: b for the other models, and b on the
+103.

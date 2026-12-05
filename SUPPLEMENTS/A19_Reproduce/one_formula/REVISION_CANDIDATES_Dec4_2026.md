@@ -123,3 +123,7 @@ the ranking is robust. Revision: candidate for the cluster branch, reported sepa
 - MOND on the new dwarfs, refined (T193): MOND's relation (the paper's RAR form) ties the formula on 103 compact dwarfs
   (+0.007, -0.002 to +0.018) and beats it on all 118 only through the 15 UDGs; the paper's isolated deep-MOND estimate
   is worse than the formula on the compact dwarfs (-0.030, -0.058 to -0.003) and tied overall. State both. 7/10.
+- Size pattern on new dwarfs (T195): at fixed stellar mass the formula's residuals fall with R_e by -0.44 dex per dex
+  (-0.75 to -0.16) on 118 gas-poor dwarfs outside the paper's samples, as in its Milky Way satellites; standard and
+  self-interacting halos show it as strongly (-0.56, -0.55), MOND's relation half as much (-0.22, range includes zero).
+  The pattern belongs to halo models generally. 8/10.
