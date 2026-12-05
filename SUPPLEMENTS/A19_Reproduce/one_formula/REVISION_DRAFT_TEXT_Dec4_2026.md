@@ -72,3 +72,40 @@ with weak-lensing masses (0.17 dex, level +0.02, ranking 0.35), against the form
 
 With the Gaia DR3 curve of Ou, Eilers and Frebel (2023) the comparison stands: the formula's curve is 8 percent low
 inside 15 kpc and 2 percent low beyond, flatter than the measured decline at 23 to 27 kpc.
+
+# Added at 19:15 PST (T207 to T213)
+
+## Section 6.2 and forecast 4, dwarf halos from DESI and DES lensing (T207, T208)
+
+Halo masses of dwarf galaxies from DESI and DES weak lensing (Treiber et al. 2025), published after this paper, reach
+below its lensing. At stellar masses of 10^8 to 10^10 suns the formula's halos are heavier than measured by 0.20 to 0.29
+dex, the stellar-mass scale setting which, and the excess is already 0.1 to 0.2 dex in the smallest bins, inside their
+errors; standard halos agree within 0.10 dex. The formula's halos for star-forming galaxies therefore run heavy over two
+decades of stellar mass below the range of forecast 4.
+
+## If STASH-2 is offered: its first clear support on unused data (T212; T163)
+
+The STASH-2 candidate, frozen before these lensing data were read, makes the halos of galaxies that hold cold gas 0.15
+dex lighter, a number set on disk lensing at higher masses. Unchanged, it agrees with the DESI and DES dwarfs (offsets
+-0.14 and -0.06 dex on the two stellar-mass scales, chi-square 1.4 and 1.1 per bin), as standard halos do. Its earlier
+test on unused data, the blue lenses of Velander et al. (2014), placed it between the formula and standard halos in
+its primary reading.
+
+## Section 6.6, size at fixed stellar mass in lensing (T209)
+
+Treiber et al. also split their DESI dwarfs by size at matched stellar mass and color. Read from their figure, the
+compact half's halos are not heavier than the extended half's (difference -0.04 dex, standard error 0.15, over six
+bins), where the size term predicts +0.17 dex for halves a factor 2.15 apart; with their split by surface brightness the
+lean against the size term reaches about two standard errors. As in the size-split lensing of blue galaxies by Charlton
+et al. (2017), the size term appears near the disk, in rotation curves, and not yet in whole halos weighed by lensing.
+
+## Table 11 and Note S11, forecast 6 (T176, T210, T211)
+
+Forecast 6 was tested with the Siena Galaxy Atlas 2020 (Moustakas et al. 2023), whose ellipse photometry of DESI Legacy
+Imaging Surveys images reaches 26 mag per square arcsecond in r. Single-Sersic fits to the r-band profiles of 44 of the
+50 MaNGA central galaxies give an error of 0.089 dex and a correlation of the residuals with size of 0.13, meeting the
+forecast (below 0.10 and 0.3); it was 0.51 when only the stellar accelerations were rebuilt (forecast 5). The size
+trend is gone in g and z
+too (0.13 to 0.15), but the error meets the forecast in g and r and not in z (0.116), where the atlas finds only 0.65 of
+the NASA-Sloan Atlas light, and fits to the outer isophotes alone fail, so the pass depends on the band. The formula
+and standard halos are tied on these galaxies; MOND's relation stays at 0.18 dex.
