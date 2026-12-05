@@ -1,0 +1,15 @@
+PROTOCOL T205 (session SA73, 4 December 2026, written at 17:28 PST, before any score). Would a steeper size term for
+gas-poor dwarfs remove the size pattern (T195: residual slope -0.44 per dex of R_e at fixed M* on 118 new dwarfs), and
+does it predict new dwarfs better? A post hoc candidate fitted on the paper's dwarfs and tested on dwarfs it never saw.
+Known before writing: T195 and T196 results; the paper's dwarfs show the same pattern (-0.5).
+
+Candidate: the final formula with the stellar rule's size exponent C replaced by C_d for gas-poor dwarfs (all of the
+paper's 75 dwarfs and all 118 new ones); A, B, M_t, t, kappa and everything else frozen.
+Fit: C_d on the paper's 75 dwarfs (the benchmark's points at 4/3 R_e, the paper's inputs), minimizing the rms of
+e = log10(g_obs / g_pred) over a grid from -2.50 to 0.00 in steps of 0.01.
+Held-out test: the 118 new gas-poor dwarfs of T181-T183 (rows rebuilt exactly as score182.py / score183.py): rms with
+C_d against the frozen formula (C = -0.7119), paired bootstrap of the difference (20,000 draws, seed 20261204), and the
+size slope b at fixed stellar mass as T195 (10,000 resamples).
+Marks: HELPS if the rms with C_d is lower with a 95 percent range of the difference below zero and the slope's range
+includes zero; PARTLY if the rms is lower with the range below zero but the slope's range still excludes zero; NO
+otherwise. Reported beside: the same on the 103 compact dwarfs, and the fitted C_d's rms on the 75.

@@ -147,3 +147,6 @@ the ranking is robust. Revision: candidate for the cluster branch, reported sepa
 - Gas step against independent weak-lensing masses (T203, LoCuSS, 41 clusters): mean +0.017, rms 0.173, Spearman 0.35:
   2 of 3 marks (formula's route: +0.047, 0.183, 0.06). Level transfers; ranking weak over a narrow mass range. 8/10 with
   T156 and T201.
+- Size term refit for dwarfs (T205): the paper's 75 dwarfs prefer C_d = -0.43 (disks -0.71); held out on 118 new dwarfs
+  it changes nothing (0.3397 to 0.3392) and the size slope stays (-0.47). With T196, the size pattern is beyond the
+  formula's present ingredients; keep it as a stated open point. 6/10 (one sentence).
