@@ -122,7 +122,8 @@ agrees, which points to the deep images' z band for these galaxies rather than t
 
 ## If STASH-2 is offered: its record on data not used for it (T163, T212, T215 to T218)
 
-Frozen before any of these were read, STASH-2 meets all three of its preset marks on the blue lenses of Hudson et al.
+Set without any of these data and frozen before it was tested on them, STASH-2 meets all three of its preset marks on
+the blue lenses of Hudson et al.
 (2015) at redshifts 0.2 to 0.8 (chi-square 12.4 for 13 bins, against 28.4 for the formula and 32.6 for standard halos)
 and agrees with the DESI and DES dwarf lensing; it ties the formula on the Milky Way's rotation curve, sits between the
 formula and standard halos on the blue lenses of Velander et al. (2014), and is slightly worse than the formula on the
