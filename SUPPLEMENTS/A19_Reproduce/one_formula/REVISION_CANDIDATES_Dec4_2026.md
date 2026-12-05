@@ -200,3 +200,6 @@ the ranking is robust. Revision: candidate for the cluster branch, reported sepa
 - Forecast 9 CONFIRMED (T225): 13 more dwarfs (Geha et al. 2003 Virgo dEs not in SMAKCED; Penny et al. 2014 Perseus):
   pooled 128: -0.020 (-0.035 to -0.007), holds on every check (M/L_V 1.5, 3; without rotating). The 13 alone lean to
   cusps (-0.033, undecided; -0.052 holds at M/L 1.5; +0.001 at M/L 3). 9/10.
+- Self-interaction limit from the 128 dwarfs (T226, a look): cored halos disfavored from s0 = 0.3 cm^2/g up (formula minus
+  SIDM -0.004 at 0.3, -0.020 at 1, -0.045 at 3, each range below zero); 0.1 indistinguishable. One sentence with
+  forecast 9: self-interaction below about 0.3 cm^2/g at dwarf speeds. 6/10.

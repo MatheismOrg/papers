@@ -1,0 +1,66 @@
+{
+ "n": 128,
+ "formula": {
+  "rms": 0.3071,
+  "mean": 0.0254
+ },
+ "scan": {
+  "0.1": {
+   "rms": 0.3074,
+   "mean": 0.0257,
+   "formula_minus_SIDM": -0.0003,
+   "ci95": [
+    -0.0009,
+    0.0
+   ],
+   "disfavored": false,
+   "flags": {
+    "ok": 128
+   },
+   "median_r1_over_r": 0.47
+  },
+  "0.3": {
+   "rms": 0.3113,
+   "mean": 0.038,
+   "formula_minus_SIDM": -0.0042,
+   "ci95": [
+    -0.008,
+    -0.0008
+   ],
+   "disfavored": true,
+   "flags": {
+    "ok": 128
+   },
+   "median_r1_over_r": 1.56
+  },
+  "1.0": {
+   "rms": 0.3275,
+   "mean": 0.0942,
+   "formula_minus_SIDM": -0.0204,
+   "ci95": [
+    -0.0346,
+    -0.0073
+   ],
+   "disfavored": true,
+   "flags": {
+    "ok": 128
+   },
+   "median_r1_over_r": 3.72
+  },
+  "3.0": {
+   "rms": 0.3523,
+   "mean": 0.1572,
+   "formula_minus_SIDM": -0.0452,
+   "ci95": [
+    -0.0702,
+    -0.022
+   ],
+   "disfavored": true,
+   "flags": {
+    "ok": 128
+   },
+   "median_r1_over_r": 6.94
+  }
+ },
+ "limit": "s0 below 0.3 cm^2/g (smallest disfavored on the grid: 0.3)"
+}

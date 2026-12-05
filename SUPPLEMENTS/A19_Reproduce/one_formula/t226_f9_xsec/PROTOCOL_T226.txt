@@ -1,0 +1,10 @@
+PROTOCOL T226 (session SA73, 4 December 2026, written at 22:24 PST). A LOOK after forecast 9 was decided (T224, T225):
+which self-interaction cross-sections do the 128 compact gas-poor dwarfs disfavor? Not a forecast test; for one sentence
+in the revision (an upper limit), with the scale stated as in the paper.
+
+Sample and models exactly as T225's SUMMARY 1++ (128 dwarfs: SMAKCED, SAMI-Fornax, Coma, Penny et al. 2015, Geha et al.
+2003, Penny et al. 2014; primary choices), with the self-interacting halo of score182.sidm_g at velocity-dependent cross
+sections s0 / (1 + (v/344 km/s)^2) cm^2/g for s0 = 0.1, 0.3, 1 and 3 (1 reproduces T225). For each: rms of log
+g_obs/g_pred, mean, number solved, and rms(formula) - rms(SIDM s0) with the paired bootstrap (20,000 draws, seed
+20261204). Reading rule set now: a cross-section is disfavored if the formula's error is lower with the range below zero;
+the stated limit is the smallest disfavored s0 of the grid; if none is disfavored, no limit is stated.
