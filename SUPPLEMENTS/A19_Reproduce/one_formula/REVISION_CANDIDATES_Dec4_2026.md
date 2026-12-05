@@ -282,3 +282,7 @@ the ranking is robust. Revision: candidate for the cluster branch, reported sepa
   2 of 3), T212 (Treiber, agrees), T215 (Milky Way, tie), T216 (Iorio outside dwarfs, slightly worse) and T217 (Hudson
   CFHTLenS, 3 of 3); T235 is the sixth. (T243: Loubser et al. 2020 cover 5 of the 12 X-COP BCGs but give stellar
   masses only inside 15 kpc; forecast 3 not rerun.)
+- T178 on the direct ladder (T245): KiDS disk-type lensing along the rotation-curve line, late-type step +0.062/+0.068
+  instead of +0.177: best chi2 37.6/37.9 at F 1.2-1.25 (inside the line, next to STASH-2's 1.15), against 41.8 at the
+  edge in T178 and 35.8 on published masses; MOND 23.6. T178's statement (no rotation-curve-keeping NFW halo fits disk
+  lensing as well as MOND) stands. 4/10.
