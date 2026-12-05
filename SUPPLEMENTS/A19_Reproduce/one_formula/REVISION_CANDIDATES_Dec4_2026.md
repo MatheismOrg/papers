@@ -203,3 +203,6 @@ the ranking is robust. Revision: candidate for the cluster branch, reported sepa
 - Self-interaction limit from the 128 dwarfs (T226, a look): cored halos disfavored from s0 = 0.3 cm^2/g up (formula minus
   SIDM -0.004 at 0.3, -0.020 at 1, -0.045 at 3, each range below zero); 0.1 indistinguishable. One sentence with
   forecast 9: self-interaction below about 0.3 cm^2/g at dwarf speeds. 6/10.
+- Fuzzy dark matter on the 128 dwarfs (T227, a look): only m22 = 0.5 disfavored (-0.039, range below zero); m22 1 and 2
+  tie; 5 to 20 fit as well as the cusps or slightly better (+0.005 to +0.008, ranges touching zero). The solitons are
+  denser than the cusps; the compact dwarfs do not repeat the paper's case against fuzzy dark matter (from disks). 5/10.

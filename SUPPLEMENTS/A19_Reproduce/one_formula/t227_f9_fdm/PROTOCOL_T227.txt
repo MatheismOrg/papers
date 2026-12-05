@@ -1,0 +1,11 @@
+PROTOCOL T227 (session SA73, 4 December 2026, written at 22:45 PST). A LOOK after forecast 9 was decided: which fuzzy dark
+matter particle masses do the 128 compact gas-poor dwarfs of T225 disfavor? Not a forecast test; for one sentence in the
+revision beside T226's self-interaction limit.
+
+Sample exactly as T225's SUMMARY 1++ (128). Fuzzy halos as the paper's T64 (harness_T64 model MOGF0IESBF): the soliton of
+Schive et al. (2014) with core radius from the formula's halo mass, inside 3 core radii, the formula's NFW halo outside
+(mass continuous), for m22 = 0.5, 1, 2, 5, 10 and 20 (in 1e-22 eV). Compared with the formula's cusped halos (MOGF0IESBC,
+as in T224 to T226): rms of log g_obs/g_pred, mean, and rms(formula) - rms(fuzzy) with the paired bootstrap (20,000
+draws, seed 20261204). Reading rule set now: a particle mass is disfavored if the formula's error is lower with the
+range below zero; the stated lower limit is the largest disfavored m22 of the grid (if a heavier mass on the grid is
+also disfavored, that is reported as such); if none is disfavored, no limit is stated.
