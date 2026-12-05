@@ -193,3 +193,17 @@ the formula's cusps (0.47 dex at 0.8 kpc), where cores from self-interaction of 
 photometric stellar masses, the total accelerations of forecast 9 favor the cusps instead. How the inner mass divides
 between stars and dark matter decides the comparison, and with Andromeda's dwarf spheroidals (Section 6.5) this keeps the
 star-formation history in play for the gate that gives a dwarf its core.
+
+# Added at 00:16 PST, 5 December 2026 (T231)
+
+## Section 6.5 and Table 11, forecast 10: total mass and split (T231)
+
+(This sharpens the T229 paragraph above with the totals; that paragraph stays on record.)
+
+The same models hold the formula's total mass inside one effective radius: their stars plus dark matter come within
+0.06 dex of the formula's stars plus halo on average (within 0.09 dex with their own stellar profile), while their dark
+matter alone sits 0.29 dex lower; their stars carry two thirds of the mass there, with an IMF factor from 0.5 to 2.8,
+and the galaxies whose stars they weigh heaviest show the least dark matter. Where stars dominate, the inner dark matter
+is the small difference of two large numbers. Forecast 10 is therefore stated on dark-matter-dominated dwarfs, or on
+the total mass inside r_e with stars weighed at one fixed IMF; Andromeda's dwarf spheroidals, where stars weigh little,
+keep the gap of Section 6.5.

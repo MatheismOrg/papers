@@ -21,6 +21,7 @@ for drafted wording see REVISION_DRAFT_TEXT_Dec4_2026.md.
 | 9 (update) | HOLDS on 115 compact gas-poor dwarfs with Penny et al. (2015) group and Virgo dwarfs added: formula minus self-interaction -0.020 (95 percent -0.035 to -0.006); every check holds; T181's narrow Virgo-only failure stays on record | T224 |
 | 9 (confirmed) | Confirmed on 128 compact dwarfs with Geha et al. (2003) Virgo and Penny et al. (2014) Perseus dwarfs added: -0.020 (-0.035 to -0.007), every check holds | T225 |
 | 10. Central densities of four gas-free dwarfs that formed stars for 9 Gyr | Not testable (the new Andromeda densities come from dwarfs that formed stars for 6.5 to 8.3 Gyr), but its failure mode appears: 8 of 11 Andromeda dwarfs lie 0.2 dex or more below the formula's cusps | T185 |
+| 10 (look) | Nine Virgo dEs with orbit models (VIRUS-dE): dark matter inside 1 r_e 0.29 dex below the formula's cusps, but the total mass inside r_e agrees within 0.06 to 0.09 dex; the gap is in the star/dark-matter split (the models' IMF factor runs 0.5 to 2.8), so star-dominated dEs cannot decide forecast 10 as worded | T229, T231 |
 
 Main findings since submission, by weight for a revision (0 to 10):
 - 9: the formula's cusps overpredict the central densities of many gas-free satellites (Andromeda's eleven by 0.47 dex on
@@ -43,3 +44,9 @@ Main findings since submission, by weight for a revision (0 to 10):
 - 9 (T225): confirmed on 128 compact dwarfs; the 13 added alone lean to the cusps without deciding.
 - 8 (T229): VIRUS-dE orbit models of nine Virgo dEs put dark matter inside 1 r_e 0.29 dex below the formula's cusps
   (self-interaction -0.10): forecast 10's failure mode in Virgo; it qualifies forecast 9 (photometric masses).
+- 7 (T231): the same nine dEs hold the formula's total mass inside 1 r_e (mean -0.055 dex, median +0.009; -0.09 with
+  their own stars in place of the Plummer stand-in); the models give the stars a larger share (dark-matter fraction 0.34
+  against the formula's 0.51), and the dark-matter gap follows their IMF factor (correlation -0.54). This puts numbers on
+  T229's reading (the split decides). VW-I's stellar masses are the dynamical ones (alpha_IMF times Kroupa), which the
+  formula was fed in T229 and here; with Kroupa masses the result stands (total -0.07, dark matter -0.30). It leaves
+  Andromeda's dark-matter-dominated dSphs (T185) unexplained.

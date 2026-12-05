@@ -216,3 +216,12 @@ the ranking is robust. Revision: candidate for the cluster branch, reported sepa
 - Forecast 9 by environment (T230, a look): the cusps' lead is broad: clusters alone (122) -0.019 (-0.033, -0.006);
   Virgo (51) -0.024 (range below zero); Fornax -0.026, Coma -0.014 lean the same way; groups (6) -0.054; Perseus (3)
   +0.019. The formula's total pull is right within 0.04 dex on average; cores fall short by 0.08-0.10. 6/10.
+- VIRUS-dE star/dark-matter split (T231, a look): the nine dEs hold the formula's total mass inside 1 r_e (mean -0.055
+  dex, median +0.009, rms 0.15; -0.09 with their own stars in place of the Plummer stand-in); stars +0.08, dark matter
+  -0.29; dark-matter fraction 0.34 against the formula's 0.51; the dark-matter gap follows the models' IMF factor
+  (alpha_IMF 0.5 to 2.8, correlation -0.54). Reading by the plan's rule: split. Forecast 10 as worded depends on the
+  split where stars dominate: state it on the total mass inside r_e, or with stars at one fixed IMF, and keep the
+  density version for dark-matter-dominated dwarfs (where T185's Andromeda gap remains). 7/10.
+  Note: VW-I's stellar masses are the dynamical ones (alpha_IMF times Kroupa), which the formula was fed in T229 and
+  here; with Kroupa masses the result stands (total -0.07, dark matter -0.30). T229's "contrast with forecast 9" is a
+  split, not a different total.

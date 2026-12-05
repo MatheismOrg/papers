@@ -1,0 +1,12 @@
+PROTOCOL T231 (session SA73, 5 December 2026, written at 00:09 PST). A LOOK after T229 and T230: in the nine VIRUS-dE
+dwarf ellipticals, is the formula's excess dark matter inside r_e a matter of the total mass or of its split into stars
+and dark matter? Read so far: VW-II Table 1 (log average DM density within 1 r_e, f_DM) and VW-I Tables 1 and 2 headers
+and first rows (alpha_IMF = Upsilon_dyn / Upsilon_Kroupa; VCC 200's 0.485 was seen); nothing else of Table 2.
+
+From VIRUS-dE: M_DM(< r_e) = rho_DM x (4/3) pi r_e^3; M_tot(< r_e) = M_DM / f_DM (f_DM taken as the dark-matter fraction
+inside r_e, as the caption states); M_*(< r_e) = M_tot - M_DM. From the formula (T229's halos, photometric M* of VW-I
+Table 1, Plummer stars of scale r_e as in the dwarf construction): M_*(< r_e) = M* / 2^1.5 and the NFW dark matter inside
+r_e. Reported per galaxy and as means of log ratios (VIRUS-dE over formula): total, stars, dark matter; with the alpha_IMF
+values of VW-I Table 2 beside them. Reading rule set now: the excess is in the split if the totals agree within 0.1 dex on
+average while the dark matter differs by more than 0.2 dex; in the total if the totals differ by more than 0.2 dex;
+otherwise mixed.
