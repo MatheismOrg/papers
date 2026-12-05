@@ -278,3 +278,7 @@ the ranking is robust. Revision: candidate for the cluster branch, reported sepa
 - KiDS-1000 on the direct ladder (T242, completes T241's correction of T173): late-type step +0.062/+0.068 instead of
   +0.177: STASH chi2 at f = 0 64.5 (T170 67.3, T173 62.7), marginal 53.0 (50.2, 59.8); STASH-2 f = 0 79.9, marginal
   49.2 (3.8 below STASH). T173's KiDS pattern holds in a weaker form. 3/10.
+- CORRECTION to the T235 line ("third unused-data test"): STASH-2's unused-data record before T235 was T163 (Velander
+  2 of 3), T212 (Treiber, agrees), T215 (Milky Way, tie), T216 (Iorio outside dwarfs, slightly worse) and T217 (Hudson
+  CFHTLenS, 3 of 3); T235 is the sixth. (T243: Loubser et al. 2020 cover 5 of the 12 X-COP BCGs but give stellar
+  masses only inside 15 kpc; forecast 3 not rerun.)

@@ -38,3 +38,7 @@ unused data: Velander blue 2 of 3 (T163), DESI/DES AGREES (T212), DESI/SDSS MIXE
 Revision candidate, 6/10 (with T212, beside forecast 4): on DESI DR1 dwarf lensing with SDSS shear (Shao et al. 2026),
 STASH-2 is 0.14 to 0.22 dex heavier than measured (agrees on the survey masses, mixed on SPARC's scale), published
 STASH 0.29 to 0.38, standard halos 0.16.
+
+CORRECTION (04:01 PST, 5 December 2026, during T244): this is not the third test of STASH-2 on unused data. Before it came
+T163 (Velander), T212 (Treiber), T215 (Milky Way), T216 (Iorio outside dwarfs) and T217 (Hudson CFHTLenS), so T235 is
+the sixth; the record line above (and the T235 message) left out T215, T216 and T217 (CFHTLenS 3 of 3).
