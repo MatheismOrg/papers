@@ -138,3 +138,14 @@ used above, the error is 0.1303 dex against the mark of 0.13; on the Atlas's Pet
 sits on its line on every scale, with offsets of -0.01 to -0.04 dex. The largest new threshold-selected sample, 41
 CHEX-MATE clusters with weak-lensing masses (Umetsu et al. 2026), carries per-cluster mass errors near 40 percent and
 cannot decide it; hydrostatic profiles for such a sample would.
+
+# Added at 21:44 PST (T224)
+
+## Table 11 and Note S11, forecast 9 decided (T224; replaces the "about 130 needed" sentence of T181 to T183)
+
+Adding the twelve dwarf early types of Penny et al. (2015) in the NGC 1023 and NGC 1407 groups and the Virgo cluster, in
+which dark matter dominates inside the half-light radius more than in the cluster samples, the formula's cusped halos
+beat self-interaction cores of 1 cm^2/g by 0.020 dex on 115 compact gas-poor dwarfs (95 percent range -0.035 to -0.006),
+and by 0.064 dex on the twelve alone: forecast 9 holds as worded, with every stellar-mass and dispersion choice and
+without the two compact ellipticals; on the Virgo sample alone it had failed by 0.002 dex. Both halo models predict too
+little acceleration for the twelve, the cored ones more; the formula ties MOND's relation on the pooled set.
