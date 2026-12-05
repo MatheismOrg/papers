@@ -27,7 +27,7 @@ from each galaxy.
 Revision candidate (only when the referee reports arrive), 8/10: beside forecast 4, the DESI and DES dwarf lensing masses:
 the formula's halos are 0.15 to 0.24 dex heavier than measured at 10^8 to 10^10 suns; standard halos fit within 0.10.
 
-CORRECTION (T208, 4 December 2026, 18:22 PST): this run took the formula's halo from harness_T64.halo, which leaves out
+CORRECTION (T208, 4 December 2026, 18:15 PST): this run took the formula's halo from harness_T64.halo, which leaves out
 the frozen formula's gas term 10^(t w) for diffuse gas-rich galaxies. With it (t208_desi_gas_term): -0.29 (chi2 4.7,
 MIXED) on SPARC's scale and -0.20 (2.25, MIXED) on the DESI masses; the excess is 0.1 to 0.2 dex already at log M*
 8.0-8.3 (inside those bins' errors). The numbers above are kept as run; T208's replace them.

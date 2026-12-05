@@ -1,4 +1,4 @@
-T208 (session SA73, 4 December 2026, written at 18:22 PST): correction of T207 (dwarf lensing halo masses from DESI and
+T208 (session SA73, 4 December 2026, written at 18:15 PST): correction of T207 (dwarf lensing halo masses from DESI and
 DES, Treiber et al. 2025) with the frozen formula's gas term, which T207 left out.
 
 Plan: PROTOCOL_T208.txt, sha256 5fd59d5ef7c6c2b07637ccf1b0832a8aa05004e0ec57771e45d29acb999e23aa, before any corrected
