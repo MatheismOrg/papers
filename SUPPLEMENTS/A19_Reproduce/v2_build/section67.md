@@ -18,7 +18,7 @@ The first version of this paper fixed its formula and hashed its ten forecasts o
 
 Forecasts 1, 2, 7 and 8 still wait for data: a stack of spectroscopically chosen isolated lenses, more dwarfs with precise dispersions and distant pericenters, and rotation curves of gas-rich dwarfs outside the samples used here.
 
-### 6.8 An exploratory revision: STASH-2
+### 6.8 An exploratory variant with lighter halos
 
 The lensing excess of Section 6.7 concerns galaxies that hold cold gas. One revision was tried and then frozen, with a hash, before any of the data below were read: for galaxies that hold cold gas, below the high-mass switch, the halo is made 0.15 dex lighter and 15 percent more concentrated, two numbers set on the Kilo-Degree Survey's disk-type lensing with the rotation curves kept. It is not part of the formula scored in this paper, and it is reported here with every test made of it on data not used to set it.
 
