@@ -13,6 +13,7 @@ rep(para('# Dark Matter in One Formula (STASH) Beats or Matches'), '# Dark Matte
 rep(para('One formula for the missing mass of galaxies, with five numbers fitted on disk galaxies and one threshold set on published lensing masses, predicts the accelerations of 310 galaxies and clusters, across nine decades'), rd('abstract.md'))
 rep(para('One formula for the missing mass of galaxies, fitted only on disk galaxies and published data, matches or beats'), rd('intro1.md'))
 rep('and lists what remains with ten hashed forecasts. Section 7 is a warning', 'and lists what remains with ten hashed forecasts. Section 6.7 reports the tests made since the first version of this paper, on data it did not use, and Section 6.8 an exploratory variant with lighter halos. Section 7 is a warning')
+rep('\n## 3. Halos traced by starlight', '\n' + rd('methods_llm.md') + '\n\n## 3. Halos traced by starlight')
 rep('## 6. One formula for every scale', '## 6. One formula from dwarfs to clusters')
 rep('### 6.3 Against MOND and standard halos at every scale', '### 6.3 Against MOND and standard halos, scale by scale')
 rep('\n## 7. Why cluster benchmarks at overdensity radii are circular', '\n' + rd('section67.md') + '\n\n## 7. Why cluster benchmarks at overdensity radii are circular')
