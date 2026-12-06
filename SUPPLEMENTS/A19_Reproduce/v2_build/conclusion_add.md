@@ -1,0 +1,1 @@
+Of the forecasts hashed with the first version, the one on compact gas-poor dwarfs has held on 128 new galaxies, by 0.020 dex over self-interacting halos, and the predicted failure for star-forming centrals has appeared at the forecast size, 0.28 to 0.29 dex in halo mass; the same excess reaches star-forming dwarfs measured by lensing (Section 6.7).
