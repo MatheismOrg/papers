@@ -1,0 +1,288 @@
+{
+ "Reyes": {
+  "scores": {
+   "STASH": {
+    "rms": 0.22689,
+    "mean": 0.2128
+   },
+   "variant": {
+    "rms": 0.10101,
+    "mean": 0.0633
+   },
+   "taper": {
+    "rms": 0.09046,
+    "mean": -0.0447
+   },
+   "standard": {
+    "rms": 0.22102,
+    "mean": 0.1792
+   }
+  },
+  "bins": [
+   {
+    "logMstar": 9.829,
+    "gate": 1.0,
+    "STASH": 0.2528,
+    "variant": 0.1033,
+    "taper": -0.0048,
+    "standard": 0.0168,
+    "err": 0.13
+   },
+   {
+    "logMstar": 10.465,
+    "gate": 1.0,
+    "STASH": 0.2828,
+    "variant": 0.1333,
+    "taper": 0.0252,
+    "standard": 0.1873,
+    "err": 0.09
+   },
+   {
+    "logMstar": 10.851,
+    "gate": 0.9991,
+    "STASH": 0.1028,
+    "variant": -0.0466,
+    "taper": -0.1546,
+    "standard": 0.3335,
+    "err": 0.13
+   }
+  ]
+ },
+ "Hudson": {
+  "published masses": {
+   "scores": {
+    "STASH": {
+     "rms": 0.14643,
+     "mean": 0.106,
+     "chi2": 28.39
+    },
+    "variant": {
+     "rms": 0.11003,
+     "mean": -0.0435,
+     "chi2": 12.4
+    },
+    "taper": {
+     "rms": 0.18219,
+     "mean": -0.1516,
+     "chi2": 42.76
+    },
+    "standard": {
+     "rms": 0.16036,
+     "mean": 0.1055,
+     "chi2": 32.62
+    }
+   },
+   "gate_range": [
+    0.9999,
+    1.0
+   ]
+  },
+  "masses +0.14 dex": {
+   "scores": {
+    "STASH": {
+     "rms": 0.22236,
+     "mean": 0.1987,
+     "chi2": 79.69
+    },
+    "variant": {
+     "rms": 0.11125,
+     "mean": 0.0492,
+     "chi2": 13.38
+    },
+    "taper": {
+     "rms": 0.11581,
+     "mean": -0.0588,
+     "chi2": 14.54
+    },
+    "standard": {
+     "rms": 0.16036,
+     "mean": 0.1055,
+     "chi2": 32.62
+    }
+   },
+   "gate_range": [
+    0.9997,
+    1.0
+   ]
+  }
+ },
+ "Shao": {
+  "+0.192 (T240 step for MPA/JHU-scale masses)": {
+   "scores": {
+    "STASH": {
+     "rms": 0.42009,
+     "mean": 0.4096
+    },
+    "variant": {
+     "rms": 0.2707,
+     "mean": 0.2542
+    },
+    "taper": {
+     "rms": 0.17614,
+     "mean": 0.1495
+    },
+    "Moster": {
+     "rms": 0.1749,
+     "mean": 0.162
+    }
+   },
+   "gates": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "+0.14 (T235 primary)": {
+   "scores": {
+    "STASH": {
+     "rms": 0.38865,
+     "mean": 0.3775
+    },
+    "variant": {
+     "rms": 0.24048,
+     "mean": 0.2221
+    },
+    "taper": {
+     "rms": 0.14928,
+     "mean": 0.1174
+    },
+    "Moster": {
+     "rms": 0.1749,
+     "mean": 0.162
+    }
+   },
+   "gates": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "no shift": {
+   "scores": {
+    "STASH": {
+     "rms": 0.30546,
+     "mean": 0.292
+    },
+    "variant": {
+     "rms": 0.16342,
+     "mean": 0.1366
+    },
+    "taper": {
+     "rms": 0.09521,
+     "mean": 0.0319
+    },
+    "Moster": {
+     "rms": 0.1749,
+     "mean": 0.162
+    }
+   },
+   "gates": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  }
+ },
+ "KiDS": {
+  "n_points": 29,
+  "scores": {
+   "STASH": {
+    "chi2_full_covariance": 63.04,
+    "chi2_block_by_stack": 63.04,
+    "per_stack_block": [
+     28.61,
+     16.82,
+     7.39,
+     10.21
+    ],
+    "model_over_data_by_stack": [
+     0.201,
+     1.097,
+     1.03,
+     0.972
+    ]
+   },
+   "variant": {
+    "chi2_full_covariance": 75.1,
+    "chi2_block_by_stack": 75.1,
+    "per_stack_block": [
+     33.69,
+     18.66,
+     8.84,
+     13.9
+    ],
+    "model_over_data_by_stack": [
+     0.122,
+     1.014,
+     0.967,
+     0.922
+    ]
+   },
+   "uniform": {
+    "chi2_full_covariance": 84.73,
+    "chi2_block_by_stack": 84.73,
+    "per_stack_block": [
+     36.3,
+     20.35,
+     10.64,
+     17.44
+    ],
+    "model_over_data_by_stack": [
+     0.104,
+     0.928,
+     0.908,
+     0.873
+    ]
+   },
+   "taper": {
+    "chi2_full_covariance": 90.77,
+    "chi2_block_by_stack": 90.77,
+    "per_stack_block": [
+     40.47,
+     21.81,
+     10.98,
+     17.51
+    ],
+    "model_over_data_by_stack": [
+     0.072,
+     0.992,
+     0.946,
+     0.906
+    ]
+   }
+  },
+  "checks": {
+   "stack_1": {
+    "harness_STASH_vs_archive_projection": 0.0,
+    "own_projection_X_only_vs_archive": 1.4210854715202004e-14,
+    "taper_48_vs_200_nodes": 1.1324274851176597e-14,
+    "gate_late_rows": 1.0,
+    "gas_holding_weight": 0.822
+   },
+   "stack_2": {
+    "harness_STASH_vs_archive_projection": 0.0,
+    "own_projection_X_only_vs_archive": 1.4210854715202004e-14,
+    "taper_48_vs_200_nodes": 1.2434497875801753e-14,
+    "gate_late_rows": 1.0,
+    "gas_holding_weight": 0.578
+   },
+   "stack_3": {
+    "harness_STASH_vs_archive_projection": 0.0,
+    "own_projection_X_only_vs_archive": 1.3766765505351941e-14,
+    "taper_48_vs_200_nodes": 1.2323475573339238e-14,
+    "gate_late_rows": 0.9999,
+    "gas_holding_weight": 0.437
+   },
+   "stack_4": {
+    "harness_STASH_vs_archive_projection": 0.0,
+    "own_projection_X_only_vs_archive": 1.354472090042691e-14,
+    "taper_48_vs_200_nodes": 1.3100631690576847e-14,
+    "gate_late_rows": 0.9995,
+    "gas_holding_weight": 0.384
+   }
+  }
+ }
+}
