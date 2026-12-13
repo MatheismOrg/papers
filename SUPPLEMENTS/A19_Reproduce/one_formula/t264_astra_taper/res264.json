@@ -1,0 +1,33 @@
+{
+ "n_galaxies": 149,
+ "n_points": 2700,
+ "gate_mean": 0.982,
+ "SPARC": {
+  "STASH": 0.14952,
+  "taper": 0.1495,
+  "uniform_lighter": 0.16619,
+  "median_t": 0.05,
+  "max_t": 0.441,
+  "median_change_in_dark_mass": 0.9955,
+  "min_ratio": 0.7492
+ },
+ "lensing": {
+  "DES_fit_own": 0.2576,
+  "n_DES": 7,
+  "n_DESI": 6,
+  "DES (calibration)": {
+   "STASH": 0.31,
+   "STASH2": 0.204,
+   "taper_own_fit": 0.173,
+   "taper_astra_fit": 0.173,
+   "Moster": 0.239
+  },
+  "DESI": {
+   "STASH": 0.347,
+   "STASH2": 0.211,
+   "taper_own_fit": 0.133,
+   "taper_astra_fit": 0.133,
+   "Moster": 0.16
+  }
+ }
+}
