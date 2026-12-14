@@ -24,7 +24,7 @@ assert t.count(OLD) == 2; t = t.replace(OLD, NEW)
 rep('\\date{}', '\\date{Version 2, December 2026}')
 rep(para('One formula for the missing mass of galaxies, with five numbers fitted on disk galaxies and one threshold set on published lensing masses, predicts the accelerations of 310 galaxies and clusters, across nine decades'), rd('abstract.md'))
 rep(para('One formula for the missing mass of galaxies, fitted only on disk galaxies and published data, matches or beats'), rd('intro1.md'))
-rep('and lists what remains with ten hashed forecasts. Section 7 is a warning', 'and lists what remains with ten hashed forecasts. Section 6.7 reports the tests made since the first version of this paper, on data it did not use, and Section 6.8 an exploratory variant with lighter halos. Section 7 is a warning')
+rep('and lists what remains with ten hashed forecasts. Section 7 is a warning', 'and lists what remains with ten hashed forecasts. Section 6.7 reports the tests made since the first version of this paper, most of them on data it did not use, and Section 6.8 an exploratory variant with lighter halos. Section 7 is a warning')
 rep('\n\\section*{3. Halos traced by starlight}', '\n' + rd('methods_llm.md') + '\n\n\\section*{3. Halos traced by starlight}')
 rep('\\section*{6. One formula for every scale}', '\\section*{6. One formula from dwarfs to clusters}')
 rep('\\subsection*{6.3 Against MOND and standard halos at every scale}', '\\subsection*{6.3 Against MOND and standard halos, scale by scale}')
@@ -33,6 +33,8 @@ c = para('One formula for the missing mass of galaxies, STASH, with five numbers
 old = 'and matches or beats both MOND and standard dark-matter halos at every scale tested, from dwarf galaxies to clusters and lensing, and over all rotation-curve points.'
 assert c.count(old) == 1
 rep(c, c.replace(old, 'and on each of the six dynamical scales of the benchmark its error is the lowest of the three accounts compared, or within 0.004 dex of the lowest.') + ' ' + rd('conclusion_add.md'))
+rep('Every score is a prediction for systems left out of the fit.', 'Every benchmark score is a prediction for systems left out of the fit; summaries computed after the results are marked as such where they appear.')
+rep('and the formula has the lower error on 185 and 183 of the systems.', 'and the formula has the lower error on 185 and 183 of the systems. Against the lower-error rival chosen row by row after the results (MOND on disks, standard halos on the other five rows of Table 8), the pooled error is 0.251 dex and the formula is 12 percent lower; the dwarfs supply nearly all of that margin, and without them the three accounts lie within 1 percent of one another.')
 rep('(commit 8d299ca of 1 December 2026)', '(commit 8d299ca of 1 December 2026 for the first version; the tests of Sections 6.7 and 6.8 are in the folder one\\_formula, each in a folder named by its step, with its plan and the hash taken before scoring)')
 rep('The author takes full responsibility for the content.', rd('ack_add.md') + ' The author takes full responsibility for the content.')
 rep('\n\\section*{References}\n', '\n' + rd('changes.md') + '\n\n\\section*{References}\n')
