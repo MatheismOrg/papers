@@ -1,0 +1,26 @@
+A19 forecasts (protocol 3): dated correction of four radii (session SA73, 13 December 2026, 23:30 US Pacific)
+
+This note was written after the forecasts were hashed. It changes no protocol text and no hashed file:
+A19_Forecasts_v3.csv and its hash stay as published. It is a correction, not a refit; the frozen rules are unchanged.
+
+WHAT WAS WRONG
+Four of the 264 forecast dwarfs carried a half-light radius 60 times too large: dw1008p7038b, dw1009p7032,
+dw1242p4115 and dw1250p5056 (Li et al. 2026, ApJ 1002, 75). The Local Volume Database gives their angular radii in
+arcseconds (10.5, 12.8, 12.8 and 4.11), but the physical radii in the catalog table read on 31 October 2026 were those
+of arcminutes (9 to 33 kpc for dwarfs of M_V -10.7 to -12.5). The next largest radius among the 264 is 2.2 kpc.
+Found by an outside check (relayed by the author on 13 December 2026) and confirmed here against the catalog's own
+input files (commit c9fb49c of apace7/local_volume_database).
+
+WHAT CHANGES (A19_Forecasts_v3_corrected_rows.csv; same code, predict() of code/A19_New_Dwarfs_v3.py, frozen rules,
+radius divided by 60; the published rows are reproduced exactly with the old radii)
+  dwarf          R_e pc old -> new   stellar rule km/s old -> new   MOND relation old -> new   ratio old -> new
+  dw1008p7038b   32382.9 -> 539.7     4.33 -> 13.54                  11.02 -> 11.39             0.39 -> 1.19
+  dw1009p7032    33442.9 -> 557.4     3.52 -> 12.80                   9.91 -> 10.17             0.36 -> 1.26
+  dw1242p4115    29523.2 -> 492.1     3.28 -> 11.75                   8.96 ->  9.18             0.37 -> 1.28
+  dw1250p5056     9309.2 -> 155.2     5.75 ->  7.93                   7.32 ->  7.70             0.79 -> 1.03
+Forecasts flagged as decisive (the two accounts differ by more than a factor of 2): 4 of 264 before, 1 after
+(Carina IV, whose radius is not affected).
+
+WHAT DOES NOT CHANGE
+None of the four is among the nine dwarfs of Table 4 or among any scored sample, so no score, table or verdict of the
+paper changes. The paper's statement that Carina IV alone is decisive among the nine stands.

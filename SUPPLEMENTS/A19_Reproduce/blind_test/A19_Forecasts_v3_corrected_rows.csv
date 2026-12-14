@@ -1,0 +1,5 @@
+lvdb_key,name,host,kind,distance_gc_kpc,M_V,L_V_Lsun,R_e_circ_pc,sigma_stellar_rule,sigma_stellar_subhalo_E1,sigma_moster,sigma_rar_disk_a0,sigma_rar_published_a0,sigma_mond_efe_E2,mond_reference,ratio_stellar_over_mond,decisive,in_paper_table
+dw1008p7038b,dw1008p7038b,ugc_05423,other group,10621.6,-12.47,8.318e+06,539.7,13.54,13.54,14.46,11.01,11.39,,rar_published_a0,1.19,0,0
+dw1009p7032,dw1009p7032,ugc_05423,other group,8999.6,-12.01,5.445e+06,557.4,12.80,12.80,14.09,9.83,10.17,,rar_published_a0,1.26,0,0
+dw1242p4115,dw1242p4115,ngc_4618,other group,7944.6,-11.57,3.631e+06,492.1,11.75,11.75,13.06,8.86,9.18,,rar_published_a0,1.28,0,0
+dw1250p5056,dw1250p5056,ngc_4707,other group,7800.1,-10.69,1.614e+06,155.2,7.93,7.93,8.14,7.45,7.70,,rar_published_a0,1.03,0,0
