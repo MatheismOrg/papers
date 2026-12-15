@@ -1,0 +1,38 @@
+SA73 T278 protocol (written 15 December 2026, 14:57 US Pacific, before any score of this test)
+
+Question. SO73 (SC78 T116, 15 December 2026) reports that, with "the same two additional lensing parameters" given to
+all three models, the KiDS-1000 chi-square becomes STASH 27.59, MOND 64.18, standard halos 90.58 (from 62.80, 88.10,
+103.69). Its files are not reachable here, and the note does not say what the two parameters are. T164 (4 December,
+pre-registered) gave all models one shared three-parameter satellite allowance and found STASH and MOND tied
+(marginal 54.59 and 54.64). This test asks whether STASH keeps the lowest chi-square under each of three families of
+two shared nuisance parameters, each physically motivated, chosen here before any number is computed.
+
+Data and models. The 4 KiDS-1000 stellar-mass stacks of the paper (Brouwer et al. 2021, Fig. 9; 29 points, primary
+mask, block covariance), as in T150 to T172. STASH as published (harness_T61 / szc136 BASE); MOND (simple nu,
+a0 = 1.2e-10, the Table 8 row; point baryons plus phantom mass); standard halos (Moster et al. 2013 with the mass floor,
+the Table 8 row). Each model's own prediction is unchanged; the nuisances below are added to all three alike.
+
+Families (two free parameters each, uniform grid priors):
+ F1 Satellites. A share f of lenses also carries the signal of an offset host: f = 0, 0.025, ..., 0.2;
+    host log M = 12.5, 12.75, ..., 14.0; offsets uniform in projected radius up to 0.5 r200 (T164's middle value).
+    Hosts as in T164 (NFW, Dutton and Maccio concentration, for the halo models; for MOND, baryons of 0.1 M as a point
+    plus their phantom mass).
+ F2 Stellar-mass scale. All lens stellar masses are multiplied by 10^d, d = -0.20, -0.15, ..., +0.20 dex, in every
+    model (cold gas unchanged; baryonic point mass, STASH and standard-halo inputs and the MOND baryons all follow),
+    together with a satellite share f = 0, 0.025, ..., 0.2 at host log M 13.5 (offsets to 0.5 r200).
+ F3 Surrounding matter. A projected Plummer envelope of mass e times the lens's baryonic mass M_p and scale a, added
+    to every model: e = 0, 1, 2, 4, 8, 16, 32; a = 0.05, 0.1, 0.2, 0.4, 0.8 Mpc. (Finite total mass; same form as the
+    archive's KNEEE envelope, but scaled by the baryons so that MOND and the halo models get the same term.)
+ Not used: halo miscentering, because for MOND there is no halo to offset from the galaxy.
+
+Scores, for each family and model: chi-square with no nuisance; best chi-square on the grid with its parameters;
+marginal -2 ln L = -2 ln of the grid mean of exp(-chi2/2); marginal minus STASH.
+Secondary: the same with stack 1 (the lowest-mass stack, missed by every model in T164) left out.
+
+Marks, set now:
+ (1) STASH has the lowest marginal in a family by at least 4 (about 7 to 1 odds) against both rivals: "STASH wins"
+     in that family. Within 4 of a rival: "tie".
+ (2) Astra's claim of a comfortable STASH win under shared nuisances is supported here only if mark (1) holds in at
+     least two of the three families.
+ (3) If no family brings STASH's best chi-square below 40, SO73's 27.59 needs a nuisance not covered here, and its
+     two parameters must be known before the result can enter the supplement.

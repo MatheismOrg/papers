@@ -1,0 +1,213 @@
+{
+ "protocol_sha256": "b3eb02faf55e54cd22a4de55cc93c3c30af0145490ff486c37289771c935d870",
+ "families": {
+  "all 4 stacks (29 points)": {
+   "F1": {
+    "STASH": {
+     "best_chi2": 50.89,
+     "best": {
+      "f": 0.05,
+      "logM": 14.0
+     },
+     "marginal": 54.35,
+     "marginal_minus_STASH": 0.0
+    },
+    "MOND": {
+     "best_chi2": 48.15,
+     "best": {
+      "f": 0.17500000000000002,
+      "logM": 12.5
+     },
+     "marginal": 52.77,
+     "marginal_minus_STASH": -1.58
+    },
+    "standard": {
+     "best_chi2": 101.8,
+     "best": {
+      "f": 0.025,
+      "logM": 14.0
+     },
+     "marginal": 105.01,
+     "marginal_minus_STASH": 50.66
+    }
+   },
+   "F2": {
+    "STASH": {
+     "best_chi2": 39.15,
+     "best": {
+      "d": -0.15,
+      "f": 0.15000000000000002
+     },
+     "marginal": 44.81,
+     "marginal_minus_STASH": 0.0
+    },
+    "MOND": {
+     "best_chi2": 54.34,
+     "best": {
+      "d": 0.0,
+      "f": 0.07500000000000001
+     },
+     "marginal": 59.79,
+     "marginal_minus_STASH": 14.98
+    },
+    "standard": {
+     "best_chi2": 36.46,
+     "best": {
+      "d": -0.2,
+      "f": 0.2
+     },
+     "marginal": 43.21,
+     "marginal_minus_STASH": -1.6
+    }
+   },
+   "F3": {
+    "STASH": {
+     "best_chi2": 52.48,
+     "best": {
+      "e": 16,
+      "a": 0.2
+     },
+     "marginal": 58.58,
+     "marginal_minus_STASH": 0.0
+    },
+    "MOND": {
+     "best_chi2": 41.03,
+     "best": {
+      "e": 32,
+      "a": 0.2
+     },
+     "marginal": 48.04,
+     "marginal_minus_STASH": -10.54
+    },
+    "standard": {
+     "best_chi2": 103.55,
+     "best": {
+      "e": 8,
+      "a": 0.8
+     },
+     "marginal": 104.93,
+     "marginal_minus_STASH": 46.35
+    }
+   },
+   "no nuisance": {
+    "STASH": 63.04,
+    "MOND": 88.99,
+    "standard": 103.55
+   }
+  },
+  "stack 1 left out (20 points)": {
+   "F1": {
+    "STASH": {
+     "best_chi2": 25.48,
+     "best": {
+      "f": 0.07500000000000001,
+      "logM": 14.0
+     },
+     "marginal": 28.65,
+     "marginal_minus_STASH": 0.0
+    },
+    "MOND": {
+     "best_chi2": 17.14,
+     "best": {
+      "f": 0.15000000000000002,
+      "logM": 13.0
+     },
+     "marginal": 21.52,
+     "marginal_minus_STASH": -7.13
+    },
+    "standard": {
+     "best_chi2": 69.26,
+     "best": {
+      "f": 0.0,
+      "logM": 12.5
+     },
+     "marginal": 73.1,
+     "marginal_minus_STASH": 44.45
+    }
+   },
+   "F2": {
+    "STASH": {
+     "best_chi2": 13.65,
+     "best": {
+      "d": -0.2,
+      "f": 0.2
+     },
+     "marginal": 19.58,
+     "marginal_minus_STASH": 0.0
+    },
+    "MOND": {
+     "best_chi2": 18.72,
+     "best": {
+      "d": -0.15,
+      "f": 0.15000000000000002
+     },
+     "marginal": 23.59,
+     "marginal_minus_STASH": 4.01
+    },
+    "standard": {
+     "best_chi2": 12.31,
+     "best": {
+      "d": -0.2,
+      "f": 0.2
+     },
+     "marginal": 19.85,
+     "marginal_minus_STASH": 0.27
+    }
+   },
+   "F3": {
+    "STASH": {
+     "best_chi2": 25.63,
+     "best": {
+      "e": 16,
+      "a": 0.2
+     },
+     "marginal": 31.23,
+     "marginal_minus_STASH": 0.0
+    },
+    "MOND": {
+     "best_chi2": 15.39,
+     "best": {
+      "e": 32,
+      "a": 0.2
+     },
+     "marginal": 22.44,
+     "marginal_minus_STASH": -8.79
+    },
+    "standard": {
+     "best_chi2": 69.26,
+     "best": {
+      "e": 0,
+      "a": 0.05
+     },
+     "marginal": 70.75,
+     "marginal_minus_STASH": 39.52
+    }
+   },
+   "no nuisance": {
+    "STASH": 34.42,
+    "MOND": 59.57,
+    "standard": 69.26
+   }
+  }
+ },
+ "per_stack_no_nuisance": {
+  "STASH": [
+   28.61,
+   16.82,
+   7.39,
+   10.21
+  ],
+  "MOND": [
+   29.41,
+   18.82,
+   12.88,
+   27.88
+  ],
+  "standard": [
+   34.29,
+   18.63,
+   9.75,
+   40.88
+  ]
+ }
+}
